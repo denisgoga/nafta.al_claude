@@ -1,42 +1,7 @@
 [
  {
-  "slug": "1",
-  "name": "1",
-  "color": "#475569"
- },
- {
-  "slug": "2a-2e",
-  "name": "2A & 2E",
-  "color": "#475569"
- },
- {
-  "slug": "ab",
-  "name": "AB",
-  "color": "#475569"
- },
- {
-  "slug": "ab-hushi-oil",
-  "name": "AB Hushi Oil",
-  "color": "#475569"
- },
- {
-  "slug": "ac-oil",
-  "name": "AC Oil",
-  "color": "#475569"
- },
- {
   "slug": "adi-gaz",
   "name": "Adi Gaz",
-  "color": "#475569"
- },
- {
-  "slug": "agip",
-  "name": "Agip",
-  "color": "#475569"
- },
- {
-  "slug": "agoil",
-  "name": "Agoil",
   "color": "#475569"
  },
  {
@@ -45,94 +10,19 @@
   "color": "#0891b2"
  },
  {
-  "slug": "anel",
-  "name": "Anel",
-  "color": "#475569"
- },
- {
-  "slug": "auto-gas",
-  "name": "Auto Gas",
-  "color": "#475569"
- },
- {
   "slug": "auto-gaz",
   "name": "Auto Gaz",
   "color": "#475569"
  },
  {
-  "slug": "autostop",
-  "name": "Autostop",
-  "color": "#475569"
- },
- {
-  "slug": "avi-oil",
-  "name": "Avi Oil",
-  "color": "#475569"
- },
- {
-  "slug": "bajaj-oil",
-  "name": "Bajaj Oil",
-  "color": "#475569"
- },
- {
-  "slug": "besmiri",
-  "name": "Besmiri",
-  "color": "#475569"
- },
- {
-  "slug": "blov-oil",
-  "name": "Blov-Oil",
-  "color": "#475569"
- },
- {
-  "slug": "boci-oil",
-  "name": "Boci Oil",
-  "color": "#475569"
- },
- {
-  "slug": "bolv",
-  "name": "Bolv",
-  "color": "#475569"
- },
- {
   "slug": "bolv-oil",
   "name": "Bolv Oil",
-  "color": "#475569"
- },
- {
-  "slug": "bp",
-  "name": "BP",
-  "color": "#475569"
- },
- {
-  "slug": "braka",
-  "name": "Braka",
-  "color": "#475569"
+  "color": "#1d4ed8"
  },
  {
   "slug": "braka-oil",
   "name": "Braka Oil",
-  "color": "#475569"
- },
- {
-  "slug": "brook",
-  "name": "Brook",
-  "color": "#475569"
- },
- {
-  "slug": "caushi-oil",
-  "name": "Caushi Oil",
-  "color": "#475569"
- },
- {
-  "slug": "daku-oil",
-  "name": "Daku Oil",
-  "color": "#475569"
- },
- {
-  "slug": "dorati-oil",
-  "name": "Dorati Oil",
-  "color": "#475569"
+  "color": "#4d7c0f"
  },
  {
   "slug": "ecoil",
@@ -142,92 +32,22 @@
  {
   "slug": "eida",
   "name": "Eida",
-  "color": "#475569"
+  "color": "#0d9488"
  },
  {
   "slug": "elda",
   "name": "Elda",
-  "color": "#475569"
- },
- {
-  "slug": "emanuel-gas-petrol",
-  "name": "Emanuel Gas Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "erg-oil",
-  "name": "ERG & OIL",
-  "color": "#475569"
- },
- {
-  "slug": "ergen-oil",
-  "name": "Ergen Oil",
-  "color": "#475569"
- },
- {
-  "slug": "eroil",
-  "name": "Eroil",
-  "color": "#475569"
- },
- {
-  "slug": "esp-oil",
-  "name": "ESP & Oil",
-  "color": "#475569"
+  "color": "#c2410c"
  },
  {
   "slug": "euro-petrol",
   "name": "Euro Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "euro-standard-oil",
-  "name": "Euro Standard Oil",
-  "color": "#475569"
- },
- {
-  "slug": "eurodrin",
-  "name": "Eurodrin",
-  "color": "#475569"
- },
- {
-  "slug": "eurogaz",
-  "name": "Eurogaz",
-  "color": "#475569"
- },
- {
-  "slug": "europetrol-albania",
-  "name": "EuroPetrol Albania",
-  "color": "#475569"
- },
- {
-  "slug": "ferra-oil",
-  "name": "Ferra Oil",
-  "color": "#475569"
- },
- {
-  "slug": "fjortes",
-  "name": "Fjortes",
-  "color": "#475569"
- },
- {
-  "slug": "fredi-petrol",
-  "name": "Fredi Petrol",
-  "color": "#475569"
+  "color": "#0f766e"
  },
  {
   "slug": "gega-oil",
   "name": "Gega Oil",
-  "color": "#475569"
- },
- {
-  "slug": "giga",
-  "name": "Giga",
-  "color": "#475569"
- },
- {
-  "slug": "gruppo-api",
-  "name": "Gruppo API",
-  "color": "#475569"
+  "color": "#be123c"
  },
  {
   "slug": "gulf",
@@ -235,49 +55,9 @@
   "color": "#ea580c"
  },
  {
-  "slug": "hen-oil",
-  "name": "Hen Oil",
-  "color": "#475569"
- },
- {
-  "slug": "hotel",
-  "name": "Hotel",
-  "color": "#475569"
- },
- {
-  "slug": "ifuel",
-  "name": "iFuel",
-  "color": "#475569"
- },
- {
-  "slug": "indira",
-  "name": "Indira",
-  "color": "#475569"
- },
- {
   "slug": "ip",
   "name": "IP",
-  "color": "#475569"
- },
- {
-  "slug": "ip-gruppo-api",
-  "name": "IP Gruppo Api",
-  "color": "#475569"
- },
- {
-  "slug": "jet-oil",
-  "name": "Jet Oil",
-  "color": "#475569"
- },
- {
-  "slug": "jetoil",
-  "name": "Jetoil",
-  "color": "#475569"
- },
- {
-  "slug": "jukoil",
-  "name": "JUKoil",
-  "color": "#475569"
+  "color": "#facc15"
  },
  {
   "slug": "kastrati",
@@ -285,164 +65,19 @@
   "color": "#d97706"
  },
  {
-  "slug": "klevi",
-  "name": "Klevi",
-  "color": "#475569"
- },
- {
-  "slug": "kokaj",
-  "name": "Kokaj",
-  "color": "#475569"
- },
- {
-  "slug": "krasniqi",
-  "name": "Krasniqi",
-  "color": "#475569"
- },
- {
-  "slug": "kuka-oil",
-  "name": "Kuka Oil",
-  "color": "#475569"
- },
- {
-  "slug": "lekli",
-  "name": "Lekli",
-  "color": "#475569"
- },
- {
-  "slug": "likometa-oil",
-  "name": "Likometa Oil",
-  "color": "#475569"
- },
- {
-  "slug": "lila-oil",
-  "name": "Lila Oil",
-  "color": "#475569"
- },
- {
-  "slug": "lukoil",
-  "name": "Lukoil",
-  "color": "#475569"
- },
- {
-  "slug": "marizi-co",
-  "name": "Marizi & Co",
-  "color": "#475569"
- },
- {
-  "slug": "marsok-oil",
-  "name": "Marsok Oil",
-  "color": "#475569"
- },
- {
-  "slug": "mb-muka",
-  "name": "MB Muka",
-  "color": "#475569"
- },
- {
-  "slug": "mend-oil",
-  "name": "Mend Oil",
-  "color": "#475569"
- },
- {
-  "slug": "metro",
-  "name": "METRO",
-  "color": "#475569"
- },
- {
-  "slug": "micka-oil",
-  "name": "Micka Oil",
-  "color": "#475569"
- },
- {
-  "slug": "miresevini",
-  "name": "Miresevini",
-  "color": "#475569"
- },
- {
-  "slug": "nike-petrol",
-  "name": "Nike Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "nuri-petrol",
-  "name": "Nuri Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "olsi-oil",
-  "name": "Olsi Oil",
-  "color": "#475569"
- },
- {
   "slug": "omw",
   "name": "OMW",
   "color": "#475569"
  },
  {
-  "slug": "paradiso",
-  "name": "Paradiso",
-  "color": "#475569"
- },
- {
-  "slug": "penta-oil",
-  "name": "Penta Oil",
-  "color": "#475569"
- },
- {
-  "slug": "pernoca",
-  "name": "Pernoca",
-  "color": "#475569"
- },
- {
-  "slug": "pura-oil",
-  "name": "Pura Oil",
-  "color": "#475569"
- },
- {
   "slug": "q8",
   "name": "Q8",
-  "color": "#475569"
- },
- {
-  "slug": "roni-oil",
-  "name": "Roni Oil",
-  "color": "#475569"
- },
- {
-  "slug": "s-petrol",
-  "name": "S Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "shaba-oil",
-  "name": "Shaba Oil",
-  "color": "#475569"
+  "color": "#0369a1"
  },
  {
   "slug": "shell",
   "name": "Shell",
   "color": "#eab308"
- },
- {
-  "slug": "shijak-petrol",
-  "name": "Shijak Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "shika-oil",
-  "name": "Shika Oil",
-  "color": "#475569"
- },
- {
-  "slug": "sial",
-  "name": "SIAL",
-  "color": "#475569"
- },
- {
-  "slug": "stafa-oil",
-  "name": "Stafa Oil",
-  "color": "#475569"
  },
  {
   "slug": "start",
@@ -460,38 +95,8 @@
   "color": "#64748b"
  },
  {
-  "slug": "trota",
-  "name": "Trota",
-  "color": "#475569"
- },
- {
   "slug": "veliaj-petrol",
   "name": "Veliaj Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "vetrol-petrol",
-  "name": "Vetrol Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "vola-oil",
-  "name": "Vola Oil",
-  "color": "#475569"
- },
- {
-  "slug": "vpetrol",
-  "name": "VPetrol",
-  "color": "#475569"
- },
- {
-  "slug": "xh-petrol",
-  "name": "XH Petrol",
-  "color": "#475569"
- },
- {
-  "slug": "xhaxo-oil",
-  "name": "Xhaxo Oil",
-  "color": "#475569"
+  "color": "#9333ea"
  }
 ]

@@ -1,7 +1,7 @@
 [
  {
   "id": "osm-node-10013478473",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -13,7 +13,7 @@
  },
  {
   "id": "osm-node-10013608818",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": null,
@@ -38,7 +38,7 @@
  {
   "id": "osm-node-10065257785",
   "name": "METRO",
-  "companySlug": "metro",
+  "companySlug": "te-pavarura",
   "citySlug": "korce",
   "address": null,
   "lat": 40.644224,
@@ -50,7 +50,7 @@
  {
   "id": "osm-node-10065277733",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "korce",
   "address": null,
   "lat": 40.646597,
@@ -62,7 +62,7 @@
  {
   "id": "osm-node-10078558995",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "bilisht",
   "address": null,
   "lat": 40.627711,
@@ -74,7 +74,7 @@
  {
   "id": "osm-node-10113976923",
   "name": "Vetrol Petrol",
-  "companySlug": "vetrol-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.4894648,
@@ -98,7 +98,7 @@
  {
   "id": "osm-node-10186899600",
   "name": "BOLV",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "burrel",
   "address": null,
   "lat": 41.608178,
@@ -146,7 +146,7 @@
  {
   "id": "osm-node-10920255408",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "vore",
   "address": null,
   "lat": 41.3704867,
@@ -169,7 +169,7 @@
  },
  {
   "id": "osm-node-11010103764",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
@@ -205,7 +205,7 @@
  },
  {
   "id": "osm-node-11234082354",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -217,7 +217,7 @@
  },
  {
   "id": "osm-node-11234091763",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": null,
@@ -229,7 +229,7 @@
  },
  {
   "id": "osm-node-11234154498",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -241,7 +241,7 @@
  },
  {
   "id": "osm-node-11234167421",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -253,7 +253,7 @@
  },
  {
   "id": "osm-node-11234173691",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -265,7 +265,7 @@
  },
  {
   "id": "osm-node-11327627322",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -337,7 +337,7 @@
  },
  {
   "id": "osm-node-12104557806",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
@@ -362,7 +362,7 @@
  {
   "id": "osm-node-12163400977",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": "Tirana",
   "lat": 41.351305,
@@ -386,7 +386,7 @@
  {
   "id": "osm-node-12192552526",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "lushnje",
   "address": null,
   "lat": 40.947019,
@@ -398,7 +398,7 @@
  {
   "id": "osm-node-12229870901",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "koplik",
   "address": null,
   "lat": 42.2473296,
@@ -410,7 +410,7 @@
  {
   "id": "osm-node-12609730205",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "elbasan",
   "address": "Rruga Zogu i Parë Elbasan",
   "lat": 41.1047404,
@@ -457,7 +457,7 @@
  },
  {
   "id": "osm-node-12950370663",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -470,7 +470,7 @@
  {
   "id": "osm-node-12952389906",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "korce",
   "address": null,
   "lat": 40.6081845,
@@ -481,7 +481,7 @@
  },
  {
   "id": "osm-node-12961585636",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
@@ -506,7 +506,7 @@
  {
   "id": "osm-node-12985375036",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "elbasan",
   "address": "Rruga Sevdeqar Mehmet Biçakçiu Elbasan",
   "lat": 41.1239012,
@@ -518,7 +518,7 @@
  {
   "id": "osm-node-12985430808",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "tirane",
   "address": null,
   "lat": 41.2637713,
@@ -542,7 +542,7 @@
  {
   "id": "osm-node-12997421838",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "tirane",
   "address": null,
   "lat": 41.3201648,
@@ -662,7 +662,7 @@
  {
   "id": "osm-node-13050864650",
   "name": "ERG & OIL",
-  "companySlug": "erg-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Reshit Petrela Tirana",
   "lat": 41.3363511,
@@ -674,7 +674,7 @@
  {
   "id": "osm-node-13052535318",
   "name": "INA Partner",
-  "companySlug": "2a-2e",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Martin Camaj",
   "lat": 41.3071675,
@@ -722,7 +722,7 @@
  {
   "id": "osm-node-13056510382",
   "name": "Agip",
-  "companySlug": "agip",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Bajram Tusha",
   "lat": 41.3236815,
@@ -746,7 +746,7 @@
  {
   "id": "osm-node-13711581201",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "kavaje",
   "address": null,
   "lat": 41.1974692,
@@ -782,7 +782,7 @@
  {
   "id": "osm-node-1395879548",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tepelene",
   "address": null,
   "lat": 40.3063573,
@@ -805,7 +805,7 @@
  },
  {
   "id": "osm-node-1395879601",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -817,7 +817,7 @@
  },
  {
   "id": "osm-node-1395879610",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -829,7 +829,7 @@
  },
  {
   "id": "osm-node-1395879652",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
@@ -853,7 +853,7 @@
  },
  {
   "id": "osm-node-14014501201",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -865,7 +865,7 @@
  },
  {
   "id": "osm-node-14060884681",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "burrel",
   "address": null,
@@ -877,7 +877,7 @@
  },
  {
   "id": "osm-node-14060884716",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
@@ -913,7 +913,7 @@
  },
  {
   "id": "osm-node-14170485401",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
@@ -938,7 +938,7 @@
  {
   "id": "osm-node-14224579934",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "tepelene",
   "address": null,
   "lat": 40.2093783,
@@ -1022,7 +1022,7 @@
  {
   "id": "osm-node-14381287740",
   "name": "eida",
-  "companySlug": "europetrol-albania",
+  "companySlug": "eida",
   "citySlug": "kukes",
   "address": null,
   "lat": 42.0743829,
@@ -1057,7 +1057,7 @@
  },
  {
   "id": "osm-node-14396272005",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kamez",
   "address": "Rruga Demokracia Kamëz",
@@ -1082,7 +1082,7 @@
  {
   "id": "osm-node-14459417996",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "elbasan",
   "address": "Elbasan",
   "lat": 41.1032317,
@@ -1093,7 +1093,7 @@
  },
  {
   "id": "osm-node-1488582274",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kukes",
   "address": null,
@@ -1106,7 +1106,7 @@
  {
   "id": "osm-node-1768842991",
   "name": "JUKoil",
-  "companySlug": "jukoil",
+  "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
   "lat": 42.3363038,
@@ -1118,7 +1118,7 @@
  {
   "id": "osm-node-1809820473",
   "name": "eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "kukes",
   "address": null,
   "lat": 42.0967998,
@@ -1141,7 +1141,7 @@
  },
  {
   "id": "osm-node-1819365002",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "burrel",
   "address": null,
@@ -1153,7 +1153,7 @@
  },
  {
   "id": "osm-node-1819365144",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "burrel",
   "address": null,
@@ -1177,7 +1177,7 @@
  },
  {
   "id": "osm-node-1847067862",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "puke",
   "address": null,
@@ -1201,7 +1201,7 @@
  },
  {
   "id": "osm-node-1975559999",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "burrel",
   "address": null,
@@ -1213,7 +1213,7 @@
  },
  {
   "id": "osm-node-2086091703",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bajram-curri",
   "address": null,
@@ -1273,7 +1273,7 @@
  },
  {
   "id": "osm-node-2367041433",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lac",
   "address": null,
@@ -1285,7 +1285,7 @@
  },
  {
   "id": "osm-node-2370287986",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -1297,7 +1297,7 @@
  },
  {
   "id": "osm-node-2371732375",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": null,
@@ -1309,7 +1309,7 @@
  },
  {
   "id": "osm-node-2376139365",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "mamurras",
   "address": null,
@@ -1345,7 +1345,7 @@
  },
  {
   "id": "osm-node-2379964288",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "divjake",
   "address": null,
@@ -1357,7 +1357,7 @@
  },
  {
   "id": "osm-node-2405791999",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "memaliaj",
   "address": null,
@@ -1369,7 +1369,7 @@
  },
  {
   "id": "osm-node-2405792125",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "memaliaj",
   "address": null,
@@ -1381,7 +1381,7 @@
  },
  {
   "id": "osm-node-2407923344",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
@@ -1405,7 +1405,7 @@
  },
  {
   "id": "osm-node-2427372815",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
@@ -1418,7 +1418,7 @@
  {
   "id": "osm-node-2427372818",
   "name": "BOLV",
-  "companySlug": "bolv",
+  "companySlug": "bolv-oil",
   "citySlug": "berat",
   "address": null,
   "lat": 40.7008521,
@@ -1478,7 +1478,7 @@
  {
   "id": "osm-node-2458243965",
   "name": "Marsok Oil",
-  "companySlug": "marsok-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0840273,
@@ -1562,7 +1562,7 @@
  {
   "id": "osm-node-2459535975",
   "name": "Likometa Oil",
-  "companySlug": "likometa-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
   "lat": 40.7650324,
@@ -1598,7 +1598,7 @@
  {
   "id": "osm-node-2460816899",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "kucove",
   "address": null,
   "lat": 40.7533753,
@@ -1621,7 +1621,7 @@
  },
  {
   "id": "osm-node-2460817122",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -1633,7 +1633,7 @@
  },
  {
   "id": "osm-node-2460817177",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -1657,7 +1657,7 @@
  },
  {
   "id": "osm-node-2462017332",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
@@ -1670,7 +1670,7 @@
  {
   "id": "osm-node-2462051758",
   "name": "Xhaxo Oil",
-  "companySlug": "xhaxo-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
   "lat": 40.6612323,
@@ -1694,7 +1694,7 @@
  {
   "id": "osm-node-2464063142",
   "name": "Euro Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "euro-petrol",
   "citySlug": "berat",
   "address": null,
   "lat": 40.6100755,
@@ -1705,7 +1705,7 @@
  },
  {
   "id": "osm-node-2464063145",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
@@ -1742,7 +1742,7 @@
  {
   "id": "osm-node-2493498296",
   "name": "BP",
-  "companySlug": "bp",
+  "companySlug": "te-pavarura",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.8753197,
@@ -1777,7 +1777,7 @@
  },
  {
   "id": "osm-node-2493908723",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -1801,7 +1801,7 @@
  },
  {
   "id": "osm-node-2499258131",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": null,
@@ -1814,7 +1814,7 @@
  {
   "id": "osm-node-2606629073",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "memaliaj",
   "address": null,
   "lat": 40.3498828,
@@ -1873,7 +1873,7 @@
  },
  {
   "id": "osm-node-2724958460",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "maliq",
   "address": null,
@@ -1885,7 +1885,7 @@
  },
  {
   "id": "osm-node-2724958464",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "maliq",
   "address": null,
@@ -1909,7 +1909,7 @@
  },
  {
   "id": "osm-node-2859788107",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
@@ -1921,7 +1921,7 @@
  },
  {
   "id": "osm-node-3109011648",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -1934,7 +1934,7 @@
  {
   "id": "osm-node-3360291095",
   "name": "Eurogaz",
-  "companySlug": "eurogaz",
+  "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.8664343,
@@ -1957,7 +1957,7 @@
  },
  {
   "id": "osm-node-3361842652",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -1993,7 +1993,7 @@
  },
  {
   "id": "osm-node-3361843208",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -2005,7 +2005,7 @@
  },
  {
   "id": "osm-node-3361843335",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -2017,7 +2017,7 @@
  },
  {
   "id": "osm-node-3361843541",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -2041,7 +2041,7 @@
  },
  {
   "id": "osm-node-3499245734",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -2078,7 +2078,7 @@
  {
   "id": "osm-node-3508443838",
   "name": "ELDA",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "fushe-kruje",
   "address": "SH52",
   "lat": 41.4638461,
@@ -2126,7 +2126,7 @@
  {
   "id": "osm-node-3767470793",
   "name": "Kokaj 3B",
-  "companySlug": "kokaj",
+  "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
   "lat": 42.3352629,
@@ -2150,7 +2150,7 @@
  {
   "id": "osm-node-3914608365",
   "name": "IP",
-  "companySlug": "gruppo-api",
+  "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.0578987,
@@ -2210,7 +2210,7 @@
  {
   "id": "osm-node-4327916802",
   "name": "Gega oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.0153195,
@@ -2293,7 +2293,7 @@
  },
  {
   "id": "osm-node-4348558996",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -2318,7 +2318,7 @@
  {
   "id": "osm-node-4378886601",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "kukes",
   "address": null,
   "lat": 42.0811858,
@@ -2438,7 +2438,7 @@
  {
   "id": "osm-node-4379150695",
   "name": "Krasniqi",
-  "companySlug": "krasniqi",
+  "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
   "lat": 40.6996543,
@@ -2485,7 +2485,7 @@
  },
  {
   "id": "osm-node-4379188397",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -2509,7 +2509,7 @@
  },
  {
   "id": "osm-node-4379221490",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -2533,7 +2533,7 @@
  },
  {
   "id": "osm-node-4380692591",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
@@ -2546,7 +2546,7 @@
  {
   "id": "osm-node-4394015452",
   "name": "Eida",
-  "companySlug": "elda",
+  "companySlug": "eida",
   "citySlug": "pogradec",
   "address": null,
   "lat": 41.0712114,
@@ -2594,7 +2594,7 @@
  {
   "id": "osm-node-4396572180",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "korce",
   "address": null,
   "lat": 40.6258967,
@@ -2738,7 +2738,7 @@
  {
   "id": "osm-node-4407351026",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.9629159,
@@ -2858,7 +2858,7 @@
  {
   "id": "osm-node-4416514829",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "vore",
   "address": null,
   "lat": 41.440512,
@@ -2881,7 +2881,7 @@
  },
  {
   "id": "osm-node-4416586281",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lac",
   "address": null,
@@ -2894,7 +2894,7 @@
  {
   "id": "osm-node-4416805710",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 41.9522711,
@@ -2917,7 +2917,7 @@
  },
  {
   "id": "osm-node-4422273294",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -2929,7 +2929,7 @@
  },
  {
   "id": "osm-node-4439733291",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "librazhd",
   "address": null,
@@ -2954,7 +2954,7 @@
  {
   "id": "osm-node-4515054890",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "kamez",
   "address": null,
   "lat": 41.3725591,
@@ -3026,7 +3026,7 @@
  {
   "id": "osm-node-4539472099",
   "name": "GEGA OIL",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.084146,
@@ -3109,7 +3109,7 @@
  },
  {
   "id": "osm-node-4709171974",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "delvine",
   "address": null,
@@ -3157,7 +3157,7 @@
  },
  {
   "id": "osm-node-4903938386",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "konispol",
   "address": null,
@@ -3169,7 +3169,7 @@
  },
  {
   "id": "osm-node-4956356980",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "himare",
   "address": null,
@@ -3181,7 +3181,7 @@
  },
  {
   "id": "osm-node-4958795150",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "himare",
   "address": null,
@@ -3205,7 +3205,7 @@
  },
  {
   "id": "osm-node-503689148",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kruje",
   "address": null,
@@ -3218,7 +3218,7 @@
  {
   "id": "osm-node-5101200726",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "pogradec",
   "address": null,
   "lat": 40.8987895,
@@ -3301,7 +3301,7 @@
  },
  {
   "id": "osm-node-5105952426",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -3325,7 +3325,7 @@
  },
  {
   "id": "osm-node-5115150767",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": null,
@@ -3337,7 +3337,7 @@
  },
  {
   "id": "osm-node-5182258438",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kukes",
   "address": null,
@@ -3350,7 +3350,7 @@
  {
   "id": "osm-node-5195377121",
   "name": "Bolv-Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "patos",
   "address": null,
   "lat": 40.7424731,
@@ -3410,7 +3410,7 @@
  {
   "id": "osm-node-5527396515",
   "name": "Gega oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.015771,
@@ -3446,7 +3446,7 @@
  {
   "id": "osm-node-5582273728",
   "name": "Bolv oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.4761545,
@@ -3493,7 +3493,7 @@
  },
  {
   "id": "osm-node-5587938022",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -3590,7 +3590,7 @@
  {
   "id": "osm-node-5591729324",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "fier",
   "address": null,
   "lat": 40.7174898,
@@ -3638,7 +3638,7 @@
  {
   "id": "osm-node-5591936225",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0808759,
@@ -3661,7 +3661,7 @@
  },
  {
   "id": "osm-node-5591947521",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -3685,7 +3685,7 @@
  },
  {
   "id": "osm-node-5592030321",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "delvine",
   "address": null,
@@ -3709,7 +3709,7 @@
  },
  {
   "id": "osm-node-5592038533",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "sarande",
   "address": null,
@@ -3733,7 +3733,7 @@
  },
  {
   "id": "osm-node-5592126522",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "sarande",
   "address": null,
@@ -3757,7 +3757,7 @@
  },
  {
   "id": "osm-node-5593815822",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "sarande",
   "address": null,
@@ -3769,7 +3769,7 @@
  },
  {
   "id": "osm-node-5593829623",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "delvine",
   "address": null,
@@ -3781,7 +3781,7 @@
  },
  {
   "id": "osm-node-5593832921",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "delvine",
   "address": null,
@@ -3794,7 +3794,7 @@
  {
   "id": "osm-node-5598059822",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "erseke",
   "address": null,
   "lat": 40.1544709,
@@ -3842,7 +3842,7 @@
  {
   "id": "osm-node-5599746424",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "maliq",
   "address": null,
   "lat": 40.678418,
@@ -3878,7 +3878,7 @@
  {
   "id": "osm-node-5599746436",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "pogradec",
   "address": null,
   "lat": 40.8857636,
@@ -3914,7 +3914,7 @@
  {
   "id": "osm-node-5599757123",
   "name": "Braka",
-  "companySlug": "te-pavarura",
+  "companySlug": "braka-oil",
   "citySlug": "maliq",
   "address": null,
   "lat": 40.702173,
@@ -3937,7 +3937,7 @@
  },
  {
   "id": "osm-node-5599757129",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "maliq",
   "address": null,
@@ -3961,7 +3961,7 @@
  },
  {
   "id": "osm-node-5599757132",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "pogradec",
   "address": null,
@@ -3997,7 +3997,7 @@
  },
  {
   "id": "osm-node-5599780122",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "pogradec",
   "address": null,
@@ -4009,7 +4009,7 @@
  },
  {
   "id": "osm-node-5599804021",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "pogradec",
   "address": null,
@@ -4021,7 +4021,7 @@
  },
  {
   "id": "osm-node-5719685530",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -4033,7 +4033,7 @@
  },
  {
   "id": "osm-node-5719685533",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -4045,7 +4045,7 @@
  },
  {
   "id": "osm-node-5719685541",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
@@ -4057,7 +4057,7 @@
  },
  {
   "id": "osm-node-5719685624",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -4069,7 +4069,7 @@
  },
  {
   "id": "osm-node-5726059937",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
@@ -4081,7 +4081,7 @@
  },
  {
   "id": "osm-node-5729828021",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
@@ -4129,7 +4129,7 @@
  },
  {
   "id": "osm-node-5992948089",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kruje",
   "address": null,
@@ -4141,7 +4141,7 @@
  },
  {
   "id": "osm-node-5992948093",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kruje",
   "address": null,
@@ -4202,7 +4202,7 @@
  {
   "id": "osm-node-6053785597",
   "name": "BOLV",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "peqin",
   "address": null,
   "lat": 41.0463171,
@@ -4213,7 +4213,7 @@
  },
  {
   "id": "osm-node-6053785598",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "peqin",
   "address": null,
@@ -4237,7 +4237,7 @@
  },
  {
   "id": "osm-node-6053786685",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -4250,7 +4250,7 @@
  {
   "id": "osm-node-6053786693",
   "name": "BOLV",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "peqin",
   "address": null,
   "lat": 41.0461792,
@@ -4286,7 +4286,7 @@
  {
   "id": "osm-node-6053936787",
   "name": "Autogrill SIAL",
-  "companySlug": "sial",
+  "companySlug": "te-pavarura",
   "citySlug": "peqin",
   "address": null,
   "lat": 41.0608324,
@@ -4321,7 +4321,7 @@
  },
  {
   "id": "osm-node-6053950785",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "cerrik",
   "address": null,
@@ -4333,7 +4333,7 @@
  },
  {
   "id": "osm-node-6053950787",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "cerrik",
   "address": null,
@@ -4357,7 +4357,7 @@
  },
  {
   "id": "osm-node-6053950793",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -4369,7 +4369,7 @@
  },
  {
   "id": "osm-node-6053950794",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -4381,7 +4381,7 @@
  },
  {
   "id": "osm-node-6054062007",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "librazhd",
   "address": null,
@@ -4405,7 +4405,7 @@
  },
  {
   "id": "osm-node-6054062372",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -4417,7 +4417,7 @@
  },
  {
   "id": "osm-node-6054062373",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -4430,7 +4430,7 @@
  {
   "id": "osm-node-6054062374",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "librazhd",
   "address": null,
   "lat": 41.1656575,
@@ -4441,7 +4441,7 @@
  },
  {
   "id": "osm-node-6054062375",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "librazhd",
   "address": null,
@@ -4453,7 +4453,7 @@
  },
  {
   "id": "osm-node-6054062376",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "pogradec",
   "address": null,
@@ -4465,7 +4465,7 @@
  },
  {
   "id": "osm-node-6054062378",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "pogradec",
   "address": null,
@@ -4478,7 +4478,7 @@
  {
   "id": "osm-node-6054062379",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "pogradec",
   "address": null,
   "lat": 40.9174224,
@@ -4514,7 +4514,7 @@
  {
   "id": "osm-node-6054062384",
   "name": "Eida",
-  "companySlug": "elda",
+  "companySlug": "eida",
   "citySlug": "korce",
   "address": null,
   "lat": 40.6202228,
@@ -4526,7 +4526,7 @@
  {
   "id": "osm-node-6054075937",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "pogradec",
   "address": null,
   "lat": 40.9612237,
@@ -4573,7 +4573,7 @@
  },
  {
   "id": "osm-node-6054090090",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "korce",
   "address": null,
@@ -4586,7 +4586,7 @@
  {
   "id": "osm-node-6160323588",
   "name": "Braka-oil Fier",
-  "companySlug": "te-pavarura",
+  "companySlug": "braka-oil",
   "citySlug": "fier",
   "address": "Rruga Nacionale Fier-Berat",
   "lat": 40.7184755,
@@ -4813,7 +4813,7 @@
  },
  {
   "id": "osm-node-6809764160",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Artan Boriçi",
@@ -4849,7 +4849,7 @@
  },
  {
   "id": "osm-node-6828053356",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Rruga e Durrësit",
@@ -4910,7 +4910,7 @@
  {
   "id": "osm-node-6837039817",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "elbasan",
   "address": null,
   "lat": 41.1052036,
@@ -4922,7 +4922,7 @@
  {
   "id": "osm-node-6837039818",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": null,
   "lat": 41.248516,
@@ -4958,7 +4958,7 @@
  {
   "id": "osm-node-6844882192",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.4435825,
@@ -5017,7 +5017,7 @@
  },
  {
   "id": "osm-node-6844882609",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
@@ -5042,7 +5042,7 @@
  {
   "id": "osm-node-6844882688",
   "name": "Q8",
-  "companySlug": "te-pavarura",
+  "companySlug": "q8",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.4462625,
@@ -5065,7 +5065,7 @@
  },
  {
   "id": "osm-node-6851519797",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
@@ -5090,7 +5090,7 @@
  {
   "id": "osm-node-6860174689",
   "name": "Gega oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "vlore",
   "address": null,
   "lat": 40.4572635,
@@ -5149,7 +5149,7 @@
  },
  {
   "id": "osm-node-6862833885",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -5161,7 +5161,7 @@
  },
  {
   "id": "osm-node-6866329491",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -5186,7 +5186,7 @@
  {
   "id": "osm-node-6868161293",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "vlore",
   "address": null,
   "lat": 40.3544962,
@@ -5198,7 +5198,7 @@
  {
   "id": "osm-node-6869583385",
   "name": "Gega oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "vlore",
   "address": null,
   "lat": 40.4766397,
@@ -5222,7 +5222,7 @@
  {
   "id": "osm-node-6869585686",
   "name": "Bajaj Oil",
-  "companySlug": "bajaj-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": "SH4 Gjirokastër",
   "lat": 40.0865388,
@@ -5234,7 +5234,7 @@
  {
   "id": "osm-node-6869585687",
   "name": "Gega oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0739153,
@@ -5269,7 +5269,7 @@
  },
  {
   "id": "osm-node-6870418885",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -5293,7 +5293,7 @@
  },
  {
   "id": "osm-node-6870927285",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -5306,7 +5306,7 @@
  {
   "id": "osm-node-6870927589",
   "name": "Bolv-Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.873587,
@@ -5354,7 +5354,7 @@
  {
   "id": "osm-node-7040399675",
   "name": "Emanuel Gas Petrol",
-  "companySlug": "emanuel-gas-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.8143222,
@@ -5389,7 +5389,7 @@
  },
  {
   "id": "osm-node-727765480",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": null,
@@ -5401,7 +5401,7 @@
  },
  {
   "id": "osm-node-727765484",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": null,
@@ -5425,8 +5425,8 @@
  },
  {
   "id": "osm-node-727765489",
-  "name": "Stacione të pavarura",
-  "companySlug": "te-pavarura",
+  "name": "Elda",
+  "companySlug": "elda",
   "citySlug": "tirane",
   "address": null,
   "lat": 41.2353913,
@@ -5437,7 +5437,7 @@
  },
  {
   "id": "osm-node-727765494",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": null,
@@ -5510,7 +5510,7 @@
  {
   "id": "osm-node-729704929",
   "name": "Eida",
-  "companySlug": "elda",
+  "companySlug": "eida",
   "citySlug": "elbasan",
   "address": null,
   "lat": 41.1312506,
@@ -5521,7 +5521,7 @@
  },
  {
   "id": "osm-node-729704936",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -5534,7 +5534,7 @@
  {
   "id": "osm-node-729704940",
   "name": "Blue Energy",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "elbasan",
   "address": "Elbasan",
   "lat": 41.1021737,
@@ -5545,8 +5545,8 @@
  },
  {
   "id": "osm-node-729704953",
-  "name": "Stacione të pavarura",
-  "companySlug": "te-pavarura",
+  "name": "Elda",
+  "companySlug": "elda",
   "citySlug": "librazhd",
   "address": null,
   "lat": 41.1000206,
@@ -5557,7 +5557,7 @@
  },
  {
   "id": "osm-node-7713937885",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -5570,7 +5570,7 @@
  {
   "id": "osm-node-7775834486",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.0157248,
@@ -5581,7 +5581,7 @@
  },
  {
   "id": "osm-node-7829518750",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gramsh",
   "address": null,
@@ -5641,7 +5641,7 @@
  },
  {
   "id": "osm-node-7968417004",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kukes",
   "address": null,
@@ -5653,7 +5653,7 @@
  },
  {
   "id": "osm-node-7968418728",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kukes",
   "address": null,
@@ -5665,7 +5665,7 @@
  },
  {
   "id": "osm-node-7968419666",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "puke",
   "address": null,
@@ -5713,7 +5713,7 @@
  },
  {
   "id": "osm-node-7968426485",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "peshkopi",
   "address": null,
@@ -5737,7 +5737,7 @@
  },
  {
   "id": "osm-node-8026493433",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
@@ -5810,7 +5810,7 @@
  {
   "id": "osm-node-9035636692",
   "name": "Gega",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "bajram-curri",
   "address": null,
   "lat": 42.3567839,
@@ -5858,7 +5858,7 @@
  {
   "id": "osm-node-9117387859",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "puke",
   "address": null,
   "lat": 42.0469047,
@@ -5894,7 +5894,7 @@
  {
   "id": "osm-node-9124938722",
   "name": "Gega",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.456766,
@@ -5917,7 +5917,7 @@
  },
  {
   "id": "osm-node-9128749485",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kruje",
   "address": null,
@@ -5978,7 +5978,7 @@
  {
   "id": "osm-node-9128750019",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "tirane",
   "address": null,
   "lat": 41.3302633,
@@ -6002,7 +6002,7 @@
  {
   "id": "osm-node-9138114319",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "durres",
   "address": null,
   "lat": 41.3093003,
@@ -6014,7 +6014,7 @@
  {
   "id": "osm-node-9153931175",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "lushnje",
   "address": null,
   "lat": 40.9142935,
@@ -6025,7 +6025,7 @@
  },
  {
   "id": "osm-node-9153931176",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": null,
@@ -6061,7 +6061,7 @@
  },
  {
   "id": "osm-node-9153938486",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
@@ -6073,7 +6073,7 @@
  },
  {
   "id": "osm-node-9153939459",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": null,
@@ -6086,7 +6086,7 @@
  {
   "id": "osm-node-9153939735",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0630283,
@@ -6097,7 +6097,7 @@
  },
  {
   "id": "osm-node-9153942932",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
@@ -6121,7 +6121,7 @@
  },
  {
   "id": "osm-node-9153948918",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "patos",
   "address": null,
@@ -6133,7 +6133,7 @@
  },
  {
   "id": "osm-node-9153949034",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "patos",
   "address": null,
@@ -6157,7 +6157,7 @@
  },
  {
   "id": "osm-node-9155652018",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
@@ -6169,7 +6169,7 @@
  },
  {
   "id": "osm-node-9161308519",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "librazhd",
   "address": null,
@@ -6181,7 +6181,7 @@
  },
  {
   "id": "osm-node-9164471375",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -6193,7 +6193,7 @@
  },
  {
   "id": "osm-node-9165267317",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
@@ -6205,7 +6205,7 @@
  },
  {
   "id": "osm-node-9177111211",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "mamurras",
   "address": null,
@@ -6217,7 +6217,7 @@
  },
  {
   "id": "osm-node-9177117819",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "mamurras",
   "address": null,
@@ -6229,7 +6229,7 @@
  },
  {
   "id": "osm-node-9183471215",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "burrel",
   "address": null,
@@ -6241,7 +6241,7 @@
  },
  {
   "id": "osm-node-9200216017",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "maliq",
   "address": null,
@@ -6313,7 +6313,7 @@
  },
  {
   "id": "osm-node-9282711766",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "divjake",
   "address": null,
@@ -6325,7 +6325,7 @@
  },
  {
   "id": "osm-node-9282711771",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "rrogozhine",
   "address": null,
@@ -6337,7 +6337,7 @@
  },
  {
   "id": "osm-node-9282711774",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "rrogozhine",
   "address": null,
@@ -6349,7 +6349,7 @@
  },
  {
   "id": "osm-node-9439732698",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6361,7 +6361,7 @@
  },
  {
   "id": "osm-node-9641616397",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6373,7 +6373,7 @@
  },
  {
   "id": "osm-node-9641644997",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6385,7 +6385,7 @@
  },
  {
   "id": "osm-node-9641644998",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6397,7 +6397,7 @@
  },
  {
   "id": "osm-node-9641644999",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6409,7 +6409,7 @@
  },
  {
   "id": "osm-node-9641645000",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6421,7 +6421,7 @@
  },
  {
   "id": "osm-node-9641645001",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6433,7 +6433,7 @@
  },
  {
   "id": "osm-node-9641645002",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "ballsh",
   "address": null,
@@ -6446,7 +6446,7 @@
  {
   "id": "osm-node-9757539400",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "tirane",
   "address": "Rruga Bardhyl Tirana",
   "lat": 41.3377585,
@@ -6494,7 +6494,7 @@
  {
   "id": "osm-node-9819780780",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "erseke",
   "address": null,
   "lat": 40.3415819,
@@ -6518,7 +6518,7 @@
  {
   "id": "osm-node-9841444075",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.8507566,
@@ -6553,7 +6553,7 @@
  },
  {
   "id": "osm-node-9856447838",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bilisht",
   "address": null,
@@ -6686,7 +6686,7 @@
  {
   "id": "osm-way-1041395880",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "permet",
   "address": null,
   "lat": 40.2437224,
@@ -6781,7 +6781,7 @@
  },
  {
   "id": "osm-way-1255775281",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -6793,7 +6793,7 @@
  },
  {
   "id": "osm-way-1262763650",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": null,
@@ -6829,7 +6829,7 @@
  },
  {
   "id": "osm-way-1303279756",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": null,
@@ -6841,7 +6841,7 @@
  },
  {
   "id": "osm-way-1305792709",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
@@ -6866,7 +6866,7 @@
  {
   "id": "osm-way-1311116946",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0630177,
@@ -6889,7 +6889,7 @@
  },
  {
   "id": "osm-way-1312093285",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
@@ -6938,7 +6938,7 @@
  {
   "id": "osm-way-1352436569",
   "name": "Micka Oil",
-  "companySlug": "micka-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": "Shëtitorja Indrit Cara Kavajë",
   "lat": 41.203396,
@@ -7010,7 +7010,7 @@
  {
   "id": "osm-way-1370373910",
   "name": "GEGA Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "elbasan",
   "address": null,
   "lat": 41.1128892,
@@ -7045,7 +7045,7 @@
  },
  {
   "id": "osm-way-1389178684",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "delvine",
   "address": null,
@@ -7069,7 +7069,7 @@
  },
  {
   "id": "osm-way-1434652574",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "korce",
   "address": null,
@@ -7081,7 +7081,7 @@
  },
  {
   "id": "osm-way-1434903592",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "maliq",
   "address": null,
@@ -7094,7 +7094,7 @@
  {
   "id": "osm-way-1464078000",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "lac",
   "address": null,
   "lat": 41.6888631,
@@ -7129,7 +7129,7 @@
  },
  {
   "id": "osm-way-1497482706",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -7141,7 +7141,7 @@
  },
  {
   "id": "osm-way-1500655143",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
@@ -7166,7 +7166,7 @@
  {
   "id": "osm-way-1511197391",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.9154427,
@@ -7201,7 +7201,7 @@
  },
  {
   "id": "osm-way-1547399838",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lac",
   "address": null,
@@ -7226,7 +7226,7 @@
  {
   "id": "osm-way-1559255723",
   "name": "Giga",
-  "companySlug": "giga",
+  "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
   "lat": 40.8280626,
@@ -7274,7 +7274,7 @@
  {
   "id": "osm-way-1561311378",
   "name": "Boci Oil",
-  "companySlug": "boci-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.4424528,
@@ -7285,7 +7285,7 @@
  },
  {
   "id": "osm-way-1561311379",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
@@ -7297,7 +7297,7 @@
  },
  {
   "id": "osm-way-1561314553",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
@@ -7309,7 +7309,7 @@
  },
  {
   "id": "osm-way-1561343415",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "rreshen",
   "address": null,
@@ -7321,7 +7321,7 @@
  },
  {
   "id": "osm-way-1561343419",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "rreshen",
   "address": null,
@@ -7333,7 +7333,7 @@
  },
  {
   "id": "osm-way-1561745367",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "cerrik",
   "address": null,
@@ -7346,7 +7346,7 @@
  {
   "id": "osm-way-1566876036",
   "name": "Stafa Oil",
-  "companySlug": "stafa-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
   "lat": 41.4998594,
@@ -7369,7 +7369,7 @@
  },
  {
   "id": "osm-way-1567761692",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "himare",
   "address": null,
@@ -7381,7 +7381,7 @@
  },
  {
   "id": "osm-way-1579118389",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "mamurras",
   "address": null,
@@ -7406,7 +7406,7 @@
  {
   "id": "osm-way-167061325",
   "name": "VPetrol",
-  "companySlug": "vpetrol",
+  "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3781727,
@@ -7442,7 +7442,7 @@
  {
   "id": "osm-way-172176827",
   "name": "Eroil",
-  "companySlug": "eroil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
   "lat": 41.3063135,
@@ -7454,7 +7454,7 @@
  {
   "id": "osm-way-177582866",
   "name": "Gazheli",
-  "companySlug": "fredi-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Asim Vokshi",
   "lat": 41.333909,
@@ -7477,7 +7477,7 @@
  },
  {
   "id": "osm-way-200369839",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": "Shkodër",
@@ -7550,7 +7550,7 @@
  {
   "id": "osm-way-240791569",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "peqin",
   "address": null,
   "lat": 41.0433154,
@@ -7574,7 +7574,7 @@
  {
   "id": "osm-way-241681264",
   "name": "Jetoil",
-  "companySlug": "jetoil",
+  "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0306224,
@@ -7598,7 +7598,7 @@
  {
   "id": "osm-way-241682742",
   "name": "Autostop",
-  "companySlug": "autostop",
+  "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0075717,
@@ -7610,7 +7610,7 @@
  {
   "id": "osm-way-254869058",
   "name": "Bolv",
-  "companySlug": "bolv",
+  "companySlug": "bolv-oil",
   "citySlug": "tepelene",
   "address": null,
   "lat": 40.277718,
@@ -7622,7 +7622,7 @@
  {
   "id": "osm-way-255157551",
   "name": "EIDA",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": "Bulevardi Gjergj Fishta Tirana",
   "lat": 41.3229915,
@@ -7634,7 +7634,7 @@
  {
   "id": "osm-way-255515033",
   "name": "ESP & OIL",
-  "companySlug": "esp-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "cerrik",
   "address": null,
   "lat": 41.0533781,
@@ -7681,7 +7681,7 @@
  },
  {
   "id": "osm-way-256356367",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
@@ -7718,7 +7718,7 @@
  {
   "id": "osm-way-256356373",
   "name": "Daku Oil",
-  "companySlug": "daku-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
   "lat": 41.3425694,
@@ -7754,7 +7754,7 @@
  {
   "id": "osm-way-266804352",
   "name": "Marizi & Co",
-  "companySlug": "marizi-co",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3401579,
@@ -7838,7 +7838,7 @@
  {
   "id": "osm-way-290324812",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "elbasan",
   "address": null,
   "lat": 41.0955874,
@@ -7874,7 +7874,7 @@
  {
   "id": "osm-way-295123951",
   "name": "Caushi Oil",
-  "companySlug": "caushi-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kucove",
   "address": null,
   "lat": 40.8446654,
@@ -7886,7 +7886,7 @@
  {
   "id": "osm-way-304848335",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.8489909,
@@ -7898,7 +7898,7 @@
  {
   "id": "osm-way-304932119",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0845701,
@@ -7909,7 +7909,7 @@
  },
  {
   "id": "osm-way-307928894",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "pogradec",
   "address": null,
@@ -7934,7 +7934,7 @@
  {
   "id": "osm-way-310596438",
   "name": "eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.0485924,
@@ -7969,7 +7969,7 @@
  },
  {
   "id": "osm-way-317664769",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -7981,7 +7981,7 @@
  },
  {
   "id": "osm-way-317885413",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "berat",
   "address": null,
@@ -7994,7 +7994,7 @@
  {
   "id": "osm-way-317915930",
   "name": "eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "shkoder",
   "address": "Shkodër",
   "lat": 42.0572288,
@@ -8006,7 +8006,7 @@
  {
   "id": "osm-way-317915946",
   "name": "BOLV OIL",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "shkoder",
   "address": "9 Shkodër",
   "lat": 42.0618451,
@@ -8029,7 +8029,7 @@
  },
  {
   "id": "osm-way-318663434",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -8126,7 +8126,7 @@
  {
   "id": "osm-way-331537933",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": "Rruga Dritan Hoxha Tirana",
   "lat": 41.3390612,
@@ -8138,7 +8138,7 @@
  {
   "id": "osm-way-331538928",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": "Rruga Dritan Hoxha Tirana",
   "lat": 41.3385236,
@@ -8198,7 +8198,7 @@
  {
   "id": "osm-way-332561780",
   "name": "JUKOIL",
-  "companySlug": "jukoil",
+  "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.0844862,
@@ -8209,7 +8209,7 @@
  },
  {
   "id": "osm-way-355219757",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tepelene",
   "address": null,
@@ -8282,7 +8282,7 @@
  {
   "id": "osm-way-355525184",
   "name": "Xhaxhi Oil",
-  "companySlug": "besmiri",
+  "companySlug": "te-pavarura",
   "citySlug": "elbasan",
   "address": "Elbasan",
   "lat": 41.1215091,
@@ -8330,7 +8330,7 @@
  {
   "id": "osm-way-360828263",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 41.9913787,
@@ -8353,7 +8353,7 @@
  },
  {
   "id": "osm-way-360886186",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
@@ -8389,7 +8389,7 @@
  },
  {
   "id": "osm-way-365105154",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -8510,7 +8510,7 @@
  {
   "id": "osm-way-374419704",
   "name": "GEGA OIL",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.0556495,
@@ -8558,7 +8558,7 @@
  {
   "id": "osm-way-388422572",
   "name": "GEGA OIL",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "shkoder",
   "address": null,
   "lat": 42.076646,
@@ -8582,7 +8582,7 @@
  {
   "id": "osm-way-396452902",
   "name": "Ergen Oil",
-  "companySlug": "ergen-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0601408,
@@ -8606,7 +8606,7 @@
  {
   "id": "osm-way-399011178",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "librazhd",
   "address": null,
   "lat": 41.1601889,
@@ -8618,7 +8618,7 @@
  {
   "id": "osm-way-405358755",
   "name": "Bolv Oil Karburant",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "fier",
   "address": "Rruga Skënderbeu Fier",
   "lat": 40.7346266,
@@ -8666,7 +8666,7 @@
  {
   "id": "osm-way-436201858",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.7686217,
@@ -8678,7 +8678,7 @@
  {
   "id": "osm-way-437123963",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.7780631,
@@ -8689,7 +8689,7 @@
  },
  {
   "id": "osm-way-440661167",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "peshkopi",
   "address": null,
@@ -8834,7 +8834,7 @@
  {
   "id": "osm-way-441972281",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "pogradec",
   "address": null,
   "lat": 40.8535629,
@@ -8858,7 +8858,7 @@
  {
   "id": "osm-way-442242203",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "korce",
   "address": null,
   "lat": 40.5737325,
@@ -8906,7 +8906,7 @@
  {
   "id": "osm-way-444008316",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "vlore",
   "address": null,
   "lat": 40.5069561,
@@ -9098,7 +9098,7 @@
  {
   "id": "osm-way-466541150",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": "Tirana",
   "lat": 41.2817188,
@@ -9122,7 +9122,7 @@
  {
   "id": "osm-way-468421540",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.1199394,
@@ -9134,7 +9134,7 @@
  {
   "id": "osm-way-469036060",
   "name": "Bolv Oil",
-  "companySlug": "bolv",
+  "companySlug": "bolv-oil",
   "citySlug": "kamez",
   "address": "Rruga 7 Nëntori 32 Tirana",
   "lat": 41.3428279,
@@ -9169,7 +9169,7 @@
  },
  {
   "id": "osm-way-481272264",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kukes",
   "address": null,
@@ -9217,7 +9217,7 @@
  },
  {
   "id": "osm-way-503413472",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "librazhd",
   "address": null,
@@ -9242,7 +9242,7 @@
  {
   "id": "osm-way-504405021",
   "name": "Start",
-  "companySlug": "ac-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "librazhd",
   "address": null,
   "lat": 41.1397947,
@@ -9254,7 +9254,7 @@
  {
   "id": "osm-way-504430641",
   "name": "elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "librazhd",
   "address": null,
   "lat": 41.1824623,
@@ -9265,7 +9265,7 @@
  },
  {
   "id": "osm-way-506008732",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "himare",
   "address": null,
@@ -9289,7 +9289,7 @@
  },
  {
   "id": "osm-way-509436277",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "bulqize",
   "address": null,
@@ -9301,7 +9301,7 @@
  },
  {
   "id": "osm-way-509488301",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "peshkopi",
   "address": null,
@@ -9422,7 +9422,7 @@
  {
   "id": "osm-way-516159875",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "mamurras",
   "address": null,
   "lat": 41.5589468,
@@ -9458,7 +9458,7 @@
  {
   "id": "osm-way-516863840",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "peshkopi",
   "address": null,
   "lat": 41.6820141,
@@ -9529,7 +9529,7 @@
  },
  {
   "id": "osm-way-541670495",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "delvine",
   "address": null,
@@ -9541,7 +9541,7 @@
  },
  {
   "id": "osm-way-543660604",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -9553,7 +9553,7 @@
  },
  {
   "id": "osm-way-543660610",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -9577,7 +9577,7 @@
  },
  {
   "id": "osm-way-543660695",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
@@ -9589,7 +9589,7 @@
  },
  {
   "id": "osm-way-543992204",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tepelene",
   "address": null,
@@ -9601,7 +9601,7 @@
  },
  {
   "id": "osm-way-543992208",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tepelene",
   "address": null,
@@ -9614,7 +9614,7 @@
  {
   "id": "osm-way-551973883",
   "name": "XH Petrol",
-  "companySlug": "xh-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": null,
   "lat": 41.1918888,
@@ -9661,7 +9661,7 @@
  },
  {
   "id": "osm-way-575469283",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Asim Vokshi",
@@ -9722,7 +9722,7 @@
  {
   "id": "osm-way-577519082",
   "name": "ESP & Oil",
-  "companySlug": "esp-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.5028151,
@@ -9733,7 +9733,7 @@
  },
  {
   "id": "osm-way-577519117",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
@@ -9757,7 +9757,7 @@
  },
  {
   "id": "osm-way-577519165",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "mamurras",
   "address": null,
@@ -9793,7 +9793,7 @@
  },
  {
   "id": "osm-way-577584987",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "mamurras",
   "address": null,
@@ -9805,7 +9805,7 @@
  },
  {
   "id": "osm-way-577589805",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lac",
   "address": null,
@@ -9866,7 +9866,7 @@
  {
   "id": "osm-way-577777726",
   "name": "Bolv Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.7734275,
@@ -9949,7 +9949,7 @@
  },
  {
   "id": "osm-way-584693902",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -9973,7 +9973,7 @@
  },
  {
   "id": "osm-way-587402727",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -9986,7 +9986,7 @@
  {
   "id": "osm-way-587402730",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.7416252,
@@ -9998,7 +9998,7 @@
  {
   "id": "osm-way-587402734",
   "name": "Elda",
-  "companySlug": "te-pavarura",
+  "companySlug": "elda",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.7411449,
@@ -10009,7 +10009,7 @@
  },
  {
   "id": "osm-way-587402735",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -10058,7 +10058,7 @@
  {
   "id": "osm-way-610606368",
   "name": "Mend Oil",
-  "companySlug": "mend-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": "Taulantia",
   "lat": 41.1829874,
@@ -10105,7 +10105,7 @@
  },
  {
   "id": "osm-way-677959834",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Kavajes",
@@ -10213,7 +10213,7 @@
  },
  {
   "id": "osm-way-706439587",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": "8 Fier",
@@ -10250,7 +10250,7 @@
  {
   "id": "osm-way-725210210",
   "name": "iFuel",
-  "companySlug": "ifuel",
+  "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Odhise Paskali Tirana",
   "lat": 41.3349559,
@@ -10273,7 +10273,7 @@
  },
  {
   "id": "osm-way-725869480",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Bilal Troksi",
@@ -10286,7 +10286,7 @@
  {
   "id": "osm-way-725945164",
   "name": "iFuel",
-  "companySlug": "ifuel",
+  "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Sadik Petrela Tirana",
   "lat": 41.3353804,
@@ -10310,7 +10310,7 @@
  {
   "id": "osm-way-725967336",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "tirane",
   "address": "Rruga Ali Shefqeti Tirana",
   "lat": 41.3346763,
@@ -10430,7 +10430,7 @@
  {
   "id": "osm-way-727877378",
   "name": "Hotel",
-  "companySlug": "hotel",
+  "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": "Shetitorja e Stadiumit",
   "lat": 40.9344149,
@@ -10466,7 +10466,7 @@
  {
   "id": "osm-way-727895948",
   "name": "Dorati Oil",
-  "companySlug": "dorati-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "fier",
   "address": null,
   "lat": 40.6261969,
@@ -10634,7 +10634,7 @@
  {
   "id": "osm-way-728193307",
   "name": "Adi gaz",
-  "companySlug": "klevi",
+  "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": "Rruga Kryemdhej-Golem Golem",
   "lat": 41.2511684,
@@ -10682,7 +10682,7 @@
  {
   "id": "osm-way-728208726",
   "name": "Micka Oil",
-  "companySlug": "micka-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": "Shëtitorja Indrit Cara Kavajë",
   "lat": 41.203494,
@@ -10694,7 +10694,7 @@
  {
   "id": "osm-way-728794042",
   "name": "MB Muka",
-  "companySlug": "mb-muka",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
   "lat": 41.3435936,
@@ -10706,7 +10706,7 @@
  {
   "id": "osm-way-728795486",
   "name": "Roni Oil",
-  "companySlug": "roni-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Rruga e Durrësit",
   "lat": 41.3422549,
@@ -10742,7 +10742,7 @@
  {
   "id": "osm-way-728808092",
   "name": "Lila Oil",
-  "companySlug": "lila-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
   "lat": 41.3475723,
@@ -10778,7 +10778,7 @@
  {
   "id": "osm-way-728883355",
   "name": "Miresevini",
-  "companySlug": "miresevini",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Martin Camaj",
   "lat": 41.3206949,
@@ -10790,7 +10790,7 @@
  {
   "id": "osm-way-728891350",
   "name": "Lekli",
-  "companySlug": "lekli",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Adria",
   "lat": 41.3172777,
@@ -10814,7 +10814,7 @@
  {
   "id": "osm-way-728902865",
   "name": "Lukoil",
-  "companySlug": "lukoil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3545757,
@@ -10826,7 +10826,7 @@
  {
   "id": "osm-way-729122888",
   "name": "BOLV Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.115276,
@@ -10850,7 +10850,7 @@
  {
   "id": "osm-way-729134613",
   "name": "Auto Gas",
-  "companySlug": "auto-gas",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Petrit Llaftiu",
   "lat": 41.3378126,
@@ -10874,7 +10874,7 @@
  {
   "id": "osm-way-729166738",
   "name": "Penta Oil",
-  "companySlug": "penta-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": null,
   "lat": 41.1564982,
@@ -10898,7 +10898,7 @@
  {
   "id": "osm-way-729185831",
   "name": "Veliaj Petrol",
-  "companySlug": "vpetrol",
+  "companySlug": "veliaj-petrol",
   "citySlug": "lushnje",
   "address": "Rruga E Fierit",
   "lat": 40.9232308,
@@ -10910,7 +10910,7 @@
  {
   "id": "osm-way-729195076",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "kamez",
   "address": "Rruga Bylis Kashar",
   "lat": 41.3465239,
@@ -10922,7 +10922,7 @@
  {
   "id": "osm-way-730008918",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "tirane",
   "address": "Bulevardi Zhan d'Ark Tirana",
   "lat": 41.3303779,
@@ -10934,7 +10934,7 @@
  {
   "id": "osm-way-730012776",
   "name": "Ferra Oil",
-  "companySlug": "ferra-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Bajram Tusha",
   "lat": 41.3268889,
@@ -10970,7 +10970,7 @@
  {
   "id": "osm-way-730020497",
   "name": "Fjortes",
-  "companySlug": "fjortes",
+  "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": "Rruga Demokracia",
   "lat": 40.4778192,
@@ -11006,7 +11006,7 @@
  {
   "id": "osm-way-730036396",
   "name": "AB Hushi Oil",
-  "companySlug": "ab-hushi-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Rruga e Durrësit",
   "lat": 41.3362377,
@@ -11017,7 +11017,7 @@
  },
  {
   "id": "osm-way-730038388",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Llazi Miho",
@@ -11066,7 +11066,7 @@
  {
   "id": "osm-way-730235641",
   "name": "Braka",
-  "companySlug": "braka",
+  "companySlug": "braka-oil",
   "citySlug": "tirane",
   "address": "Rruga Llazi Miho",
   "lat": 41.3135017,
@@ -11090,7 +11090,7 @@
  {
   "id": "osm-way-730242214",
   "name": "Pura Oil",
-  "companySlug": "pura-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Vath Turja",
   "lat": 41.3486149,
@@ -11126,7 +11126,7 @@
  {
   "id": "osm-way-730259562",
   "name": "AGOIL",
-  "companySlug": "agoil",
+  "companySlug": "te-pavarura",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0424761,
@@ -11197,7 +11197,7 @@
  },
  {
   "id": "osm-way-730320459",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kavaje",
   "address": null,
@@ -11210,7 +11210,7 @@
  {
   "id": "osm-way-730324999",
   "name": "Krasniqi",
-  "companySlug": "krasniqi",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3476053,
@@ -11246,7 +11246,7 @@
  {
   "id": "osm-way-730786855",
   "name": "Auto Gas",
-  "companySlug": "auto-gas",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Bajram Tusha",
   "lat": 41.3242989,
@@ -11258,7 +11258,7 @@
  {
   "id": "osm-way-730831007",
   "name": "Avi Oil",
-  "companySlug": "avi-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
   "lat": 40.4919917,
@@ -11294,7 +11294,7 @@
  {
   "id": "osm-way-730854812",
   "name": "S Petrol",
-  "companySlug": "s-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": null,
   "lat": 41.3857576,
@@ -11354,7 +11354,7 @@
  {
   "id": "osm-way-730874671",
   "name": "Shaba Oil",
-  "companySlug": "shaba-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
   "lat": 41.2859714,
@@ -11390,7 +11390,7 @@
  {
   "id": "osm-way-731120546",
   "name": "Lila Oil",
-  "companySlug": "lila-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3703977,
@@ -11402,7 +11402,7 @@
  {
   "id": "osm-way-731122707",
   "name": "Hen Oil",
-  "companySlug": "hen-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3697661,
@@ -11414,7 +11414,7 @@
  {
   "id": "osm-way-731125992",
   "name": "Nuri Petrol",
-  "companySlug": "nuri-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
   "lat": 41.2664398,
@@ -11462,7 +11462,7 @@
  {
   "id": "osm-way-731133178",
   "name": "Vola Oil",
-  "companySlug": "vola-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "vlore",
   "address": null,
   "lat": 40.4551399,
@@ -11486,7 +11486,7 @@
  {
   "id": "osm-way-731157801",
   "name": "IP Gruppo Api",
-  "companySlug": "ip-gruppo-api",
+  "companySlug": "ip",
   "citySlug": "shijak",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3498714,
@@ -11546,7 +11546,7 @@
  {
   "id": "osm-way-731190403",
   "name": "Jet Oil",
-  "companySlug": "jet-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": null,
   "lat": 40.8872995,
@@ -11558,7 +11558,7 @@
  {
   "id": "osm-way-731201518",
   "name": "Vetrol Petrol",
-  "companySlug": "vetrol-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": "SH4",
   "lat": 40.8526327,
@@ -11569,7 +11569,7 @@
  },
  {
   "id": "osm-way-731205635",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": null,
@@ -11582,7 +11582,7 @@
  {
   "id": "osm-way-731209292",
   "name": "Joti Oil",
-  "companySlug": "jet-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": null,
   "lat": 40.8863032,
@@ -11618,7 +11618,7 @@
  {
   "id": "osm-way-731213421",
   "name": "Nike Petrol",
-  "companySlug": "nike-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": "Rruga E Fierit",
   "lat": 40.9290121,
@@ -11630,7 +11630,7 @@
  {
   "id": "osm-way-731214850",
   "name": "El'Don Park",
-  "companySlug": "nike-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "lushnje",
   "address": "Rruga E Beratit",
   "lat": 40.9295296,
@@ -11654,7 +11654,7 @@
  {
   "id": "osm-way-732439141",
   "name": "Bolv",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "tirane",
   "address": "Rruga Pavarsia Tirana",
   "lat": 41.3416637,
@@ -11713,7 +11713,7 @@
  },
  {
   "id": "osm-way-733104909",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": "Rruga Egnatia Tirana",
@@ -11726,7 +11726,7 @@
  {
   "id": "osm-way-733110440",
   "name": "Kuka Oil",
-  "companySlug": "kuka-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": null,
   "lat": 41.35834,
@@ -11738,7 +11738,7 @@
  {
   "id": "osm-way-733130922",
   "name": "Olsi Oil",
-  "companySlug": "olsi-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kamez",
   "address": "Bulevardi Blu",
   "lat": 41.3788673,
@@ -11810,7 +11810,7 @@
  {
   "id": "osm-way-733399298",
   "name": "Shika Oil",
-  "companySlug": "shika-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Rruga Ali Shika",
   "lat": 41.3555101,
@@ -11822,7 +11822,7 @@
  {
   "id": "osm-way-733409386",
   "name": "Braka",
-  "companySlug": "braka",
+  "companySlug": "braka-oil",
   "citySlug": "tirane",
   "address": "Rruga Frang Bardhi",
   "lat": 41.315886,
@@ -11858,7 +11858,7 @@
  {
   "id": "osm-way-733672651",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "kamez",
   "address": "Bulevardi Blu",
   "lat": 41.3877273,
@@ -11930,7 +11930,7 @@
  {
   "id": "osm-way-733683964",
   "name": "Eida",
-  "companySlug": "te-pavarura",
+  "companySlug": "eida",
   "citySlug": "kamez",
   "address": "Bulevardi Blu",
   "lat": 41.40078,
@@ -11978,7 +11978,7 @@
  {
   "id": "osm-way-733687342",
   "name": "Lukoil",
-  "companySlug": "lukoil",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Autostrada \"Tiranë - Durrës\"",
   "lat": 41.3702661,
@@ -11990,7 +11990,7 @@
  {
   "id": "osm-way-733689581",
   "name": "1",
-  "companySlug": "1",
+  "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.4287809,
@@ -12014,7 +12014,7 @@
  {
   "id": "osm-way-733701604",
   "name": "Indira",
-  "companySlug": "indira",
+  "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": "Rruga Kthesa e Rinasit",
   "lat": 41.4318947,
@@ -12038,7 +12038,7 @@
  {
   "id": "osm-way-733709399",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "kamez",
   "address": "Bulevardi Berisha",
   "lat": 41.3870989,
@@ -12110,7 +12110,7 @@
  {
   "id": "osm-way-733734761",
   "name": "AB",
-  "companySlug": "ab",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "SH55",
   "lat": 41.3521015,
@@ -12122,7 +12122,7 @@
  {
   "id": "osm-way-733734764",
   "name": "Paradiso",
-  "companySlug": "paradiso",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "SH55",
   "lat": 41.3527857,
@@ -12134,7 +12134,7 @@
  {
   "id": "osm-way-733743436",
   "name": "Daku Oil",
-  "companySlug": "daku-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "kamez",
   "address": "Rruga Kastriotët Tirana",
   "lat": 41.3549206,
@@ -12194,7 +12194,7 @@
  {
   "id": "osm-way-733747196",
   "name": "Euro Standard Oil",
-  "companySlug": "euro-standard-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "vore",
   "address": "Rruga Hekurudha",
   "lat": 41.3986671,
@@ -12218,7 +12218,7 @@
  {
   "id": "osm-way-733752472",
   "name": "Pernoca",
-  "companySlug": "pernoca",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Aleksander Goga",
   "lat": 41.3310522,
@@ -12241,7 +12241,7 @@
  },
  {
   "id": "osm-way-734500556",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "kamez",
   "address": "Rruga Demokracia",
@@ -12254,7 +12254,7 @@
  {
   "id": "osm-way-734500558",
   "name": "Veliaj Petrol",
-  "companySlug": "te-pavarura",
+  "companySlug": "veliaj-petrol",
   "citySlug": "kamez",
   "address": "Rruga Demokracia",
   "lat": 41.3731113,
@@ -12266,7 +12266,7 @@
  {
   "id": "osm-way-734513864",
   "name": "Shijak Petrol",
-  "companySlug": "shijak-petrol",
+  "companySlug": "te-pavarura",
   "citySlug": "shijak",
   "address": "Rruga e Stadiumit",
   "lat": 41.3430816,
@@ -12314,7 +12314,7 @@
  {
   "id": "osm-way-734603779",
   "name": "Gega Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "tirane",
   "address": "Rruga Azem Galica Paskuqan",
   "lat": 41.3511745,
@@ -12350,7 +12350,7 @@
  {
   "id": "osm-way-734905581",
   "name": "Anel",
-  "companySlug": "anel",
+  "companySlug": "te-pavarura",
   "citySlug": "tirane",
   "address": "Rruga Tre Dëshmorët",
   "lat": 41.3235201,
@@ -12386,7 +12386,7 @@
  {
   "id": "osm-way-735010532",
   "name": "Eurodrin",
-  "companySlug": "eurodrin",
+  "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": "Rruga Durres-Kryemdhej",
   "lat": 41.26692,
@@ -12434,7 +12434,7 @@
  {
   "id": "osm-way-735269860",
   "name": "Bolv-Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "tirane",
   "address": "Rruga Hoxha Tahsin",
   "lat": 41.3301566,
@@ -12470,7 +12470,7 @@
  {
   "id": "osm-way-735297655",
   "name": "Bolv-Oil",
-  "companySlug": "blov-oil",
+  "companySlug": "bolv-oil",
   "citySlug": "tirane",
   "address": "Rruga 29 Nentori Tirana",
   "lat": 41.3408632,
@@ -12494,7 +12494,7 @@
  {
   "id": "osm-way-735331031",
   "name": "Bolv-Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "bolv-oil",
   "citySlug": "kavaje",
   "address": null,
   "lat": 41.2349338,
@@ -12566,7 +12566,7 @@
  {
   "id": "osm-way-750317035",
   "name": "GEGA oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "gega-oil",
   "citySlug": "durres",
   "address": null,
   "lat": 41.352757,
@@ -12577,7 +12577,7 @@
  },
  {
   "id": "osm-way-750317039",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "durres",
   "address": null,
@@ -12601,7 +12601,7 @@
  },
  {
   "id": "osm-way-751228253",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
@@ -12638,7 +12638,7 @@
  {
   "id": "osm-way-753681106",
   "name": "Brook",
-  "companySlug": "brook",
+  "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
   "lat": 41.8135186,
@@ -12661,7 +12661,7 @@
  },
  {
   "id": "osm-way-791428725",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -12685,7 +12685,7 @@
  },
  {
   "id": "osm-way-791869309",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -12697,7 +12697,7 @@
  },
  {
   "id": "osm-way-791885534",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -12721,7 +12721,7 @@
  },
  {
   "id": "osm-way-792523450",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "shkoder",
   "address": null,
@@ -12757,7 +12757,7 @@
  },
  {
   "id": "osm-way-794383825",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
@@ -12769,7 +12769,7 @@
  },
  {
   "id": "osm-way-795219758",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
@@ -12793,7 +12793,7 @@
  },
  {
   "id": "osm-way-795616196",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "koplik",
   "address": null,
@@ -12805,7 +12805,7 @@
  },
  {
   "id": "osm-way-821810452",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -12829,7 +12829,7 @@
  },
  {
   "id": "osm-way-821810474",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lezhe",
   "address": null,
@@ -12853,7 +12853,7 @@
  },
  {
   "id": "osm-way-821810480",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "lac",
   "address": null,
@@ -12890,7 +12890,7 @@
  {
   "id": "osm-way-947730661",
   "name": "Trota",
-  "companySlug": "trota",
+  "companySlug": "te-pavarura",
   "citySlug": "kukes",
   "address": null,
   "lat": 42.0737412,
@@ -12913,7 +12913,7 @@
  },
  {
   "id": "osm-way-982324234",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "peqin",
   "address": null,
@@ -12925,7 +12925,7 @@
  },
  {
   "id": "osm-way-994010938",
-  "name": "Stacione të pavarura",
+  "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
   "citySlug": "burrel",
   "address": null,
