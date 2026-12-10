@@ -11,7 +11,13 @@ import { companyFromTags } from "../src/lib/companies";
 import type { Company, Station } from "../src/lib/types";
 import { scriptDb, USER_AGENT } from "./env";
 
-const OVERPASS = process.env.OVERPASS_URL ?? "https://overpass-api.de/api/interpreter";
+const MIRRORS = process.env.OVERPASS_URL
+  ? [process.env.OVERPASS_URL]
+  : [
+      "https://overpass-api.de/api/interpreter",
+      "https://overpass.private.coffee/api/interpreter",
+      "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    ];
 const QUERY = `[out:json][timeout:120];
 area["ISO3166-1"="AL"][admin_level=2]->.al;
 nwr["amenity"="fuel"](area.al);
@@ -52,14 +58,30 @@ export function toStation(el: OsmElement): { station: Station; company: Company 
   };
 }
 
+/** Overpass servers are often busy, so try each mirror a few times. */
+async function fetchElements(): Promise<OsmElement[]> {
+  const errors: string[] = [];
+  for (let attempt = 0; attempt < 3; attempt++) {
+    for (const url of MIRRORS) {
+      try {
+        const res = await fetch(url, {
+          method: "POST",
+          headers: { "Content-Type": "application/x-www-form-urlencoded", "User-Agent": USER_AGENT },
+          body: new URLSearchParams({ data: QUERY }),
+        });
+        if (res.ok) return ((await res.json()) as { elements: OsmElement[] }).elements;
+        errors.push(`${url}: ${res.status}`);
+      } catch (err) {
+        errors.push(`${url}: ${err instanceof Error ? err.message : err}`);
+      }
+    }
+    await new Promise((r) => setTimeout(r, 15_000 * (attempt + 1)));
+  }
+  throw new Error(`All Overpass mirrors failed:\n${errors.join("\n")}`);
+}
+
 async function main() {
-  const res = await fetch(OVERPASS, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-www-form-urlencoded", "User-Agent": USER_AGENT },
-    body: new URLSearchParams({ data: QUERY }),
-  });
-  if (!res.ok) throw new Error(`Overpass answered ${res.status}`);
-  const { elements } = (await res.json()) as { elements: OsmElement[] };
+  const elements = await fetchElements();
 
   const stations: Station[] = [];
   const companies = new Map<string, Company>();
