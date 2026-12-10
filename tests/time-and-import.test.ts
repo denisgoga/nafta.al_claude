@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { companyFromTags } from "../src/lib/companies";
+import { companyFromTags, groupSmallBrands } from "../src/lib/companies";
 import { nearestCity } from "../src/lib/cities";
 import { tiranaToUtc } from "../src/lib/time";
 import { toStation } from "../scripts/import-osm";
@@ -28,5 +28,11 @@ describe("OSM import", () => {
     });
     expect(row?.station).toMatchObject({ id: "osm-way-42", companySlug: "gulf", citySlug: "tirane", hasLpg: true, open24h: true });
     expect(toStation({ type: "node", id: 1, tags: {} })).toBeNull();
+    expect(toStation({ type: "node", id: 2, lat: 41, lon: 20, tags: {} })?.station.name).toBe("Stacion karburanti");
+  });
+
+  it("lists brands with fewer than 3 stations as independent", () => {
+    const rows = [{ companySlug: "tiny" }, { companySlug: "big" }, { companySlug: "big" }, { companySlug: "big" }, { companySlug: "gulf" }];
+    expect(groupSmallBrands(rows).map((r) => r.companySlug)).toEqual(["te-pavarura", "big", "big", "big", "gulf"]);
   });
 });

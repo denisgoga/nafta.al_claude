@@ -7,7 +7,7 @@
  */
 import { writeFile } from "node:fs/promises";
 import { nearestCity } from "../src/lib/cities";
-import { companyFromTags } from "../src/lib/companies";
+import { companyFromTags, groupSmallBrands, INDEPENDENT } from "../src/lib/companies";
 import type { Company, Station } from "../src/lib/types";
 import { scriptDb, USER_AGENT } from "./env";
 
@@ -39,7 +39,7 @@ export function toStation(el: OsmElement): { station: Station; company: Company 
   if (lat === undefined || lon === undefined) return null;
   if (tags.disused === "yes" || tags["disused:amenity"] || tags.access === "private") return null;
   const company = companyFromTags(tags);
-  const name = tags.name?.trim() || tags.brand?.trim() || company.name;
+  const name = tags.name?.trim() || tags.brand?.trim() || (company.slug === INDEPENDENT.slug ? "Stacion karburanti" : company.name);
   const address = [tags["addr:street"], tags["addr:housenumber"], tags["addr:city"]].filter(Boolean).join(" ") || null;
   return {
     company,
@@ -83,16 +83,17 @@ async function fetchElements(): Promise<OsmElement[]> {
 async function main() {
   const elements = await fetchElements();
 
-  const stations: Station[] = [];
-  const companies = new Map<string, Company>();
+  const raw: Station[] = [];
+  const companies = new Map<string, Company>([[INDEPENDENT.slug, INDEPENDENT]]);
   for (const el of elements) {
     const row = toStation(el);
     if (!row) continue;
-    stations.push(row.station);
+    raw.push(row.station);
     companies.set(row.company.slug, row.company);
   }
-  stations.sort((a, b) => a.id.localeCompare(b.id));
-  const companyList = [...companies.values()].sort((a, b) => a.slug.localeCompare(b.slug));
+  const stations = groupSmallBrands(raw).sort((a, b) => a.id.localeCompare(b.id));
+  const used = new Set(stations.map((s) => s.companySlug));
+  const companyList = [...companies.values()].filter((c) => used.has(c.slug)).sort((a, b) => a.slug.localeCompare(b.slug));
   if (stations.length < 100) throw new Error(`Only ${stations.length} stations found, refusing to overwrite`);
 
   await writeFile("data/stations.json", JSON.stringify(stations, null, 1) + "\n");
