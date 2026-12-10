@@ -59,6 +59,7 @@ export function StationMap({ stations }: { stations: MapStation[] }) {
 
   useEffect(() => {
     if (!container.current) return;
+    maplibregl.setWorkerUrl("/maplibre-gl-worker.mjs");
     const [lat, lon, zoom] = window.location.hash.slice(1).split(",").map(Number);
     const m = new maplibregl.Map({
       container: container.current,

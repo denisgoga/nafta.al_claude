@@ -10,7 +10,8 @@ import { FUELS } from "@/lib/types";
 export default async function Home() {
   const snapshot = await getSnapshot();
   const { stations, cities, companies } = snapshot;
-  const tirana = stations.filter((s) => s.citySlug === "tirane");
+  const tirana = cheapestFirst(stations.filter((s) => s.citySlug === "tirane"), "diesel");
+  const tiranaHasReports = tirana.some((s) => s.prices.diesel?.source !== "cap");
   const cityCounts = cities
     .map((c) => ({ ...c, count: stations.filter((s) => s.citySlug === c.slug).length }))
     .sort((a, b) => b.count - a.count);
@@ -38,12 +39,15 @@ export default async function Home() {
       {tirana.length > 0 && (
         <section>
           <div className="mb-3 flex items-baseline justify-between">
-            <h2 className="text-xl font-semibold">Nafta më e lirë në Tiranë</h2>
+            <h2 className="text-xl font-semibold">{tiranaHasReports ? "Nafta më e lirë në Tiranë" : "Stacionet në Tiranë"}</h2>
             <Link href="/qytetet/tirane" className="text-sm text-brand hover:underline">
               Të gjitha
             </Link>
           </div>
-          <StationList stations={cheapestFirst(tirana, "diesel")} fuel="diesel" snapshot={snapshot} limit={5} />
+          {!tiranaHasReports && (
+            <p className="mb-3 text-sm text-muted">Ende pa çmime të raportuara këtu, prandaj shfaqet tavani. Raporto çmimin kur furnizohesh!</p>
+          )}
+          <StationList stations={tirana} fuel="diesel" snapshot={snapshot} limit={5} />
         </section>
       )}
 
