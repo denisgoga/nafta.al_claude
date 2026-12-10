@@ -1,0 +1,55 @@
+name: Add official price cap
+# Run this from the Actions tab when the Transparency Board publishes new prices.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Date in force, YYYY-MM-DD"
+        required: true
+      time:
+        description: "Time in force in Tirana, HH:MM"
+        required: true
+        default: "00:00"
+      diesel:
+        description: "Diesel (nafta) retail cap, lekë/l"
+        required: false
+      petrol:
+        description: "Petrol (benzina) retail cap, lekë/l"
+        required: false
+      lpg:
+        description: "LPG (gaz) retail cap, lekë/l"
+        required: false
+      source:
+        description: "Link to the decision or news article"
+        required: false
+permissions:
+  contents: write
+concurrency: data-update
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx tsx scripts/caps.ts add --date "$DATE" --time "$TIME" --diesel "$DIESEL" --petrol "$PETROL" --lpg "$LPG" --source "$SOURCE"
+        env:
+          DATE: ${{ inputs.date }}
+          TIME: ${{ inputs.time }}
+          DIESEL: ${{ inputs.diesel }}
+          PETROL: ${{ inputs.petrol }}
+          LPG: ${{ inputs.lpg }}
+          SOURCE: ${{ inputs.source }}
+          NEXT_PUBLIC_SUPABASE_URL: ${{ secrets.NEXT_PUBLIC_SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          REVALIDATE_SECRET: ${{ secrets.REVALIDATE_SECRET }}
+      - name: Commit changes
+        run: |
+          git config user.name "nafta.al bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/caps.json
+          git diff --cached --quiet || (git commit -m "Add price cap from ${{ inputs.date }}" && git push)

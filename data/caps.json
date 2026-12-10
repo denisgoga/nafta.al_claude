@@ -1,0 +1,37 @@
+[
+  {
+    "effectiveAt": "2026-04-09T12:30:00Z",
+    "diesel": 210,
+    "petrol": 173,
+    "lpg": null,
+    "sourceUrl": "https://dogana.gov.al/dokument/7248/vendim-bordi-nr-5-per-miratim-cmimi-tavan-date-09042026"
+  },
+  {
+    "effectiveAt": "2026-04-11T14:00:00Z",
+    "diesel": 209,
+    "petrol": 175,
+    "lpg": null,
+    "sourceUrl": "https://www.dogana.gov.al/dokument/7259/vendim-bordi-nr-7-per-miratim-cmimet-tavan-date-11042026"
+  },
+  {
+    "effectiveAt": "2026-11-12T17:30:00Z",
+    "diesel": 210,
+    "petrol": 165,
+    "lpg": 71,
+    "sourceUrl": "https://www.balkanweb.com/bordi-i-transparences-njofton-cmimet-e-reja-te-karburanteve-ja-sa-do-te-shitet-nafta-benzina-dhe-gazi/"
+  },
+  {
+    "effectiveAt": "2026-12-03T13:00:00Z",
+    "diesel": 198,
+    "petrol": 165,
+    "lpg": 68,
+    "sourceUrl": "https://boldnews.al/2026/12/03/bordi-i-transparences-ndryshon-serish-cmimet-e-karburanteve-ja-sa-do-te-shitet-nafta-dhe-benzina/"
+  },
+  {
+    "effectiveAt": "2026-12-05T13:00:00Z",
+    "diesel": 190,
+    "petrol": 163,
+    "lpg": 68,
+    "sourceUrl": "https://ditar.al/bordi-i-transparences-publikon-cmimet-e-reja-te-karburanteve-ja-sa-do-te-shiten-nafta-benzina-dhe-gazi/"
+  }
+]
