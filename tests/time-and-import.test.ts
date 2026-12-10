@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { companyFromTags, groupSmallBrands } from "../src/lib/companies";
 import { nearestCity } from "../src/lib/cities";
 import { tiranaToUtc } from "../src/lib/time";
-import { toStation } from "../scripts/import-osm";
+import { dedupe, dropReason, toStation } from "../scripts/import-osm";
 
 describe("tiranaToUtc", () => {
   it("handles winter and summer time", () => {
@@ -34,5 +34,34 @@ describe("OSM import", () => {
   it("lists brands with fewer than 3 stations as independent", () => {
     const rows = [{ companySlug: "tiny" }, { companySlug: "big" }, { companySlug: "big" }, { companySlug: "big" }, { companySlug: "gulf" }];
     expect(groupSmallBrands(rows).map((r) => r.companySlug)).toEqual(["te-pavarura", "big", "big", "big", "gulf"]);
+  });
+});
+
+describe("OSM cleanup", () => {
+  const base = { type: "node" as const, id: 1, lat: 41.3, lon: 19.8 };
+
+  it("drops stations marked closed, private or stale", () => {
+    expect(dropReason({ ...base, tags: { "disused:amenity": "fuel" } })).toBe("marked closed");
+    expect(dropReason({ ...base, tags: { name: "Karburant (mbyllur)" } })).toBe("marked closed");
+    expect(dropReason({ ...base, tags: { opening_hours: "closed", name: "X" } })).toBe("marked closed");
+    expect(dropReason({ ...base, tags: { access: "private" } })).toBe("private");
+    expect(dropReason({ ...base, timestamp: "2015-03-01T00:00:00Z", tags: { name: "Old" } })).toBe("stale");
+    expect(dropReason({ ...base, timestamp: "2020-03-01T00:00:00Z", tags: {} })).toBe("stale");
+  });
+
+  it("keeps recent or well-described stations", () => {
+    expect(dropReason({ ...base, timestamp: "2015-03-01T00:00:00Z", tags: { name: "K", brand: "Kastrati" } })).toBeNull();
+    expect(dropReason({ ...base, timestamp: "2024-03-01T00:00:00Z", tags: { name: "Lala" } })).toBeNull();
+  });
+
+  it("merges a station mapped twice", () => {
+    const a = toStation({ ...base, tags: { name: "Kastrati", brand: "Kastrati", opening_hours: "24/7" } })!.station;
+    const b = toStation({ type: "way", id: 2, center: { lat: 41.3002, lon: 19.8001 }, tags: { brand: "Kastrati", "fuel:lpg": "yes" } })!.station;
+    const out = dedupe([
+      { ...a, detail: 3 },
+      { ...b, detail: 2 },
+    ]);
+    expect(out).toHaveLength(1);
+    expect(out[0]).toMatchObject({ id: a.id, hasLpg: true, open24h: true });
   });
 });

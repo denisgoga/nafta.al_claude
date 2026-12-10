@@ -6,7 +6,7 @@
  *   npx tsx scripts/import-osm.ts
  */
 import { writeFile } from "node:fs/promises";
-import { nearestCity } from "../src/lib/cities";
+import { distanceKm, nearestCity } from "../src/lib/cities";
 import { companyFromTags, groupSmallBrands, INDEPENDENT } from "../src/lib/companies";
 import type { Company, Station } from "../src/lib/types";
 import { scriptDb, USER_AGENT } from "./env";
@@ -21,7 +21,7 @@ const MIRRORS = process.env.OVERPASS_URL
 const QUERY = `[out:json][timeout:120];
 area["ISO3166-1"="AL"][admin_level=2]->.al;
 nwr["amenity"="fuel"](area.al);
-out center tags;`;
+out center tags meta;`;
 
 interface OsmElement {
   type: "node" | "way" | "relation";
@@ -30,6 +30,56 @@ interface OsmElement {
   lon?: number;
   center?: { lat: number; lon: number };
   tags?: Record<string, string>;
+  /** Last edit, from `out meta`. */
+  timestamp?: string;
+}
+
+/** Stations edited before this and missing basic details are treated as stale. */
+export const STALE_BEFORE = "2019-01-01";
+/** Unnamed stations edited before this are dropped too. */
+export const UNNAMED_STALE_BEFORE = "2022-01-01";
+
+const LIFECYCLE_KEYS = ["disused:amenity", "abandoned:amenity", "was:amenity", "demolished:amenity", "razed:amenity"];
+const CLOSED_NAME = /\b(mbyllur|closed|ish[- ]?karburant)\b/i;
+
+/**
+ * Why an OSM fuel station should be left out, or null to keep it. OpenStreetMap
+ * in Albania has many stations that closed years ago; these rules drop the
+ * ones that are marked closed or look abandoned (old, unnamed, no details).
+ */
+export function dropReason(el: OsmElement): string | null {
+  const tags = el.tags ?? {};
+  if (tags.disused === "yes" || tags.abandoned === "yes" || LIFECYCLE_KEYS.some((k) => tags[k])) return "marked closed";
+  if (tags.access === "private" || tags.access === "no") return "private";
+  if (["closed", "off"].includes((tags.opening_hours ?? "").trim().toLowerCase())) return "marked closed";
+  if (tags.name && CLOSED_NAME.test(tags.name)) return "marked closed";
+  const edited = el.timestamp ?? "9999";
+  const named = Boolean(tags.name || tags.brand || tags.operator);
+  const detailed = Boolean(tags.brand || tags.operator || tags.opening_hours || tags.phone || tags.website || tags["check_date"]);
+  if (!named && edited < UNNAMED_STALE_BEFORE) return "stale";
+  if (!detailed && edited < STALE_BEFORE) return "stale";
+  return null;
+}
+
+const DUPLICATE_METERS = 40;
+
+/**
+ * Removes duplicates: the same station is often mapped twice, as a point and
+ * as an area. Keeps the entry with more details.
+ */
+export function dedupe(stations: (Station & { detail: number })[]): Station[] {
+  const sorted = [...stations].sort((a, b) => b.detail - a.detail);
+  const kept: (Station & { detail: number })[] = [];
+  for (const s of sorted) {
+    const twin = kept.find((k) => distanceKm(k.lat, k.lon, s.lat, s.lon) * 1000 < DUPLICATE_METERS && (k.companySlug === s.companySlug || s.detail <= 2));
+    if (twin) {
+      twin.hasLpg ||= s.hasLpg;
+      twin.open24h ||= s.open24h;
+      continue;
+    }
+    kept.push({ ...s });
+  }
+  return kept.map(({ detail: _detail, ...s }) => s);
 }
 
 export function toStation(el: OsmElement): { station: Station; company: Company } | null {
@@ -37,7 +87,7 @@ export function toStation(el: OsmElement): { station: Station; company: Company 
   const lon = el.lon ?? el.center?.lon;
   const tags = el.tags ?? {};
   if (lat === undefined || lon === undefined) return null;
-  if (tags.disused === "yes" || tags["disused:amenity"] || tags.access === "private") return null;
+  if (dropReason(el)) return null;
   const company = companyFromTags(tags);
   const name = tags.name?.trim() || tags.brand?.trim() || (company.slug === INDEPENDENT.slug ? "Stacion karburanti" : company.name);
   const address = [tags["addr:street"], tags["addr:housenumber"], tags["addr:city"]].filter(Boolean).join(" ") || null;
@@ -83,15 +133,23 @@ async function fetchElements(): Promise<OsmElement[]> {
 async function main() {
   const elements = await fetchElements();
 
-  const raw: Station[] = [];
+  const raw: (Station & { detail: number })[] = [];
   const companies = new Map<string, Company>([[INDEPENDENT.slug, INDEPENDENT]]);
+  const dropped = new Map<string, number>();
   for (const el of elements) {
+    const reason = dropReason(el);
+    if (reason) {
+      dropped.set(reason, (dropped.get(reason) ?? 0) + 1);
+      continue;
+    }
     const row = toStation(el);
     if (!row) continue;
-    raw.push(row.station);
+    raw.push({ ...row.station, detail: Object.keys(el.tags ?? {}).length });
     companies.set(row.company.slug, row.company);
   }
-  const stations = groupSmallBrands(raw).sort((a, b) => a.id.localeCompare(b.id));
+  const unique = dedupe(raw);
+  console.log(`OSM: ${elements.length} entries, dropped ${JSON.stringify(Object.fromEntries(dropped))}, ${raw.length - unique.length} duplicates`);
+  const stations = groupSmallBrands(unique).sort((a, b) => a.id.localeCompare(b.id));
   const used = new Set(stations.map((s) => s.companySlug));
   const companyList = [...companies.values()].filter((c) => used.has(c.slug)).sort((a, b) => a.slug.localeCompare(b.slug));
   if (stations.length < 100) throw new Error(`Only ${stations.length} stations found, refusing to overwrite`);
