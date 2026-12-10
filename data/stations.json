@@ -756,18 +756,6 @@
   "osmId": "node/13711581201"
  },
  {
-  "id": "osm-node-13732217237",
-  "name": "Giga Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.8281098,
-  "lon": 19.6223482,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/13732217237"
- },
- {
   "id": "osm-node-13909441590",
   "name": "Halili 1",
   "companySlug": "te-pavarura",
@@ -792,18 +780,6 @@
   "osmId": "node/1395879548"
  },
  {
-  "id": "osm-node-1395879557",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "tepelene",
-  "address": null,
-  "lat": 40.30944,
-  "lon": 20.18643,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1395879557"
- },
- {
   "id": "osm-node-1395879601",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -814,30 +790,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/1395879601"
- },
- {
-  "id": "osm-node-1395879610",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "ballsh",
-  "address": null,
-  "lat": 40.56622,
-  "lon": 19.77056,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1395879610"
- },
- {
-  "id": "osm-node-1395879652",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.65894,
-  "lon": 19.47655,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1395879652"
  },
  {
   "id": "osm-node-13998507164",
@@ -1092,18 +1044,6 @@
   "osmId": "node/14459417996"
  },
  {
-  "id": "osm-node-1488582274",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 42.0843958,
-  "lon": 20.4146152,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1488582274"
- },
- {
   "id": "osm-node-1768842991",
   "name": "JUKoil",
   "companySlug": "te-pavarura",
@@ -1126,30 +1066,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/1809820473"
- },
- {
-  "id": "osm-node-1819364810",
-  "name": "Ceka Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "burrel",
-  "address": null,
-  "lat": 41.6327131,
-  "lon": 19.9352092,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1819364810"
- },
- {
-  "id": "osm-node-1819365002",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "burrel",
-  "address": null,
-  "lat": 41.6112731,
-  "lon": 20.0124811,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1819365002"
  },
  {
   "id": "osm-node-1819365144",
@@ -1176,18 +1092,6 @@
   "osmId": "node/1819463491"
  },
  {
-  "id": "osm-node-1847067862",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "puke",
-  "address": null,
-  "lat": 42.0867075,
-  "lon": 20.0704325,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1847067862"
- },
- {
   "id": "osm-node-1935823805",
   "name": "BluePoint",
   "companySlug": "te-pavarura",
@@ -1198,30 +1102,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/1935823805"
- },
- {
-  "id": "osm-node-1975559999",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "burrel",
-  "address": null,
-  "lat": 41.5358805,
-  "lon": 20.0758352,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/1975559999"
- },
- {
-  "id": "osm-node-2086091703",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "bajram-curri",
-  "address": null,
-  "lat": 42.3844739,
-  "lon": 20.1561319,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2086091703"
  },
  {
   "id": "osm-node-2106009136",
@@ -1248,18 +1128,6 @@
   "osmId": "node/2106095638"
  },
  {
-  "id": "osm-node-2106107914",
-  "name": "Liqeni Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0492554,
-  "lon": 19.4878293,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2106107914"
- },
- {
   "id": "osm-node-2132492843",
   "name": "Gashi Petrol",
   "companySlug": "te-pavarura",
@@ -1270,54 +1138,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2132492843"
- },
- {
-  "id": "osm-node-2367041433",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.621631,
-  "lon": 19.7094894,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2367041433"
- },
- {
-  "id": "osm-node-2370287986",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7628057,
-  "lon": 19.6354649,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2370287986"
- },
- {
-  "id": "osm-node-2371732375",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lushnje",
-  "address": null,
-  "lat": 40.9362108,
-  "lon": 19.8513772,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2371732375"
- },
- {
-  "id": "osm-node-2376139365",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.5734505,
-  "lon": 19.6924081,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2376139365"
  },
  {
   "id": "osm-node-2376158430",
@@ -1344,54 +1164,6 @@
   "osmId": "node/2376158693"
  },
  {
-  "id": "osm-node-2379964288",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 40.9354388,
-  "lon": 19.5372893,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2379964288"
- },
- {
-  "id": "osm-node-2405791999",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "memaliaj",
-  "address": null,
-  "lat": 40.504019,
-  "lon": 20.2221142,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2405791999"
- },
- {
-  "id": "osm-node-2405792125",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "memaliaj",
-  "address": null,
-  "lat": 40.5063478,
-  "lon": 20.2243521,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2405792125"
- },
- {
-  "id": "osm-node-2407923344",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.2447145,
-  "lon": 19.4867715,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2407923344"
- },
- {
   "id": "osm-node-2427372810",
   "name": "Taçi Oil",
   "companySlug": "taci-oil",
@@ -1402,18 +1174,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2427372810"
- },
- {
-  "id": "osm-node-2427372815",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.7004074,
-  "lon": 19.9569669,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2427372815"
  },
  {
   "id": "osm-node-2427372818",
@@ -1462,18 +1222,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2457124039"
- },
- {
-  "id": "osm-node-2457713536",
-  "name": "Freie Tankstelle Belsh",
-  "companySlug": "te-pavarura",
-  "citySlug": "cerrik",
-  "address": null,
-  "lat": 40.973742,
-  "lon": 19.8946054,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2457713536"
  },
  {
   "id": "osm-node-2458243965",
@@ -1608,42 +1356,6 @@
   "osmId": "node/2460816899"
  },
  {
-  "id": "osm-node-2460817119",
-  "name": "LUANI oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7672234,
-  "lon": 19.89974,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2460817119"
- },
- {
-  "id": "osm-node-2460817122",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7673603,
-  "lon": 19.8998606,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2460817122"
- },
- {
-  "id": "osm-node-2460817177",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7735692,
-  "lon": 19.8864553,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2460817177"
- },
- {
   "id": "osm-node-2460817200",
   "name": "Euro Petrol",
   "companySlug": "euro-petrol",
@@ -1654,18 +1366,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2460817200"
- },
- {
-  "id": "osm-node-2462017332",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.6875111,
-  "lon": 20.0160303,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2462017332"
  },
  {
   "id": "osm-node-2462051758",
@@ -1702,18 +1402,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2464063142"
- },
- {
-  "id": "osm-node-2464063145",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.610225,
-  "lon": 20.0998195,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2464063145"
  },
  {
   "id": "osm-node-2464063154",
@@ -1776,18 +1464,6 @@
   "osmId": "node/2493520131"
  },
  {
-  "id": "osm-node-2493908723",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.0647102,
-  "lon": 20.166934,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2493908723"
- },
- {
   "id": "osm-node-2494320795",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -1798,18 +1474,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2494320795"
- },
- {
-  "id": "osm-node-2499258131",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lushnje",
-  "address": null,
-  "lat": 40.9019235,
-  "lon": 19.7431691,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2499258131"
  },
  {
   "id": "osm-node-2606629073",
@@ -1872,30 +1536,6 @@
   "osmId": "node/2620169684"
  },
  {
-  "id": "osm-node-2724958460",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.7167383,
-  "lon": 20.7096263,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2724958460"
- },
- {
-  "id": "osm-node-2724958464",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.7167712,
-  "lon": 20.7088381,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2724958464"
- },
- {
   "id": "osm-node-2782650980",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -1906,30 +1546,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/2782650980"
- },
- {
-  "id": "osm-node-2859788107",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.4891617,
-  "lon": 19.6823403,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2859788107"
- },
- {
-  "id": "osm-node-3109011648",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.0167389,
-  "lon": 20.2037391,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3109011648"
  },
  {
   "id": "osm-node-3360291095",
@@ -1956,18 +1572,6 @@
   "osmId": "node/3360291395"
  },
  {
-  "id": "osm-node-3361842652",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9791583,
-  "lon": 19.4789947,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3361842652"
- },
- {
   "id": "osm-node-3361842690",
   "name": "Taçi Oil",
   "companySlug": "taci-oil",
@@ -1990,114 +1594,6 @@
   "hasLpg": true,
   "open24h": true,
   "osmId": "node/3361843203"
- },
- {
-  "id": "osm-node-3361843208",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9071215,
-  "lon": 19.4081144,
-  "hasLpg": false,
-  "open24h": true,
-  "osmId": "node/3361843208"
- },
- {
-  "id": "osm-node-3361843335",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0261014,
-  "lon": 19.4896406,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3361843335"
- },
- {
-  "id": "osm-node-3361843541",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0181664,
-  "lon": 19.4849469,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3361843541"
- },
- {
-  "id": "osm-node-3362404643",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0157252,
-  "lon": 19.4283732,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3362404643"
- },
- {
-  "id": "osm-node-3499245734",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.9116344,
-  "lon": 19.6703089,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3499245734"
- },
- {
-  "id": "osm-node-3507756003",
-  "name": "Pike Gazi",
-  "companySlug": "te-pavarura",
-  "citySlug": "vore",
-  "address": null,
-  "lat": 41.4024579,
-  "lon": 19.6575423,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3507756003"
- },
- {
-  "id": "osm-node-3508441906",
-  "name": "BAKALLI",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": "VORE",
-  "lat": 41.461806,
-  "lon": 19.6892302,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3508441906"
- },
- {
-  "id": "osm-node-3508443838",
-  "name": "ELDA",
-  "companySlug": "elda",
-  "citySlug": "fushe-kruje",
-  "address": "SH52",
-  "lat": 41.4638461,
-  "lon": 19.6890746,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3508443838"
- },
- {
-  "id": "osm-node-3728618325",
-  "name": "Mare Bed&Breakfast",
-  "companySlug": "te-pavarura",
-  "citySlug": "himare",
-  "address": null,
-  "lat": 40.0957142,
-  "lon": 19.7542093,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3728618325"
  },
  {
   "id": "osm-node-3729175648",
@@ -2136,18 +1632,6 @@
   "osmId": "node/3767470793"
  },
  {
-  "id": "osm-node-3767527522",
-  "name": "JETOIL",
-  "companySlug": "te-pavarura",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.2646572,
-  "lon": 19.4298296,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3767527522"
- },
- {
   "id": "osm-node-3914608365",
   "name": "IP",
   "companySlug": "te-pavarura",
@@ -2158,18 +1642,6 @@
   "hasLpg": false,
   "open24h": true,
   "osmId": "node/3914608365"
- },
- {
-  "id": "osm-node-4052790389",
-  "name": "G oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.7278495,
-  "lon": 19.9420824,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4052790389"
  },
  {
   "id": "osm-node-4074792192",
@@ -2208,18 +1680,6 @@
   "osmId": "node/4323529089"
  },
  {
-  "id": "osm-node-4327916802",
-  "name": "Gega oil",
-  "companySlug": "gega-oil",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0153195,
-  "lon": 19.5164122,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4327916802"
- },
- {
   "id": "osm-node-4327916912",
   "name": "Al Oil",
   "companySlug": "te-pavarura",
@@ -2230,54 +1690,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4327916912"
- },
- {
-  "id": "osm-node-4329525094",
-  "name": "Taxi",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9700216,
-  "lon": 19.5474649,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4329525094"
- },
- {
-  "id": "osm-node-4329531791",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9958605,
-  "lon": 19.528691,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4329531791"
- },
- {
-  "id": "osm-node-4329531792",
-  "name": "Luanina",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9933147,
-  "lon": 19.5321304,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4329531792"
- },
- {
-  "id": "osm-node-4329568398",
-  "name": "Suka-B oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9799459,
-  "lon": 19.5441562,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4329568398"
  },
  {
   "id": "osm-node-4340769050",
@@ -2292,18 +1704,6 @@
   "osmId": "node/4340769050"
  },
  {
-  "id": "osm-node-4348558996",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.0773585,
-  "lon": 20.1510532,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4348558996"
- },
- {
   "id": "osm-node-4378886599",
   "name": "Hasoil",
   "companySlug": "te-pavarura",
@@ -2314,30 +1714,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4378886599"
- },
- {
-  "id": "osm-node-4378886601",
-  "name": "Bolv Oil",
-  "companySlug": "bolv-oil",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 42.0811858,
-  "lon": 20.4212296,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4378886601"
- },
- {
-  "id": "osm-node-4378886602",
-  "name": "Dervishi Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.2160223,
-  "lon": 20.3980882,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4378886602"
  },
  {
   "id": "osm-node-4378886605",
@@ -2352,66 +1728,6 @@
   "osmId": "node/4378886605"
  },
  {
-  "id": "osm-node-4378886606",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.1985676,
-  "lon": 20.411455,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4378886606"
- },
- {
-  "id": "osm-node-4378886607",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.2470982,
-  "lon": 20.3751231,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4378886607"
- },
- {
-  "id": "osm-node-4378886608",
-  "name": "Syla",
-  "companySlug": "te-pavarura",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.1921163,
-  "lon": 20.4042271,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4378886608"
- },
- {
-  "id": "osm-node-4378886609",
-  "name": "Xhaferi Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.1701923,
-  "lon": 20.3804882,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4378886609"
- },
- {
-  "id": "osm-node-4379144695",
-  "name": "Idrizi Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7664669,
-  "lon": 19.9024463,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4379144695"
- },
- {
   "id": "osm-node-4379144696",
   "name": "Alpet",
   "companySlug": "alpet",
@@ -2422,18 +1738,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4379144696"
- },
- {
-  "id": "osm-node-4379146301",
-  "name": "Renci",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7784773,
-  "lon": 19.8618712,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4379146301"
  },
  {
   "id": "osm-node-4379150695",
@@ -2458,18 +1762,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4379186291"
- },
- {
-  "id": "osm-node-4379186390",
-  "name": "Luan Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.7188044,
-  "lon": 19.9436803,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4379186390"
  },
  {
   "id": "osm-node-4379188396",
@@ -2508,18 +1800,6 @@
   "osmId": "node/4379199990"
  },
  {
-  "id": "osm-node-4379221490",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7839304,
-  "lon": 19.8430314,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4379221490"
- },
- {
   "id": "osm-node-4379221689",
   "name": "Mono Petrol",
   "companySlug": "te-pavarura",
@@ -2530,18 +1810,6 @@
   "hasLpg": false,
   "open24h": true,
   "osmId": "node/4379221689"
- },
- {
-  "id": "osm-node-4380692591",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.779719,
-  "lon": 19.500965,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4380692591"
  },
  {
   "id": "osm-node-4394015452",
@@ -2556,18 +1824,6 @@
   "osmId": "node/4394015452"
  },
  {
-  "id": "osm-node-4394015454",
-  "name": "Loshi Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "librazhd",
-  "address": null,
-  "lat": 41.0922799,
-  "lon": 20.4451011,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4394015454"
- },
- {
   "id": "osm-node-4394015455",
   "name": "Musta Oil",
   "companySlug": "te-pavarura",
@@ -2580,66 +1836,6 @@
   "osmId": "node/4394015455"
  },
  {
-  "id": "osm-node-4396572179",
-  "name": "AV Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "korce",
-  "address": null,
-  "lat": 40.6342,
-  "lon": 20.7932069,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4396572179"
- },
- {
-  "id": "osm-node-4396572180",
-  "name": "Bolv Oil",
-  "companySlug": "bolv-oil",
-  "citySlug": "korce",
-  "address": null,
-  "lat": 40.6258967,
-  "lon": 20.7718934,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4396572180"
- },
- {
-  "id": "osm-node-4396572181",
-  "name": "Gora Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8597421,
-  "lon": 20.6944228,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4396572181"
- },
- {
-  "id": "osm-node-4396588858",
-  "name": "2A & 2E",
-  "companySlug": "te-pavarura",
-  "citySlug": "korce",
-  "address": null,
-  "lat": 40.6258224,
-  "lon": 20.7745689,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4396588858"
- },
- {
-  "id": "osm-node-4398477392",
-  "name": "IT oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.0783911,
-  "lon": 20.1504717,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4398477392"
- },
- {
   "id": "osm-node-4399007194",
   "name": "TAP pipeline station kp191",
   "companySlug": "te-pavarura",
@@ -2650,18 +1846,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4399007194"
- },
- {
-  "id": "osm-node-4400953294",
-  "name": "2N shehu",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7850919,
-  "lon": 19.7919965,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4400953294"
  },
  {
   "id": "osm-node-4401699235",
@@ -2688,54 +1872,6 @@
   "osmId": "node/4401699236"
  },
  {
-  "id": "osm-node-4401699237",
-  "name": "Kujtimi Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "tepelene",
-  "address": null,
-  "lat": 40.3112114,
-  "lon": 20.1971225,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4401699237"
- },
- {
-  "id": "osm-node-4407303566",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9496531,
-  "lon": 20.0950531,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4407303566"
- },
- {
-  "id": "osm-node-4407303570",
-  "name": "S Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9475922,
-  "lon": 20.0834882,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4407303570"
- },
- {
-  "id": "osm-node-4407351025",
-  "name": "AV Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.938777,
-  "lon": 20.0618648,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4407351025"
- },
- {
   "id": "osm-node-4407351026",
   "name": "Eida",
   "companySlug": "eida",
@@ -2746,114 +1882,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4407351026"
- },
- {
-  "id": "osm-node-4407351027",
-  "name": "Lagjini Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "sarande",
-  "address": null,
-  "lat": 39.9955692,
-  "lon": 19.9147095,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4407351027"
- },
- {
-  "id": "osm-node-4411584291",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "himare",
-  "address": null,
-  "lat": 40.119476,
-  "lon": 19.7327348,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4411584291"
- },
- {
-  "id": "osm-node-4415123758",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.5768983,
-  "lon": 19.474756,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415123758"
- },
- {
-  "id": "osm-node-4415214377",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 41.0216744,
-  "lon": 19.5398062,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415214377"
- },
- {
-  "id": "osm-node-4415214380",
-  "name": "Kajo Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 40.9782542,
-  "lon": 19.5357431,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415214380"
- },
- {
-  "id": "osm-node-4415214381",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 41.0050755,
-  "lon": 19.5291143,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415214381"
- },
- {
-  "id": "osm-node-4415214383",
-  "name": "M Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 41.0271484,
-  "lon": 19.5421599,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415214383"
- },
- {
-  "id": "osm-node-4415214384",
-  "name": "Malko",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 40.9437742,
-  "lon": 19.5372152,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415214384"
- },
- {
-  "id": "osm-node-4415214389",
-  "name": "Renoil",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.7135984,
-  "lon": 19.5488476,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4415214389"
  },
  {
   "id": "osm-node-4416514829",
@@ -2868,54 +1896,6 @@
   "osmId": "node/4416514829"
  },
  {
-  "id": "osm-node-4416583610",
-  "name": "Toma Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.70062,
-  "lon": 19.6918586,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4416583610"
- },
- {
-  "id": "osm-node-4416586281",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.6153166,
-  "lon": 19.7120578,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4416586281"
- },
- {
-  "id": "osm-node-4416805710",
-  "name": "Gega Oil",
-  "companySlug": "gega-oil",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9522711,
-  "lon": 19.5289984,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4416805710"
- },
- {
-  "id": "osm-node-4420215195",
-  "name": "Kp181",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7630155,
-  "lon": 19.732739,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4420215195"
- },
- {
   "id": "osm-node-4422273294",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -2928,18 +1908,6 @@
   "osmId": "node/4422273294"
  },
  {
-  "id": "osm-node-4439733291",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "librazhd",
-  "address": null,
-  "lat": 41.0705288,
-  "lon": 20.467613,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4439733291"
- },
- {
   "id": "osm-node-4466472991",
   "name": "Alpet",
   "companySlug": "alpet",
@@ -2950,78 +1918,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4466472991"
- },
- {
-  "id": "osm-node-4515054890",
-  "name": "Eida",
-  "companySlug": "eida",
-  "citySlug": "kamez",
-  "address": null,
-  "lat": 41.3725591,
-  "lon": 19.7441953,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4515054890"
- },
- {
-  "id": "osm-node-4519733537",
-  "name": "Çepele",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7345695,
-  "lon": 19.6996114,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4519733537"
- },
- {
-  "id": "osm-node-4520733803",
-  "name": "Arifi OIL",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0550817,
-  "lon": 19.4994572,
-  "hasLpg": false,
-  "open24h": true,
-  "osmId": "node/4520733803"
- },
- {
-  "id": "osm-node-4524001007",
-  "name": "Egzoni",
-  "companySlug": "te-pavarura",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.2662999,
-  "lon": 20.3809812,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4524001007"
- },
- {
-  "id": "osm-node-4524945186",
-  "name": "Isufaj",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": "Roskovec",
-  "lat": 40.7336869,
-  "lon": 19.6988519,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4524945186"
- },
- {
-  "id": "osm-node-4533824727",
-  "name": "Zela Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": null,
-  "lat": 41.2052685,
-  "lon": 19.8200354,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4533824727"
  },
  {
   "id": "osm-node-4539472099",
@@ -3096,42 +1992,6 @@
   "osmId": "node/4587500890"
  },
  {
-  "id": "osm-node-4595271394",
-  "name": "Sefa Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": null,
-  "lat": 41.2387779,
-  "lon": 19.7997289,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4595271394"
- },
- {
-  "id": "osm-node-4709171974",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9452787,
-  "lon": 20.0837238,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4709171974"
- },
- {
-  "id": "osm-node-4713466593",
-  "name": "kp14",
-  "companySlug": "te-pavarura",
-  "citySlug": "bilisht",
-  "address": null,
-  "lat": 40.6495202,
-  "lon": 20.9400096,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4713466593"
- },
- {
   "id": "osm-node-4802524255",
   "name": "Karburant XH G Oil",
   "companySlug": "te-pavarura",
@@ -3142,54 +2002,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/4802524255"
- },
- {
-  "id": "osm-node-4849299821",
-  "name": "TENET sha",
-  "companySlug": "te-pavarura",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.3785976,
-  "lon": 19.4295992,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4849299821"
- },
- {
-  "id": "osm-node-4903938386",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "konispol",
-  "address": null,
-  "lat": 39.66801,
-  "lon": 20.1669532,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4903938386"
- },
- {
-  "id": "osm-node-4956356980",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "himare",
-  "address": null,
-  "lat": 40.2256958,
-  "lon": 19.7147034,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4956356980"
- },
- {
-  "id": "osm-node-4958795150",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "himare",
-  "address": null,
-  "lat": 40.0634829,
-  "lon": 19.8499816,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/4958795150"
  },
  {
   "id": "osm-node-5026539154",
@@ -3226,18 +2038,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5101200726"
- },
- {
-  "id": "osm-node-5105947925",
-  "name": "Gulf",
-  "companySlug": "gulf",
-  "citySlug": "tepelene",
-  "address": null,
-  "lat": 40.2939486,
-  "lon": 20.020842,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5105947925"
  },
  {
   "id": "osm-node-5105947926",
@@ -3300,18 +2100,6 @@
   "osmId": "node/5105952423"
  },
  {
-  "id": "osm-node-5105952426",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.2786963,
-  "lon": 19.50369,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5105952426"
- },
- {
   "id": "osm-node-5111293622",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -3322,42 +2110,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5111293622"
- },
- {
-  "id": "osm-node-5115150767",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kavaje",
-  "address": null,
-  "lat": 41.1194667,
-  "lon": 19.561973,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5115150767"
- },
- {
-  "id": "osm-node-5182258438",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 41.904218,
-  "lon": 20.4016371,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5182258438"
- },
- {
-  "id": "osm-node-5195377121",
-  "name": "Bolv-Oil",
-  "companySlug": "bolv-oil",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7424731,
-  "lon": 19.6486562,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5195377121"
  },
  {
   "id": "osm-node-5238679323",
@@ -3384,18 +2136,6 @@
   "osmId": "node/5245266021"
  },
  {
-  "id": "osm-node-5508659913",
-  "name": "Kokoneshi",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 41.012449,
-  "lon": 19.5343512,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5508659913"
- },
- {
   "id": "osm-node-5508662136",
   "name": "Gega Oil",
   "companySlug": "gega-oil",
@@ -3406,18 +2146,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5508662136"
- },
- {
-  "id": "osm-node-5527396515",
-  "name": "Gega oil",
-  "companySlug": "gega-oil",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.015771,
-  "lon": 19.5169933,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5527396515"
  },
  {
   "id": "osm-node-5582213224",
@@ -3456,66 +2184,6 @@
   "osmId": "node/5582273728"
  },
  {
-  "id": "osm-node-5582293522",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.4780039,
-  "lon": 19.7334608,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5582293522"
- },
- {
-  "id": "osm-node-5583882526",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "kruje",
-  "address": null,
-  "lat": 41.5146733,
-  "lon": 19.7889264,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5583882526"
- },
- {
-  "id": "osm-node-5587886426",
-  "name": "Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7864932,
-  "lon": 19.8418512,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5587886426"
- },
- {
-  "id": "osm-node-5587938022",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7678081,
-  "lon": 19.8980024,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5587938022"
- },
- {
-  "id": "osm-node-5591639134",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7335879,
-  "lon": 19.6980617,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591639134"
- },
- {
   "id": "osm-node-5591676423",
   "name": "AUS Oil",
   "companySlug": "te-pavarura",
@@ -3528,42 +2196,6 @@
   "osmId": "node/5591676423"
  },
  {
-  "id": "osm-node-5591676425",
-  "name": "Alfa",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.6979039,
-  "lon": 19.5895015,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591676425"
- },
- {
-  "id": "osm-node-5591676426",
-  "name": "Spring Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.6992144,
-  "lon": 19.5872692,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591676426"
- },
- {
-  "id": "osm-node-5591676428",
-  "name": "Jet oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.7120367,
-  "lon": 19.5755623,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591676428"
- },
- {
   "id": "osm-node-5591683922",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -3574,18 +2206,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5591683922"
- },
- {
-  "id": "osm-node-5591729225",
-  "name": "Extra",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.676031,
-  "lon": 19.4898475,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591729225"
  },
  {
   "id": "osm-node-5591729324",
@@ -3660,42 +2280,6 @@
   "osmId": "node/5591936421"
  },
  {
-  "id": "osm-node-5591947521",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.0638344,
-  "lon": 20.1710829,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591947521"
- },
- {
-  "id": "osm-node-5591947621",
-  "name": "Basha Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.0576154,
-  "lon": 20.1731982,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5591947621"
- },
- {
-  "id": "osm-node-5592030321",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9150133,
-  "lon": 20.1825193,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5592030321"
- },
- {
   "id": "osm-node-5592038532",
   "name": "Pit Stop",
   "companySlug": "te-pavarura",
@@ -3706,18 +2290,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5592038532"
- },
- {
-  "id": "osm-node-5592038533",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "sarande",
-  "address": null,
-  "lat": 39.8701477,
-  "lon": 20.0278643,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5592038533"
  },
  {
   "id": "osm-node-5592055623",
@@ -3742,54 +2314,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5592126522"
- },
- {
-  "id": "osm-node-5593815526",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9357517,
-  "lon": 20.060834,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5593815526"
- },
- {
-  "id": "osm-node-5593815822",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "sarande",
-  "address": null,
-  "lat": 39.9170828,
-  "lon": 20.0318901,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5593815822"
- },
- {
-  "id": "osm-node-5593829623",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9496808,
-  "lon": 20.0890837,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5593829623"
- },
- {
-  "id": "osm-node-5593832921",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9438481,
-  "lon": 20.0792934,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5593832921"
  },
  {
   "id": "osm-node-5598059822",
@@ -3840,42 +2364,6 @@
   "osmId": "node/5599746423"
  },
  {
-  "id": "osm-node-5599746424",
-  "name": "Gega Oil",
-  "companySlug": "gega-oil",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.678418,
-  "lon": 20.7308369,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599746424"
- },
- {
-  "id": "osm-node-5599746427",
-  "name": "East Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.7924781,
-  "lon": 20.7173475,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599746427"
- },
- {
-  "id": "osm-node-5599746429",
-  "name": "Royal Gas",
-  "companySlug": "te-pavarura",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.8101601,
-  "lon": 20.7331699,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599746429"
- },
- {
   "id": "osm-node-5599746436",
   "name": "Gega Oil",
   "companySlug": "gega-oil",
@@ -3924,18 +2412,6 @@
   "osmId": "node/5599757123"
  },
  {
-  "id": "osm-node-5599757128",
-  "name": "Ledio Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.7993622,
-  "lon": 20.7201678,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599757128"
- },
- {
   "id": "osm-node-5599757129",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -3948,114 +2424,6 @@
   "osmId": "node/5599757129"
  },
  {
-  "id": "osm-node-5599757130",
-  "name": "Autogrill Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8153506,
-  "lon": 20.7392579,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599757130"
- },
- {
-  "id": "osm-node-5599757132",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8480289,
-  "lon": 20.7186487,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599757132"
- },
- {
-  "id": "osm-node-5599757135",
-  "name": "Taci Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8770142,
-  "lon": 20.6838071,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599757135"
- },
- {
-  "id": "osm-node-5599757624",
-  "name": "Taci Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8200383,
-  "lon": 20.7389557,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599757624"
- },
- {
-  "id": "osm-node-5599780122",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8978273,
-  "lon": 20.6786088,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599780122"
- },
- {
-  "id": "osm-node-5599804021",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8975394,
-  "lon": 20.683405,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5599804021"
- },
- {
-  "id": "osm-node-5719685530",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.4819743,
-  "lon": 19.5135562,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5719685530"
- },
- {
-  "id": "osm-node-5719685533",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.4836629,
-  "lon": 19.5100261,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5719685533"
- },
- {
-  "id": "osm-node-5719685541",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.6303386,
-  "lon": 19.462176,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5719685541"
- },
- {
   "id": "osm-node-5719685624",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -4066,18 +2434,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5719685624"
- },
- {
-  "id": "osm-node-5726059937",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "bulqize",
-  "address": null,
-  "lat": 41.4998458,
-  "lon": 20.2171663,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5726059937"
  },
  {
   "id": "osm-node-5729828021",
@@ -4104,18 +2460,6 @@
   "osmId": "node/5759595422"
  },
  {
-  "id": "osm-node-5915830085",
-  "name": "SIK",
-  "companySlug": "te-pavarura",
-  "citySlug": "ballsh",
-  "address": null,
-  "lat": 40.5980735,
-  "lon": 19.7385297,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5915830085"
- },
- {
   "id": "osm-node-5992947887",
   "name": "Api",
   "companySlug": "te-pavarura",
@@ -4126,30 +2470,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/5992947887"
- },
- {
-  "id": "osm-node-5992948089",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kruje",
-  "address": null,
-  "lat": 41.5000568,
-  "lon": 19.7760438,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5992948089"
- },
- {
-  "id": "osm-node-5992948093",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kruje",
-  "address": null,
-  "lat": 41.5131963,
-  "lon": 19.7857334,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/5992948093"
  },
  {
   "id": "osm-node-5994871193",
@@ -4212,18 +2532,6 @@
   "osmId": "node/6053785597"
  },
  {
-  "id": "osm-node-6053785598",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "peqin",
-  "address": null,
-  "lat": 41.0529362,
-  "lon": 19.8341785,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6053785598"
- },
- {
   "id": "osm-node-6053785691",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -4234,18 +2542,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/6053785691"
- },
- {
-  "id": "osm-node-6053786685",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shijak",
-  "address": null,
-  "lat": 41.3677758,
-  "lon": 19.5564516,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6053786685"
  },
  {
   "id": "osm-node-6053786693",
@@ -4320,30 +2616,6 @@
   "osmId": "node/6053948587"
  },
  {
-  "id": "osm-node-6053950785",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "cerrik",
-  "address": null,
-  "lat": 41.071839,
-  "lon": 19.8983121,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6053950785"
- },
- {
-  "id": "osm-node-6053950787",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "cerrik",
-  "address": null,
-  "lat": 41.0503175,
-  "lon": 19.9617342,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6053950787"
- },
- {
   "id": "osm-node-6053950788",
   "name": "Sole",
   "companySlug": "te-pavarura",
@@ -4356,42 +2628,6 @@
   "osmId": "node/6053950788"
  },
  {
-  "id": "osm-node-6053950793",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.1212267,
-  "lon": 20.1012926,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6053950793"
- },
- {
-  "id": "osm-node-6053950794",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.1204805,
-  "lon": 20.0995616,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6053950794"
- },
- {
-  "id": "osm-node-6054062007",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "librazhd",
-  "address": null,
-  "lat": 41.0726443,
-  "lon": 20.4659986,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6054062007"
- },
- {
   "id": "osm-node-6054062368",
   "name": "B Petrol",
   "companySlug": "te-pavarura",
@@ -4402,18 +2638,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/6054062368"
- },
- {
-  "id": "osm-node-6054062372",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.1408019,
-  "lon": 20.1498288,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6054062372"
  },
  {
   "id": "osm-node-6054062373",
@@ -4438,30 +2662,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/6054062374"
- },
- {
-  "id": "osm-node-6054062375",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "librazhd",
-  "address": null,
-  "lat": 41.1660235,
-  "lon": 20.2204089,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6054062375"
- },
- {
-  "id": "osm-node-6054062376",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 41.0690705,
-  "lon": 20.5707076,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6054062376"
  },
  {
   "id": "osm-node-6054062378",
@@ -4656,18 +2856,6 @@
   "osmId": "node/6383706585"
  },
  {
-  "id": "osm-node-6397084044",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.4784293,
-  "lon": 19.4876347,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6397084044"
- },
- {
   "id": "osm-node-6418193673",
   "name": "Alpet",
   "companySlug": "alpet",
@@ -4752,18 +2940,6 @@
   "osmId": "node/6435935985"
  },
  {
-  "id": "osm-node-6435935986",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "bilisht",
-  "address": null,
-  "lat": 40.6227927,
-  "lon": 21.0487392,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6435935986"
- },
- {
   "id": "osm-node-6439063674",
   "name": "Cenolli",
   "companySlug": "te-pavarura",
@@ -4846,18 +3022,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/6823348687"
- },
- {
-  "id": "osm-node-6828053356",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shijak",
-  "address": "Rruga e Durrësit",
-  "lat": 41.3395141,
-  "lon": 19.5327929,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6828053356"
  },
  {
   "id": "osm-node-6837039503",
@@ -5016,18 +3180,6 @@
   "osmId": "node/6844882606"
  },
  {
-  "id": "osm-node-6844882609",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.4790399,
-  "lon": 19.7182102,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6844882609"
- },
- {
   "id": "osm-node-6844882687",
   "name": "ASA",
   "companySlug": "te-pavarura",
@@ -5064,18 +3216,6 @@
   "osmId": "node/6844883785"
  },
  {
-  "id": "osm-node-6851519797",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.3175518,
-  "lon": 19.4668447,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6851519797"
- },
- {
   "id": "osm-node-6860174198",
   "name": "avi oil",
   "companySlug": "te-pavarura",
@@ -5086,18 +3226,6 @@
   "hasLpg": false,
   "open24h": true,
   "osmId": "node/6860174198"
- },
- {
-  "id": "osm-node-6860174689",
-  "name": "Gega oil",
-  "companySlug": "gega-oil",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.4572635,
-  "lon": 19.4818387,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6860174689"
  },
  {
   "id": "osm-node-6861406787",
@@ -5134,42 +3262,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/6862191061"
- },
- {
-  "id": "osm-node-6862218597",
-  "name": "Halimi Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "krume",
-  "address": null,
-  "lat": 42.2356887,
-  "lon": 20.3871876,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6862218597"
- },
- {
-  "id": "osm-node-6862833885",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.4663817,
-  "lon": 19.4835429,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6862833885"
- },
- {
-  "id": "osm-node-6866329491",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.4727918,
-  "lon": 19.4846046,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6866329491"
  },
  {
   "id": "osm-node-6868161290",
@@ -5268,18 +3360,6 @@
   "osmId": "node/6870418185"
  },
  {
-  "id": "osm-node-6870418885",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.0200574,
-  "lon": 20.1941874,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6870418885"
- },
- {
   "id": "osm-node-6870444885",
   "name": "Kastrioti",
   "companySlug": "te-pavarura",
@@ -5290,18 +3370,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/6870444885"
- },
- {
-  "id": "osm-node-6870927285",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 39.9988584,
-  "lon": 20.215029,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/6870927285"
  },
  {
   "id": "osm-node-6870927589",
@@ -5398,18 +3466,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/727765480"
- },
- {
-  "id": "osm-node-727765484",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": null,
-  "lat": 41.2481793,
-  "lon": 19.9003351,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/727765484"
  },
  {
   "id": "osm-node-727765487",
@@ -5520,18 +3576,6 @@
   "osmId": "node/729704929"
  },
  {
-  "id": "osm-node-729704936",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.0988719,
-  "lon": 20.0345758,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/729704936"
- },
- {
   "id": "osm-node-729704940",
   "name": "Blue Energy",
   "companySlug": "elda",
@@ -5556,18 +3600,6 @@
   "osmId": "node/729704953"
  },
  {
-  "id": "osm-node-7713937885",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.7605884,
-  "lon": 19.761256,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/7713937885"
- },
- {
   "id": "osm-node-7775834486",
   "name": "Gega Oil",
   "companySlug": "gega-oil",
@@ -5578,18 +3610,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/7775834486"
- },
- {
-  "id": "osm-node-7829518750",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gramsh",
-  "address": null,
-  "lat": 40.8492979,
-  "lon": 20.1893846,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/7829518750"
  },
  {
   "id": "osm-node-7968328664",
@@ -5640,42 +3660,6 @@
   "osmId": "node/7968413727"
  },
  {
-  "id": "osm-node-7968417004",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 42.0735822,
-  "lon": 20.4264458,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/7968417004"
- },
- {
-  "id": "osm-node-7968418728",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 41.9953759,
-  "lon": 20.4099997,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/7968418728"
- },
- {
-  "id": "osm-node-7968419666",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "puke",
-  "address": null,
-  "lat": 42.0760949,
-  "lon": 20.0455077,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/7968419666"
- },
- {
   "id": "osm-node-7968425097",
   "name": "IT Oil",
   "companySlug": "te-pavarura",
@@ -5712,18 +3696,6 @@
   "osmId": "node/7968425495"
  },
  {
-  "id": "osm-node-7968426485",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.7017826,
-  "lon": 20.3904535,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/7968426485"
- },
- {
   "id": "osm-node-8026481205",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -5734,18 +3706,6 @@
   "hasLpg": true,
   "open24h": false,
   "osmId": "node/8026481205"
- },
- {
-  "id": "osm-node-8026493433",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.448916,
-  "lon": 19.4923161,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/8026493433"
  },
  {
   "id": "osm-node-8107343813",
@@ -5782,18 +3742,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/8837793166"
- },
- {
-  "id": "osm-node-9035570364",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "bajram-curri",
-  "address": null,
-  "lat": 42.3555312,
-  "lon": 20.0782829,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9035570364"
  },
  {
   "id": "osm-node-9035570365",
@@ -5916,18 +3864,6 @@
   "osmId": "node/9128749479"
  },
  {
-  "id": "osm-node-9128749485",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kruje",
-  "address": null,
-  "lat": 41.4994157,
-  "lon": 19.7768896,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9128749485"
- },
- {
   "id": "osm-node-9128749489",
   "name": "Doshi",
   "companySlug": "te-pavarura",
@@ -6024,18 +3960,6 @@
   "osmId": "node/9153931175"
  },
  {
-  "id": "osm-node-9153931176",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lushnje",
-  "address": null,
-  "lat": 40.8431252,
-  "lon": 19.6340331,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9153931176"
- },
- {
   "id": "osm-node-9153938254",
   "name": "Ledio",
   "companySlug": "te-pavarura",
@@ -6058,18 +3982,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/9153938285"
- },
- {
-  "id": "osm-node-9153938486",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.711205,
-  "lon": 19.5475952,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9153938486"
  },
  {
   "id": "osm-node-9153939459",
@@ -6096,18 +4008,6 @@
   "osmId": "node/9153939735"
  },
  {
-  "id": "osm-node-9153942932",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.7039283,
-  "lon": 19.5414051,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9153942932"
- },
- {
   "id": "osm-node-9153948620",
   "name": "Speed Oil",
   "companySlug": "te-pavarura",
@@ -6120,30 +4020,6 @@
   "osmId": "node/9153948620"
  },
  {
-  "id": "osm-node-9153948918",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7392957,
-  "lon": 19.7193401,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9153948918"
- },
- {
-  "id": "osm-node-9153949034",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7514138,
-  "lon": 19.7434197,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9153949034"
- },
- {
   "id": "osm-node-9155651920",
   "name": "2N Shehu Petrol",
   "companySlug": "te-pavarura",
@@ -6154,102 +4030,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/9155651920"
- },
- {
-  "id": "osm-node-9155652018",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kucove",
-  "address": null,
-  "lat": 40.782345,
-  "lon": 19.8476978,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9155652018"
- },
- {
-  "id": "osm-node-9161308519",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "librazhd",
-  "address": null,
-  "lat": 41.1783323,
-  "lon": 20.2661126,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9161308519"
- },
- {
-  "id": "osm-node-9164471375",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.055152,
-  "lon": 20.0608249,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9164471375"
- },
- {
-  "id": "osm-node-9165267317",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.3294519,
-  "lon": 19.4455817,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9165267317"
- },
- {
-  "id": "osm-node-9177111211",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.5830001,
-  "lon": 19.6928563,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9177111211"
- },
- {
-  "id": "osm-node-9177117819",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.5650824,
-  "lon": 19.691282,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9177117819"
- },
- {
-  "id": "osm-node-9183471215",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "burrel",
-  "address": null,
-  "lat": 41.6066909,
-  "lon": 20.0264927,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9183471215"
- },
- {
-  "id": "osm-node-9200216017",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "maliq",
-  "address": null,
-  "lat": 40.7286728,
-  "lon": 20.7116483,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9200216017"
  },
  {
   "id": "osm-node-9200216143",
@@ -6310,42 +4090,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/9282711744"
- },
- {
-  "id": "osm-node-9282711766",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 41.0365282,
-  "lon": 19.5610873,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9282711766"
- },
- {
-  "id": "osm-node-9282711771",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "rrogozhine",
-  "address": null,
-  "lat": 41.0519326,
-  "lon": 19.6407361,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9282711771"
- },
- {
-  "id": "osm-node-9282711774",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "rrogozhine",
-  "address": null,
-  "lat": 41.086896,
-  "lon": 19.6135249,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/9282711774"
  },
  {
   "id": "osm-node-9439732698",
@@ -6708,18 +4452,6 @@
   "osmId": "way/1066104585"
  },
  {
-  "id": "osm-way-1075053195",
-  "name": "Eranxhi",
-  "companySlug": "te-pavarura",
-  "citySlug": "patos",
-  "address": null,
-  "lat": 40.7008202,
-  "lon": 19.6213317,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1075053195"
- },
- {
   "id": "osm-way-1162451589",
   "name": "Fran Oil",
   "companySlug": "te-pavarura",
@@ -6864,42 +4596,6 @@
   "osmId": "way/1310956056"
  },
  {
-  "id": "osm-way-1311116946",
-  "name": "Gega Oil",
-  "companySlug": "gega-oil",
-  "citySlug": "rrogozhine",
-  "address": null,
-  "lat": 41.0630177,
-  "lon": 19.6903629,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1311116946"
- },
- {
-  "id": "osm-way-1311116980",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "peqin",
-  "address": null,
-  "lat": 41.0538405,
-  "lon": 19.7189599,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1311116980"
- },
- {
-  "id": "osm-way-1312093285",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.3352788,
-  "lon": 19.435128,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1312093285"
- },
- {
   "id": "osm-way-1312674426",
   "name": "Neri",
   "companySlug": "te-pavarura",
@@ -6934,18 +4630,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/1331662376"
- },
- {
-  "id": "osm-way-1352436569",
-  "name": "Micka Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "kavaje",
-  "address": "Shëtitorja Indrit Cara Kavajë",
-  "lat": 41.203396,
-  "lon": 19.5358155,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1352436569"
  },
  {
   "id": "osm-way-1361944992",
@@ -7284,42 +4968,6 @@
   "osmId": "way/1561311378"
  },
  {
-  "id": "osm-way-1561311379",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.4423757,
-  "lon": 19.6889198,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1561311379"
- },
- {
-  "id": "osm-way-1561314553",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.4917912,
-  "lon": 19.7059519,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1561314553"
- },
- {
-  "id": "osm-way-1561343415",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "rreshen",
-  "address": null,
-  "lat": 41.7633782,
-  "lon": 19.7826572,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1561343415"
- },
- {
   "id": "osm-way-1561343419",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -7330,18 +4978,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/1561343419"
- },
- {
-  "id": "osm-way-1561745367",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "cerrik",
-  "address": null,
-  "lat": 41.0533648,
-  "lon": 19.94198,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1561745367"
  },
  {
   "id": "osm-way-1566876036",
@@ -7366,18 +5002,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/1567447736"
- },
- {
-  "id": "osm-way-1567761692",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "himare",
-  "address": null,
-  "lat": 40.1129129,
-  "lon": 19.7390024,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1567761692"
  },
  {
   "id": "osm-way-1579118389",
@@ -7474,18 +5098,6 @@
   "hasLpg": true,
   "open24h": false,
   "osmId": "way/196954440"
- },
- {
-  "id": "osm-way-200369839",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": "Shkodër",
-  "lat": 42.0316129,
-  "lon": 19.5024863,
-  "hasLpg": false,
-  "open24h": true,
-  "osmId": "way/200369839"
  },
  {
   "id": "osm-way-200369847",
@@ -7680,18 +5292,6 @@
   "osmId": "way/256356365"
  },
  {
-  "id": "osm-way-256356367",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.3258659,
-  "lon": 19.4718443,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/256356367"
- },
- {
   "id": "osm-way-256356369",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -7824,18 +5424,6 @@
   "osmId": "way/289432383"
  },
  {
-  "id": "osm-way-289432389",
-  "name": "Veliaj Petrol",
-  "companySlug": "veliaj-petrol",
-  "citySlug": "fushe-kruje",
-  "address": "Rruga Aeroportit Prezë",
-  "lat": 41.435911,
-  "lon": 19.697365,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/289432389"
- },
- {
   "id": "osm-way-290324812",
   "name": "Veliaj Petrol",
   "companySlug": "veliaj-petrol",
@@ -7920,18 +5508,6 @@
   "osmId": "way/307928894"
  },
  {
-  "id": "osm-way-309580226",
-  "name": "START",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0356809,
-  "lon": 19.4995213,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/309580226"
- },
- {
   "id": "osm-way-310596438",
   "name": "eida",
   "companySlug": "eida",
@@ -7944,18 +5520,6 @@
   "osmId": "way/310596438"
  },
  {
-  "id": "osm-way-313969041",
-  "name": "G. Petrol \"GRAMSHI\" SH.P.K OIL",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9814547,
-  "lon": 19.4214906,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/313969041"
- },
- {
   "id": "osm-way-315332424",
   "name": "Karburan Kastrati",
   "companySlug": "kastrati",
@@ -7966,30 +5530,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/315332424"
- },
- {
-  "id": "osm-way-317664769",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0484112,
-  "lon": 19.567412,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/317664769"
- },
- {
-  "id": "osm-way-317885413",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.722111,
-  "lon": 19.9429654,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/317885413"
  },
  {
   "id": "osm-way-317915930",
@@ -8014,30 +5554,6 @@
   "hasLpg": false,
   "open24h": true,
   "osmId": "way/317915946"
- },
- {
-  "id": "osm-way-317923739",
-  "name": "Alpet",
-  "companySlug": "alpet",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.7141926,
-  "lon": 19.9388813,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/317923739"
- },
- {
-  "id": "osm-way-318663434",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9953583,
-  "lon": 19.6117305,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/318663434"
  },
  {
   "id": "osm-way-318663509",
@@ -8086,18 +5602,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/322896597"
- },
- {
-  "id": "osm-way-323009704",
-  "name": "JukOil",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.016974,
-  "lon": 19.3983285,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/323009704"
  },
  {
   "id": "osm-way-323844878",
@@ -8208,30 +5712,6 @@
   "osmId": "way/332561780"
  },
  {
-  "id": "osm-way-355219757",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tepelene",
-  "address": null,
-  "lat": 40.3146361,
-  "lon": 20.1912455,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/355219757"
- },
- {
-  "id": "osm-way-355339011",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.1004052,
-  "lon": 20.0302268,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/355339011"
- },
- {
   "id": "osm-way-355339013",
   "name": "Alpet",
   "companySlug": "alpet",
@@ -8254,18 +5734,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/355339014"
- },
- {
-  "id": "osm-way-355339016",
-  "name": "IP",
-  "companySlug": "ip",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.0997892,
-  "lon": 20.0427025,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/355339016"
  },
  {
   "id": "osm-way-355525183",
@@ -8352,18 +5820,6 @@
   "osmId": "way/360886185"
  },
  {
-  "id": "osm-way-360886186",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.325762,
-  "lon": 19.47078,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/360886186"
- },
- {
   "id": "osm-way-360886187",
   "name": "Elda",
   "companySlug": "elda",
@@ -8386,18 +5842,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/361114231"
- },
- {
-  "id": "osm-way-365105154",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0481542,
-  "lon": 19.5675333,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/365105154"
  },
  {
   "id": "osm-way-365151248",
@@ -8494,18 +5938,6 @@
   "hasLpg": true,
   "open24h": true,
   "osmId": "way/370202384"
- },
- {
-  "id": "osm-way-373247854",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.2532522,
-  "lon": 19.4271096,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/373247854"
  },
  {
   "id": "osm-way-374419704",
@@ -8676,42 +6108,6 @@
   "osmId": "way/436201858"
  },
  {
-  "id": "osm-way-437123963",
-  "name": "Eida",
-  "companySlug": "eida",
-  "citySlug": "sarande",
-  "address": null,
-  "lat": 39.7780631,
-  "lon": 20.0087308,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/437123963"
- },
- {
-  "id": "osm-way-440661167",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.6925349,
-  "lon": 20.3650666,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/440661167"
- },
- {
-  "id": "osm-way-440661170",
-  "name": "Kastrati",
-  "companySlug": "kastrati",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 42.0012315,
-  "lon": 20.4162649,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/440661170"
- },
- {
   "id": "osm-way-440661171",
   "name": "Muda Petrol",
   "companySlug": "te-pavarura",
@@ -8736,54 +6132,6 @@
   "osmId": "way/441673720"
  },
  {
-  "id": "osm-way-441673724",
-  "name": "Markja",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.5867436,
-  "lon": 20.4746629,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441673724"
- },
- {
-  "id": "osm-way-441673725",
-  "name": "Kaci Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.5332755,
-  "lon": 20.423342,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441673725"
- },
- {
-  "id": "osm-way-441673728",
-  "name": "Lazri Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.5868152,
-  "lon": 20.4731545,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441673728"
- },
- {
-  "id": "osm-way-441686373",
-  "name": "Eldoal",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 41.065508,
-  "lon": 20.6077498,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441686373"
- },
- {
   "id": "osm-way-441686377",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -8794,66 +6142,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/441686377"
- },
- {
-  "id": "osm-way-441972278",
-  "name": "2A & 2E",
-  "companySlug": "te-pavarura",
-  "citySlug": "korce",
-  "address": null,
-  "lat": 40.6533546,
-  "lon": 20.8101271,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441972278"
- },
- {
-  "id": "osm-way-441972279",
-  "name": "Alinj Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8523418,
-  "lon": 20.7088691,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441972279"
- },
- {
-  "id": "osm-way-441972280",
-  "name": "Bardhi Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8377466,
-  "lon": 20.7268391,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441972280"
- },
- {
-  "id": "osm-way-441972281",
-  "name": "Elda",
-  "companySlug": "elda",
-  "citySlug": "pogradec",
-  "address": null,
-  "lat": 40.8535629,
-  "lon": 20.7062304,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441972281"
- },
- {
-  "id": "osm-way-441972283",
-  "name": "Shaholli Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "korce",
-  "address": null,
-  "lat": 40.6717048,
-  "lon": 20.8253473,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/441972283"
  },
  {
   "id": "osm-way-442242203",
@@ -8904,18 +6192,6 @@
   "osmId": "way/442898838"
  },
  {
-  "id": "osm-way-444008316",
-  "name": "Elda",
-  "companySlug": "elda",
-  "citySlug": "vlore",
-  "address": null,
-  "lat": 40.5069561,
-  "lon": 19.4856569,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/444008316"
- },
- {
   "id": "osm-way-444152163",
   "name": "Gega Oil",
   "companySlug": "kastrati",
@@ -8950,18 +6226,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/445874850"
- },
- {
-  "id": "osm-way-449264347",
-  "name": "Lezi SHPK",
-  "companySlug": "te-pavarura",
-  "citySlug": "divjake",
-  "address": null,
-  "lat": 40.9911346,
-  "lon": 19.5338717,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/449264347"
  },
  {
   "id": "osm-way-457037391",
@@ -9108,30 +6372,6 @@
   "osmId": "way/466541150"
  },
  {
-  "id": "osm-way-466902172",
-  "name": "Kthella",
-  "companySlug": "te-pavarura",
-  "citySlug": "rreshen",
-  "address": null,
-  "lat": 41.7731367,
-  "lon": 19.8691284,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/466902172"
- },
- {
-  "id": "osm-way-468421540",
-  "name": "Gega Oil",
-  "companySlug": "gega-oil",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.1199394,
-  "lon": 20.1148337,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/468421540"
- },
- {
   "id": "osm-way-469036060",
   "name": "Bolv Oil",
   "companySlug": "bolv-oil",
@@ -9166,18 +6406,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/477039324"
- },
- {
-  "id": "osm-way-481272264",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kukes",
-  "address": null,
-  "lat": 42.0610508,
-  "lon": 20.441639,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/481272264"
  },
  {
   "id": "osm-way-482820519",
@@ -9216,18 +6444,6 @@
   "osmId": "way/499046821"
  },
  {
-  "id": "osm-way-503413472",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "librazhd",
-  "address": null,
-  "lat": 41.186929,
-  "lon": 20.3003937,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/503413472"
- },
- {
   "id": "osm-way-503413486",
   "name": "Meno Oil",
   "companySlug": "te-pavarura",
@@ -9264,18 +6480,6 @@
   "osmId": "way/504430641"
  },
  {
-  "id": "osm-way-506008732",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "himare",
-  "address": null,
-  "lat": 40.241526,
-  "lon": 19.7027047,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/506008732"
- },
- {
   "id": "osm-way-506229686",
   "name": "Alpet",
   "companySlug": "alpet",
@@ -9286,30 +6490,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/506229686"
- },
- {
-  "id": "osm-way-509436277",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "bulqize",
-  "address": null,
-  "lat": 41.5257491,
-  "lon": 20.4230916,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/509436277"
- },
- {
-  "id": "osm-way-509488301",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.587907,
-  "lon": 20.4794366,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/509488301"
  },
  {
   "id": "osm-way-514486657",
@@ -9324,30 +6504,6 @@
   "osmId": "way/514486657"
  },
  {
-  "id": "osm-way-515049660",
-  "name": "Aleks",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.6364226,
-  "lon": 19.7112878,
-  "hasLpg": true,
-  "open24h": false,
-  "osmId": "way/515049660"
- },
- {
-  "id": "osm-way-515049662",
-  "name": "Elda",
-  "companySlug": "elda",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.6340625,
-  "lon": 19.7107246,
-  "hasLpg": true,
-  "open24h": true,
-  "osmId": "way/515049662"
- },
- {
   "id": "osm-way-515049666",
   "name": "Elda",
   "companySlug": "elda",
@@ -9355,7 +6511,7 @@
   "address": null,
   "lat": 41.63387,
   "lon": 19.7107133,
-  "hasLpg": false,
+  "hasLpg": true,
   "open24h": true,
   "osmId": "way/515049666"
  },
@@ -9396,18 +6552,6 @@
   "osmId": "way/516107424"
  },
  {
-  "id": "osm-way-516107436",
-  "name": "Q8",
-  "companySlug": "q8",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.5578363,
-  "lon": 19.673395,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/516107436"
- },
- {
   "id": "osm-way-516136032",
   "name": "Q8",
   "companySlug": "q8",
@@ -9418,42 +6562,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/516136032"
- },
- {
-  "id": "osm-way-516159875",
-  "name": "Elda",
-  "companySlug": "elda",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.5589468,
-  "lon": 19.6829852,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/516159875"
- },
- {
-  "id": "osm-way-516340285",
-  "name": "Emigranti",
-  "companySlug": "te-pavarura",
-  "citySlug": "rreshen",
-  "address": null,
-  "lat": 41.7748337,
-  "lon": 19.8605244,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/516340285"
- },
- {
-  "id": "osm-way-516347284",
-  "name": "Toma Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "rreshen",
-  "address": null,
-  "lat": 41.7759086,
-  "lon": 19.8534317,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/516347284"
  },
  {
   "id": "osm-way-516863840",
@@ -9480,42 +6588,6 @@
   "osmId": "way/516863847"
  },
  {
-  "id": "osm-way-516865786",
-  "name": "Difeku",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.6665853,
-  "lon": 20.4427236,
-  "hasLpg": true,
-  "open24h": false,
-  "osmId": "way/516865786"
- },
- {
-  "id": "osm-way-519054909",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.5739453,
-  "lon": 20.4854464,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/519054909"
- },
- {
-  "id": "osm-way-519113088",
-  "name": "Lazri Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "peshkopi",
-  "address": null,
-  "lat": 41.5867741,
-  "lon": 20.4728479,
-  "hasLpg": true,
-  "open24h": false,
-  "osmId": "way/519113088"
- },
- {
   "id": "osm-way-523991441",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -9528,66 +6600,6 @@
   "osmId": "way/523991441"
  },
  {
-  "id": "osm-way-541670495",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "delvine",
-  "address": null,
-  "lat": 39.9060348,
-  "lon": 20.3384116,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/541670495"
- },
- {
-  "id": "osm-way-543660604",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.1402628,
-  "lon": 20.0997287,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/543660604"
- },
- {
-  "id": "osm-way-543660610",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.1406387,
-  "lon": 20.1006249,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/543660610"
- },
- {
-  "id": "osm-way-543660672",
-  "name": "Albi Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.1228511,
-  "lon": 20.112616,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/543660672"
- },
- {
-  "id": "osm-way-543660695",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "gjirokaster",
-  "address": null,
-  "lat": 40.1199366,
-  "lon": 20.1147531,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/543660695"
- },
- {
   "id": "osm-way-543992204",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -9598,18 +6610,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/543992204"
- },
- {
-  "id": "osm-way-543992208",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tepelene",
-  "address": null,
-  "lat": 40.187319,
-  "lon": 20.0795585,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/543992208"
  },
  {
   "id": "osm-way-551973883",
@@ -9636,18 +6636,6 @@
   "osmId": "way/557297263"
  },
  {
-  "id": "osm-way-565938141",
-  "name": "Gledi Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9966019,
-  "lon": 19.6136863,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/565938141"
- },
- {
   "id": "osm-way-575113273",
   "name": "ER Petrol",
   "companySlug": "te-pavarura",
@@ -9658,18 +6646,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/575113273"
- },
- {
-  "id": "osm-way-575469283",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": "Rruga Asim Vokshi",
-  "lat": 41.3339357,
-  "lon": 19.8060308,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/575469283"
  },
  {
   "id": "osm-way-576628685",
@@ -9696,18 +6672,6 @@
   "osmId": "way/577415744"
  },
  {
-  "id": "osm-way-577464142",
-  "name": "Fontana Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "burrel",
-  "address": null,
-  "lat": 41.5726492,
-  "lon": 20.0501442,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577464142"
- },
- {
   "id": "osm-way-577519062",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -9732,18 +6696,6 @@
   "osmId": "way/577519082"
  },
  {
-  "id": "osm-way-577519117",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.5151181,
-  "lon": 19.6903563,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577519117"
- },
- {
   "id": "osm-way-577519122",
   "name": "Swiss Oil",
   "companySlug": "te-pavarura",
@@ -9754,18 +6706,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/577519122"
- },
- {
-  "id": "osm-way-577519165",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.5385529,
-  "lon": 19.6766538,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577519165"
  },
  {
   "id": "osm-way-577584949",
@@ -9790,30 +6730,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/577584981"
- },
- {
-  "id": "osm-way-577584987",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "mamurras",
-  "address": null,
-  "lat": 41.6018129,
-  "lon": 19.668177,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577584987"
- },
- {
-  "id": "osm-way-577589805",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.6617156,
-  "lon": 19.6725597,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577589805"
  },
  {
   "id": "osm-way-577773417",
@@ -9852,18 +6768,6 @@
   "osmId": "way/577773628"
  },
  {
-  "id": "osm-way-577773629",
-  "name": "Swiss Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.6677853,
-  "lon": 19.6737817,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577773629"
- },
- {
   "id": "osm-way-577777726",
   "name": "Bolv Oil",
   "companySlug": "bolv-oil",
@@ -9874,18 +6778,6 @@
   "hasLpg": true,
   "open24h": false,
   "osmId": "way/577777726"
- },
- {
-  "id": "osm-way-577780225",
-  "name": "Sterkaj",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7711293,
-  "lon": 19.630836,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/577780225"
  },
  {
   "id": "osm-way-579347322",
@@ -9936,54 +6828,6 @@
   "osmId": "way/583720350"
  },
  {
-  "id": "osm-way-584621122",
-  "name": "Juk Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7758928,
-  "lon": 19.632115,
-  "hasLpg": true,
-  "open24h": false,
-  "osmId": "way/584621122"
- },
- {
-  "id": "osm-way-584693902",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7505645,
-  "lon": 19.6441636,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/584693902"
- },
- {
-  "id": "osm-way-584693903",
-  "name": "Marnikollaj",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7502041,
-  "lon": 19.6442134,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/584693903"
- },
- {
-  "id": "osm-way-587402727",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7415576,
-  "lon": 19.6504962,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/587402727"
- },
- {
   "id": "osm-way-587402730",
   "name": "Elda",
   "companySlug": "elda",
@@ -10006,30 +6850,6 @@
   "hasLpg": true,
   "open24h": false,
   "osmId": "way/587402734"
- },
- {
-  "id": "osm-way-587402735",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7412289,
-  "lon": 19.64976,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/587402735"
- },
- {
-  "id": "osm-way-587456145",
-  "name": "Emanuel Gas Petrol",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7119577,
-  "lon": 19.6650395,
-  "hasLpg": true,
-  "open24h": false,
-  "osmId": "way/587456145"
  },
  {
   "id": "osm-way-592298394",
@@ -10102,18 +6922,6 @@
   "hasLpg": true,
   "open24h": false,
   "osmId": "way/675567871"
- },
- {
-  "id": "osm-way-677959834",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": "Rruga Kavajes",
-  "lat": 41.2601398,
-  "lon": 19.69173,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/677959834"
  },
  {
   "id": "osm-way-679926665",
@@ -10212,18 +7020,6 @@
   "osmId": "way/705554042"
  },
  {
-  "id": "osm-way-706439587",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "fier",
-  "address": "8 Fier",
-  "lat": 40.7183858,
-  "lon": 19.5528065,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/706439587"
- },
- {
   "id": "osm-way-712391854",
   "name": "Gega Oil",
   "companySlug": "gega-oil",
@@ -10270,18 +7066,6 @@
   "hasLpg": false,
   "open24h": true,
   "osmId": "way/725854364"
- },
- {
-  "id": "osm-way-725869480",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": "Rruga Bilal Troksi",
-  "lat": 41.3270282,
-  "lon": 19.8817067,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/725869480"
  },
  {
   "id": "osm-way-725945164",
@@ -11016,18 +7800,6 @@
   "osmId": "way/730036396"
  },
  {
-  "id": "osm-way-730038388",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "tirane",
-  "address": "Rruga Llazi Miho",
-  "lat": 41.3172346,
-  "lon": 19.7749899,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/730038388"
- },
- {
   "id": "osm-way-730228421",
   "name": "Veliaj Petrol",
   "companySlug": "veliaj-petrol",
@@ -11194,18 +7966,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/730318756"
- },
- {
-  "id": "osm-way-730320459",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kavaje",
-  "address": null,
-  "lat": 41.1876276,
-  "lon": 19.5416089,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/730320459"
  },
  {
   "id": "osm-way-730324999",
@@ -11566,18 +8326,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/731201518"
- },
- {
-  "id": "osm-way-731205635",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shijak",
-  "address": null,
-  "lat": 41.2649733,
-  "lon": 19.6570662,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/731205635"
  },
  {
   "id": "osm-way-731209292",
@@ -12240,18 +8988,6 @@
   "osmId": "way/733759354"
  },
  {
-  "id": "osm-way-734500556",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "kamez",
-  "address": "Rruga Demokracia",
-  "lat": 41.3749549,
-  "lon": 19.7888887,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/734500556"
- },
- {
   "id": "osm-way-734500558",
   "name": "Veliaj Petrol",
   "companySlug": "veliaj-petrol",
@@ -12576,18 +9312,6 @@
   "osmId": "way/750317035"
  },
  {
-  "id": "osm-way-750317039",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.354249,
-  "lon": 19.4737732,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/750317039"
- },
- {
   "id": "osm-way-750804103",
   "name": "Roil",
   "companySlug": "te-pavarura",
@@ -12610,18 +9334,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/751228253"
- },
- {
-  "id": "osm-way-751228257",
-  "name": "Eri Oil",
-  "companySlug": "te-pavarura",
-  "citySlug": "fushe-kruje",
-  "address": null,
-  "lat": 41.4916487,
-  "lon": 19.7058329,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/751228257"
  },
  {
   "id": "osm-way-753054859",
@@ -12660,18 +9372,6 @@
   "osmId": "way/762081938"
  },
  {
-  "id": "osm-way-791428725",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.129829,
-  "lon": 19.4911983,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/791428725"
- },
- {
   "id": "osm-way-791869105",
   "name": "Ada",
   "companySlug": "te-pavarura",
@@ -12684,30 +9384,6 @@
   "osmId": "way/791869105"
  },
  {
-  "id": "osm-way-791869309",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0997964,
-  "lon": 19.5055703,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/791869309"
- },
- {
-  "id": "osm-way-791885534",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.1342727,
-  "lon": 19.4884595,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/791885534"
- },
- {
   "id": "osm-way-791885538",
   "name": "B-petrol",
   "companySlug": "te-pavarura",
@@ -12718,18 +9394,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/791885538"
- },
- {
-  "id": "osm-way-792523450",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.1059017,
-  "lon": 19.503399,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/792523450"
  },
  {
   "id": "osm-way-793454865",
@@ -12756,30 +9420,6 @@
   "osmId": "way/794383807"
  },
  {
-  "id": "osm-way-794383825",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.2152035,
-  "lon": 19.4515697,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/794383825"
- },
- {
-  "id": "osm-way-795219758",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.2068945,
-  "lon": 19.4416168,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/795219758"
- },
- {
   "id": "osm-way-795219791",
   "name": "API",
   "companySlug": "ip",
@@ -12790,30 +9430,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/795219791"
- },
- {
-  "id": "osm-way-795616196",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "koplik",
-  "address": null,
-  "lat": 42.2084367,
-  "lon": 19.4396945,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/795616196"
- },
- {
-  "id": "osm-way-821810452",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.7425202,
-  "lon": 19.6496809,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/821810452"
  },
  {
   "id": "osm-way-821810468",
@@ -12828,18 +9444,6 @@
   "osmId": "way/821810468"
  },
  {
-  "id": "osm-way-821810474",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lezhe",
-  "address": null,
-  "lat": 41.712136,
-  "lon": 19.6649479,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/821810474"
- },
- {
   "id": "osm-way-821810478",
   "name": "Eko Oil",
   "companySlug": "te-pavarura",
@@ -12850,18 +9454,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/821810478"
- },
- {
-  "id": "osm-way-821810480",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "lac",
-  "address": null,
-  "lat": 41.6988076,
-  "lon": 19.6687553,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/821810480"
  },
  {
   "id": "osm-way-944104048",
@@ -12910,30 +9502,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/947730663"
- },
- {
-  "id": "osm-way-982324234",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "peqin",
-  "address": null,
-  "lat": 41.0223019,
-  "lon": 19.8223826,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/982324234"
- },
- {
-  "id": "osm-way-994010938",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
-  "citySlug": "burrel",
-  "address": null,
-  "lat": 41.6108201,
-  "lon": 20.0194153,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/994010938"
  },
  {
   "id": "osm-way-994010939",
