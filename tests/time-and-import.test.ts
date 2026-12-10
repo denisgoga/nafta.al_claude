@@ -49,6 +49,15 @@ describe("OSM cleanup", () => {
     expect(dropReason({ ...base, timestamp: "2020-03-01T00:00:00Z", tags: {} })).toBe("stale");
   });
 
+  it("drops defunct Taçi Oil stations but keeps renamed ones", () => {
+    expect(dropReason({ ...base, tags: { name: "Taçi Oil", brand: "Taçi" } })).toBe("brand gone");
+    expect(dropReason({ ...base, tags: { name: "TACI" } })).toBe("brand gone");
+    expect(dropReason({ ...base, tags: { brand: "Taçi" } })).toBe("brand gone");
+    expect(dropReason({ ...base, tags: { name: "Bolv-Oil", brand: "Taçi Oil" } })).toBeNull();
+    expect(dropReason({ ...base, tags: { name: "Stacion karburanti" } })).toBeNull();
+    expect(toStation({ ...base, tags: { name: "Bolv-Oil", brand: "Taçi Oil" } })?.company.slug).toBe("bolv-oil");
+  });
+
   it("keeps recent or well-described stations", () => {
     expect(dropReason({ ...base, timestamp: "2015-03-01T00:00:00Z", tags: { name: "K", brand: "Kastrati" } })).toBeNull();
     expect(dropReason({ ...base, timestamp: "2024-03-01T00:00:00Z", tags: { name: "Lala" } })).toBeNull();

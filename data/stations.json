@@ -612,18 +612,6 @@
   "osmId": "node/13013508847"
  },
  {
-  "id": "osm-node-13013508849",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "elbasan",
-  "address": null,
-  "lat": 41.0913269,
-  "lon": 20.0110189,
-  "hasLpg": false,
-  "open24h": true,
-  "osmId": "node/13013508849"
- },
- {
   "id": "osm-node-13018909391",
   "name": "Terminal",
   "companySlug": "gega-oil",
@@ -698,7 +686,7 @@
  {
   "id": "osm-node-13056453493",
   "name": "Bolv-Oil",
-  "companySlug": "taci-oil",
+  "companySlug": "bolv-oil",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.008522,
@@ -710,7 +698,7 @@
  {
   "id": "osm-node-13056453494",
   "name": "Bolv-Oil",
-  "companySlug": "taci-oil",
+  "companySlug": "bolv-oil",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0093053,
@@ -1164,18 +1152,6 @@
   "osmId": "node/2376158693"
  },
  {
-  "id": "osm-node-2427372810",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "berat",
-  "address": null,
-  "lat": 40.6957886,
-  "lon": 19.978311,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2427372810"
- },
- {
   "id": "osm-node-2427372818",
   "name": "BOLV",
   "companySlug": "bolv-oil",
@@ -1212,18 +1188,6 @@
   "osmId": "node/2456070443"
  },
  {
-  "id": "osm-node-2457124039",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "shijak",
-  "address": null,
-  "lat": 41.2917476,
-  "lon": 19.5874754,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2457124039"
- },
- {
   "id": "osm-node-2458243965",
   "name": "Marsok Oil",
   "companySlug": "te-pavarura",
@@ -1234,18 +1198,6 @@
   "hasLpg": true,
   "open24h": true,
   "osmId": "node/2458243965"
- },
- {
-  "id": "osm-node-2458243987",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "rrogozhine",
-  "address": null,
-  "lat": 41.0902053,
-  "lon": 19.6149368,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2458243987"
  },
  {
   "id": "osm-node-2458244080",
@@ -1332,18 +1284,6 @@
   "osmId": "node/2459539151"
  },
  {
-  "id": "osm-node-2459540016",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.6841207,
-  "lon": 19.4973193,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2459540016"
- },
- {
   "id": "osm-node-2460816899",
   "name": "Eida",
   "companySlug": "eida",
@@ -1416,18 +1356,6 @@
   "osmId": "node/2464063154"
  },
  {
-  "id": "osm-node-2493498173",
-  "name": "Taçi",
-  "companySlug": "taci-oil",
-  "citySlug": "sarande",
-  "address": null,
-  "lat": 39.8855616,
-  "lon": 20.0576386,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2493498173"
- },
- {
   "id": "osm-node-2493498296",
   "name": "BP",
   "companySlug": "te-pavarura",
@@ -1454,7 +1382,7 @@
  {
   "id": "osm-node-2493520131",
   "name": "Eida",
-  "companySlug": "taci-oil",
+  "companySlug": "eida",
   "citySlug": "sarande",
   "address": null,
   "lat": 39.8737466,
@@ -1512,30 +1440,6 @@
   "osmId": "node/2620018699"
  },
  {
-  "id": "osm-node-2620018724",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "fier",
-  "address": null,
-  "lat": 40.7595609,
-  "lon": 19.5805632,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2620018724"
- },
- {
-  "id": "osm-node-2620169684",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.2992197,
-  "lon": 19.5028668,
-  "hasLpg": false,
-  "open24h": true,
-  "osmId": "node/2620169684"
- },
- {
   "id": "osm-node-2782650980",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -1570,18 +1474,6 @@
   "hasLpg": false,
   "open24h": true,
   "osmId": "node/3360291395"
- },
- {
-  "id": "osm-node-3361842690",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 42.0149874,
-  "lon": 19.4820065,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/3361842690"
  },
  {
   "id": "osm-node-3361843203",
@@ -4872,18 +4764,6 @@
   "osmId": "way/1514343416"
  },
  {
-  "id": "osm-way-1518700650",
-  "name": "TACI",
-  "companySlug": "te-pavarura",
-  "citySlug": "shkoder",
-  "address": null,
-  "lat": 41.9278005,
-  "lon": 19.580119,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/1518700650"
- },
- {
   "id": "osm-way-1547399838",
   "name": "Stacion karburanti",
   "companySlug": "te-pavarura",
@@ -5126,7 +5006,7 @@
  {
   "id": "osm-way-240359310",
   "name": "Alpet",
-  "companySlug": "taci-oil",
+  "companySlug": "alpet",
   "citySlug": "rrogozhine",
   "address": null,
   "lat": 41.0728287,
@@ -5174,7 +5054,7 @@
  {
   "id": "osm-way-241681263",
   "name": "Eurostation",
-  "companySlug": "taci-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0454496,
@@ -5198,7 +5078,7 @@
  {
   "id": "osm-way-241681265",
   "name": "Rabi Oil",
-  "companySlug": "taci-oil",
+  "companySlug": "te-pavarura",
   "citySlug": "gjirokaster",
   "address": null,
   "lat": 40.0555082,
@@ -5770,18 +5650,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/358917193"
- },
- {
-  "id": "osm-way-358917194",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "durres",
-  "address": null,
-  "lat": 41.3177952,
-  "lon": 19.4679685,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "way/358917194"
  },
  {
   "id": "osm-way-358955860",
@@ -7342,18 +7210,6 @@
   "hasLpg": false,
   "open24h": false,
   "osmId": "way/728109644"
- },
- {
-  "id": "osm-way-728119510",
-  "name": "Taçi Oil",
-  "companySlug": "taci-oil",
-  "citySlug": "kavaje",
-  "address": null,
-  "lat": 41.200161,
-  "lon": 19.5371748,
-  "hasLpg": true,
-  "open24h": false,
-  "osmId": "way/728119510"
  },
  {
   "id": "osm-way-728142297",

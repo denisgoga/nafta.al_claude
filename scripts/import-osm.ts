@@ -7,7 +7,7 @@
  */
 import { writeFile } from "node:fs/promises";
 import { distanceKm, nearestCity } from "../src/lib/cities";
-import { companyFromTags, groupSmallBrands, INDEPENDENT } from "../src/lib/companies";
+import { companyFromTags, DEFUNCT_BRANDS, groupSmallBrands, INDEPENDENT, withoutDefunct } from "../src/lib/companies";
 import type { Company, Station } from "../src/lib/types";
 import { scriptDb, USER_AGENT } from "./env";
 
@@ -53,6 +53,9 @@ export function dropReason(el: OsmElement): string | null {
   if (tags.access === "private" || tags.access === "no") return "private";
   if (["closed", "off"].includes((tags.opening_hours ?? "").trim().toLowerCase())) return "marked closed";
   if (tags.name && CLOSED_NAME.test(tags.name)) return "marked closed";
+  // A defunct network's station is gone, unless it was renamed to another brand.
+  const defunct = [tags.name, tags.brand, tags.operator].some((t) => t && DEFUNCT_BRANDS.test(t));
+  if (defunct && (!tags.name || DEFUNCT_BRANDS.test(tags.name))) return "brand gone";
   const edited = el.timestamp ?? "9999";
   const named = Boolean(tags.name || tags.brand || tags.operator);
   const detailed = Boolean(tags.brand || tags.operator || tags.opening_hours || tags.phone || tags.website || tags["check_date"]);
@@ -93,7 +96,8 @@ export function toStation(el: OsmElement): { station: Station; company: Company 
   if (lat === undefined || lon === undefined) return null;
   if (dropReason(el)) return null;
   const company = companyFromTags(tags);
-  const name = tags.name?.trim() || tags.brand?.trim() || (company.slug === INDEPENDENT.slug ? "Stacion karburanti" : company.name);
+  const clean = withoutDefunct(tags);
+  const name = clean.name?.trim() || clean.brand?.trim() || (company.slug === INDEPENDENT.slug ? "Stacion karburanti" : company.name);
   const address = [tags["addr:street"], tags["addr:housenumber"], tags["addr:city"]].filter(Boolean).join(" ") || null;
   return {
     company,

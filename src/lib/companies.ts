@@ -13,7 +13,6 @@ export const KNOWN_COMPANIES: (Company & { match: RegExp })[] = [
   { slug: "gulf", name: "Gulf", color: "#ea580c", match: /\bgulf\b/i },
   { slug: "ecoil", name: "Ecoil", color: "#16a34a", match: /eco\s*-?oil|ecoil/i },
   { slug: "euronda", name: "Euronda", color: "#2563eb", match: /euronda/i },
-  { slug: "taci-oil", name: "Taçi Oil", color: "#7c3aed", match: /ta[cç]i\s*oil/i },
   { slug: "alpet", name: "Alpet", color: "#0891b2", match: /\balpet\b/i },
   { slug: "gega-oil", name: "Gega Oil", color: "#be123c", match: /gega/i },
   { slug: "eida", name: "Eida", color: "#0d9488", match: /\beida\b/i },
@@ -26,11 +25,26 @@ export const KNOWN_COMPANIES: (Company & { match: RegExp })[] = [
   { slug: "euro-petrol", name: "Euro Petrol", color: "#0f766e", match: /euro\s*-?petrol/i },
 ];
 
+/**
+ * Networks that no longer operate. OSM still tags some stations with them:
+ * a station named only after such a brand is gone, and one renamed to
+ * another brand keeps that new name.
+ */
+export const DEFUNCT_BRANDS = /\bta[cç]i\b/i;
+
+/** Drops tags that only name a defunct brand. */
+export function withoutDefunct<T extends { brand?: string; operator?: string; name?: string }>(tags: T): T {
+  const out = { ...tags };
+  for (const k of ["brand", "operator", "name"] as const) if (out[k] && DEFUNCT_BRANDS.test(out[k]!)) delete out[k];
+  return out;
+}
+
 /** Brands with fewer stations than this are listed as independent. */
 export const MIN_NETWORK_SIZE = 3;
 
 /** Picks the company for a station from its OSM tags. */
-export function companyFromTags(tags: { brand?: string; operator?: string; name?: string }): Company {
+export function companyFromTags(raw: { brand?: string; operator?: string; name?: string }): Company {
+  const tags = withoutDefunct(raw);
   const text = [tags.brand, tags.operator, tags.name].filter(Boolean).join(" ");
   const known = KNOWN_COMPANIES.find((c) => c.match.test(text));
   if (known) return { slug: known.slug, name: known.name, color: known.color };
