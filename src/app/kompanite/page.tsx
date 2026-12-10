@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { ChevronRight } from "lucide-react";
 import Link from "next/link";
+import { Container, Monogram, PageHeader } from "@/components/ui";
 import { getSnapshot } from "@/lib/data/snapshot";
 
 export const metadata: Metadata = { title: "Kompanitë", description: "Kompanitë e karburantit në Shqipëri dhe stacionet e tyre." };
@@ -13,24 +15,41 @@ export default async function CompaniesPage() {
     })
     .sort((a, b) => b.count - a.count);
   return (
-    <div className="space-y-5">
-      <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Kompanitë</h1>
-      <p className="text-muted">
-        Je pronar stacioni? <Link className="text-brand underline" href="/panel">Vendos çmimet e tua falas</Link> dhe dil i pari te shoferët.
-      </p>
-      <ul className="grid gap-2 sm:grid-cols-2">
-        {rows.map((c) => (
-          <li key={c.slug}>
-            <Link href={`/kompanite/${c.slug}`} className="flex items-center gap-3 rounded-lg border border-line bg-white px-4 py-3 hover:border-brand">
-              <span className="h-3 w-3 rounded-full" style={{ background: c.color }} aria-hidden="true" />
-              <span className="flex-1 font-medium">{c.name}</span>
-              <span className="tabular text-sm text-muted">
-                {c.count} stacione{c.reporting > 0 && ` · ${c.reporting} me çmime live`}
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </div>
+    <>
+      <PageHeader
+        crumbs={[{ label: "Kompanitë" }]}
+        title="Kompanitë e karburantit"
+        subtitle={
+          <>
+            Je pronar stacioni?{" "}
+            <Link className="font-semibold text-brand hover:underline" href="/panel">
+              Vendos çmimet e tua falas
+            </Link>{" "}
+            dhe dil i pari te shoferët.
+          </>
+        }
+      />
+      <Container className="mt-8">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          {rows.map((c) => (
+            <li key={c.slug}>
+              <Link
+                href={`/kompanite/${c.slug}`}
+                className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-4 shadow-[var(--shadow-card)] transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-[var(--shadow-lift)]"
+              >
+                <Monogram company={c} />
+                <span className="flex-1">
+                  <span className="block font-display font-bold">{c.name}</span>
+                  <span className="tabular text-sm text-muted">
+                    {c.count} stacione{c.reporting > 0 && ` · ${c.reporting} me çmime live`}
+                  </span>
+                </span>
+                <ChevronRight className="h-5 w-5 text-muted transition group-hover:translate-x-0.5 group-hover:text-brand" />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Container>
+    </>
   );
 }

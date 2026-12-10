@@ -1,7 +1,7 @@
 import { FUEL_LABEL } from "@/lib/fuels";
 import { FUELS, type Cap, type Fuel } from "@/lib/types";
 
-const COLORS: Record<Fuel, string> = { diesel: "#0e7c66", petrol: "#f59e0b", lpg: "#6366f1" };
+const COLORS: Record<Fuel, string> = { diesel: "#059669", petrol: "#f59e0b", lpg: "#0ea5e9" };
 const W = 760;
 const H = 300;
 const PAD = { left: 44, right: 16, top: 16, bottom: 28 };
@@ -50,7 +50,7 @@ export function CapChart({ caps, now }: { caps: Cap[]; now: string }) {
             </text>
           ))}
         {FUELS.map((f) => (
-          <path key={f} d={path(f)} fill="none" stroke={COLORS[f]} strokeWidth="2.5" />
+          <path key={f} d={path(f)} fill="none" stroke={COLORS[f]} strokeWidth="3" strokeLinejoin="round" />
         ))}
       </svg>
       <figcaption className="mt-2 flex gap-4 text-sm">

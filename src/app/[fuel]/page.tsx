@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { FuelListPage } from "@/components/FuelListPage";
 import { getSnapshot } from "@/lib/data/snapshot";
@@ -23,20 +22,22 @@ export async function generateMetadata({ params }: PageProps<"/[fuel]">): Promis
 export default async function FuelPage({ params }: PageProps<"/[fuel]">) {
   const fuel = fuelFromPath((await params).fuel);
   if (!fuel) notFound();
-  const { cities } = await getSnapshot();
+  const { cities, stations } = await getSnapshot();
+  const chips = cities
+    .map((c) => ({ c, n: stations.filter((s) => s.citySlug === c.slug).length }))
+    .sort((a, b) => b.n - a.n)
+    .slice(0, 20)
+    .map(({ c }) => ({ href: `/qytetet/${c.slug}${fuelSegment(fuel)}`, label: c.name }));
   return (
-    <FuelListPage title={`${FUEL_LABEL[fuel]}: më e lira sot`} fuel={fuel} filter={() => true} basePath={null} limit={50}>
-      <nav aria-label="Qytetet" className="flex flex-wrap gap-2 text-sm">
-        {cities.map((c) => (
-          <Link
-            key={c.slug}
-            href={`/qytetet/${c.slug}${fuelSegment(fuel)}`}
-            className="rounded-full border border-line bg-white px-3 py-1 hover:border-brand"
-          >
-            {c.name}
-          </Link>
-        ))}
-      </nav>
-    </FuelListPage>
+    <FuelListPage
+      crumbs={[{ label: FUEL_LABEL[fuel] }]}
+      title={`${FUEL_LABEL[fuel]}: çmimi sot`}
+      subtitle="Stacionet në të gjithë Shqipërinë, nga më i liri te më i shtrenjti."
+      fuel={fuel}
+      filter={() => true}
+      basePath={null}
+      limit={50}
+      chips={chips}
+    />
   );
 }

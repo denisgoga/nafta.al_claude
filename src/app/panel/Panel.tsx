@@ -40,7 +40,7 @@ export function Panel() {
   if (!session) {
     return (
       <form
-        className="space-y-3 rounded-xl border border-line bg-white p-5"
+        className="space-y-3"
         onSubmit={async (e) => {
           e.preventDefault();
           const { error } = await supabase.auth.signInWithOtp({
@@ -53,9 +53,9 @@ export function Panel() {
       >
         <label className="flex flex-col text-sm">
           Email-i i kompanisë
-          <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} className="mt-1 rounded-md border border-line px-3 py-2" />
+          <input type="email" required value={email} onChange={(e) => setEmail(e.target.value)} className="mt-1 rounded-xl border border-line bg-paper px-3 py-2.5 outline-none focus:border-brand focus:bg-white" />
         </label>
-        <button className="rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark">Më dërgo lidhjen e hyrjes</button>
+        <button className="rounded-xl bg-brand px-5 py-2.5 font-semibold text-white hover:bg-brand-dark">Më dërgo lidhjen e hyrjes</button>
         {sent && <p className="text-sm text-cheap">Kontrolloni email-in dhe hapni lidhjen.</p>}
         {message && <p className="text-sm text-pricey">{message}</p>}
       </form>
@@ -87,7 +87,7 @@ function CompanyForm({ company, token }: { company: PanelCompany; token: string 
 
   return (
     <form
-      className="space-y-4 rounded-xl border border-line bg-white p-5"
+      className="space-y-4"
       onSubmit={async (e) => {
         e.preventDefault();
         setSaving(true);
@@ -107,7 +107,7 @@ function CompanyForm({ company, token }: { company: PanelCompany; token: string 
               inputMode="decimal"
               value={all[f] ?? ""}
               onChange={(e) => setAll({ ...all, [f]: e.target.value })}
-              className="mt-1 w-28 rounded-md border border-line px-3 py-2"
+              className="mt-1 w-28 rounded-xl border border-line bg-paper px-3 py-2.5 outline-none focus:border-brand focus:bg-white"
             />
           </label>
         ))}
@@ -148,7 +148,7 @@ function CompanyForm({ company, token }: { company: PanelCompany; token: string 
           </tbody>
         </table>
       </details>
-      <button disabled={saving} className="rounded-md bg-brand px-4 py-2 font-medium text-white hover:bg-brand-dark disabled:opacity-60">
+      <button disabled={saving} className="rounded-xl bg-brand px-5 py-2.5 font-semibold text-white hover:bg-brand-dark disabled:opacity-60">
         {saving ? "Duke ruajtur…" : "Ruaj çmimet"}
       </button>
       {status && <p className={`text-sm ${status.ok ? "text-cheap" : "text-pricey"}`}>{status.message}</p>}

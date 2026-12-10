@@ -3,6 +3,7 @@
 import "maplibre-gl/dist/maplibre-gl.css";
 import * as maplibregl from "maplibre-gl";
 import type { GeoJSONSource } from "maplibre-gl";
+import { LocateFixed } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { FUEL_LABEL } from "@/lib/fuels";
 import { FUELS, type Fuel } from "@/lib/types";
@@ -100,7 +101,7 @@ export function StationMap({ stations }: { stations: MapStation[] }) {
           .setHTML(
             `<strong>${escapeHtml(p.name)}</strong><br>${escapeHtml(p.company)}<br>` +
               `<span style="font-size:16px;font-weight:600">${p.price} lekë</span> ${p.real ? "" : "(tavani)"}<br>` +
-              `<a href="/stacioni/${encodeURIComponent(p.id)}" style="color:#0e7c66">Hap stacionin</a>`,
+              `<a href="/stacioni/${encodeURIComponent(p.id)}" style="color:#059669;font-weight:600">Hap stacionin →</a>`,
           )
           .addTo(m);
       });
@@ -129,30 +130,45 @@ export function StationMap({ stations }: { stations: MapStation[] }) {
   }
 
   return (
-    <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-2">
-        <div className="inline-flex rounded-lg border border-line bg-white p-1 text-sm">
-          {FUELS.map((f) => (
+    <div className="relative h-[calc(100dvh-4rem)] w-full max-md:h-[calc(100dvh-4rem-4.5rem)]">
+      <div ref={container} className="absolute inset-0" />
+      <div className="pointer-events-none absolute inset-x-0 top-0 p-3 sm:p-4">
+        <div className="pointer-events-auto inline-flex max-w-full flex-col gap-3 rounded-2xl border border-white/60 bg-white/85 p-3 shadow-[var(--shadow-lift)] backdrop-blur-md sm:p-4">
+          <div>
+            <h1 className="font-display text-lg font-extrabold">{stations.length.toLocaleString("sq-AL")} stacione në hartë</h1>
+            <p className="text-xs text-muted">Kliko një pikë për çmimin dhe detajet.</p>
+          </div>
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="inline-flex rounded-xl bg-paper p-1 text-sm">
+              {FUELS.map((f) => (
+                <button
+                  key={f}
+                  type="button"
+                  onClick={() => setFuel(f)}
+                  aria-pressed={f === fuel}
+                  className={`rounded-lg px-3 py-1.5 font-semibold transition ${f === fuel ? "bg-white text-ink shadow-sm" : "text-muted hover:text-ink"}`}
+                >
+                  {FUEL_LABEL[f]}
+                </button>
+              ))}
+            </div>
             <button
-              key={f}
               type="button"
-              onClick={() => setFuel(f)}
-              aria-pressed={f === fuel}
-              className={`rounded-md px-3 py-1.5 ${f === fuel ? "bg-brand text-white" : "text-muted hover:text-ink"}`}
+              onClick={locate}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-brand px-3 py-2 text-sm font-semibold text-white hover:bg-brand-dark"
             >
-              {FUEL_LABEL[f]}
+              <LocateFixed className="h-4 w-4" />
+              {locating ? "Duke kërkuar…" : "Pranë meje"}
             </button>
-          ))}
+          </div>
+          <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted">
+            <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full bg-[#15803d]" /> më lirë</span>
+            <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full bg-[#f59e0b]" /> mesatare</span>
+            <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full bg-[#b91c1c]" /> më shtrenjtë</span>
+            <span className="inline-flex items-center gap-1"><span className="h-2.5 w-2.5 rounded-full bg-slate-400" /> vetëm tavani</span>
+          </div>
         </div>
-        <button type="button" onClick={locate} className="rounded-lg border border-line bg-white px-3 py-2 text-sm hover:border-brand">
-          {locating ? "Duke kërkuar…" : "Pranë meje"}
-        </button>
-        <span className="text-xs text-muted">
-          <span className="inline-block h-2 w-2 rounded-full bg-cheap" /> më lirë · <span className="inline-block h-2 w-2 rounded-full bg-pricey" />{" "}
-          më shtrenjtë · <span className="inline-block h-2 w-2 rounded-full bg-slate-400" /> vetëm tavani
-        </span>
       </div>
-      <div ref={container} className="h-[70vh] w-full overflow-hidden rounded-xl border border-line" />
     </div>
   );
 }

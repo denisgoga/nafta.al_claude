@@ -1,10 +1,14 @@
+import { Clock, Flame, MapPin, Navigation, Pencil } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Price } from "@/components/Price";
-import { ReportForm } from "@/components/ReportForm";
+import { FUEL_ICON } from "@/components/FuelTabs";
+import { MiniMap } from "@/components/MiniMap";
+import { ClosedForm, ReportForm } from "@/components/ReportForm";
+import { Card, Container, Monogram, SourcePill } from "@/components/ui";
 import { CITY_BY_SLUG } from "@/lib/cities";
 import { companyOf, getSnapshot } from "@/lib/data/snapshot";
+import { formatDate } from "@/lib/format";
 import { FUEL_LABEL } from "@/lib/fuels";
 import { FUELS } from "@/lib/types";
 
@@ -35,63 +39,121 @@ export default async function StationPage({ params }: PageProps<"/stacioni/[id]"
   const { snapshot, station } = found;
   const company = companyOf(snapshot, station.companySlug);
   const city = CITY_BY_SLUG.get(station.citySlug);
-  const fuels = FUELS.filter((f) => f !== "lpg" || station.hasLpg || station.prices.lpg);
+  const fuels = FUELS.filter((f) => f !== "lpg" || station.hasLpg || station.prices.lpg?.source !== "cap");
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${station.lat},${station.lon}`;
 
   return (
-    <div className="space-y-6">
-      <div>
-        <p className="text-sm text-muted">
-          <Link className="hover:underline" href={`/kompanite/${company.slug}`}>
-            {company.name}
-          </Link>
-          {city && (
-            <>
-              {" · "}
-              <Link className="hover:underline" href={`/qytetet/${city.slug}`}>
-                {city.name}
-              </Link>
-            </>
-          )}
-        </p>
-        <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">{station.name}</h1>
-        {station.address && <p className="text-muted">{station.address}</p>}
-        <div className="mt-3 flex flex-wrap gap-2 text-sm">
-          <a href={directions} className="rounded-md bg-brand px-3 py-1.5 font-medium text-white hover:bg-brand-dark">
-            Udhëzime
-          </a>
-          <Link href={`/harta#${station.lat},${station.lon},15`} className="rounded-md border border-line bg-white px-3 py-1.5 hover:border-brand">
-            Shiko në hartë
-          </Link>
-          {station.open24h && <span className="rounded-md bg-brand-soft px-3 py-1.5 text-brand-dark">Hapur 24/7</span>}
-          {station.hasLpg && <span className="rounded-md bg-brand-soft px-3 py-1.5 text-brand-dark">Ka gaz</span>}
-        </div>
-      </div>
-
-      <ul className="divide-y divide-line rounded-xl border border-line bg-white">
-        {fuels.map((fuel) => (
-          <li key={fuel} className="flex items-center justify-between px-5 py-4">
-            <span className="font-medium">{FUEL_LABEL[fuel]}</span>
-            {station.prices[fuel] ? (
-              <Price price={station.prices[fuel]} cap={snapshot.capsNow[fuel]} now={snapshot.generatedAt} />
-            ) : (
-              <span className="text-muted">pa çmim</span>
+    <>
+      <section className="border-b border-line bg-white">
+        <Container className="py-8 sm:py-10">
+          <nav aria-label="Rruga" className="mb-5 flex flex-wrap items-center gap-1.5 text-sm text-muted">
+            <Link href="/" className="hover:text-ink">
+              Kryefaqja
+            </Link>
+            /
+            {city && (
+              <>
+                <Link href={`/qytetet/${city.slug}`} className="hover:text-ink">
+                  {city.name}
+                </Link>
+                /
+              </>
             )}
-          </li>
-        ))}
-      </ul>
+            <span className="text-ink">{station.name}</span>
+          </nav>
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-4">
+              <Monogram company={company} size="lg" />
+              <div>
+                <h1 className="text-3xl font-extrabold">{station.name}</h1>
+                <p className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 text-muted">
+                  <Link href={`/kompanite/${company.slug}`} className="font-medium hover:text-ink">
+                    {company.name}
+                  </Link>
+                  <span className="inline-flex items-center gap-1">
+                    <MapPin className="h-4 w-4" />
+                    {station.address ?? city?.name}
+                  </span>
+                  {station.open24h && (
+                    <span className="inline-flex items-center gap-1">
+                      <Clock className="h-4 w-4" /> 24/7
+                    </span>
+                  )}
+                  {station.hasLpg && (
+                    <span className="inline-flex items-center gap-1">
+                      <Flame className="h-4 w-4" /> Gaz
+                    </span>
+                  )}
+                </p>
+              </div>
+            </div>
+            <a
+              href={directions}
+              className="inline-flex h-12 items-center justify-center gap-2 rounded-xl bg-brand px-6 font-semibold text-white shadow-sm transition hover:bg-brand-dark"
+            >
+              <Navigation className="h-4 w-4" />
+              Udhëzime
+            </a>
+          </div>
+        </Container>
+      </section>
 
-      <ReportForm stationId={station.id} fuels={fuels} />
+      <Container className="mt-8 grid gap-6 lg:grid-cols-[1fr_380px]">
+        <div className="space-y-6">
+          <div className="grid gap-4 sm:grid-cols-3">
+            {fuels.map((fuel) => {
+              const p = station.prices[fuel];
+              const Icon = FUEL_ICON[fuel];
+              return (
+                <Card key={fuel} className="p-5">
+                  <p className="flex items-center gap-2 text-sm font-semibold text-muted">
+                    <Icon className="h-4 w-4 text-brand" />
+                    {FUEL_LABEL[fuel]}
+                  </p>
+                  {p ? (
+                    <>
+                      <p className="mt-3 font-display">
+                        <span className="tabular text-4xl font-extrabold">{p.price}</span>
+                        <span className="ml-1 text-sm font-medium text-muted">lekë/l</span>
+                      </p>
+                      <div className="mt-3 space-y-1">
+                        <SourcePill source={p.source} updatedAt={p.updatedAt} now={snapshot.generatedAt} />
+                        {p.source === "cap" && <p className="text-xs text-muted">Maksimumi që nga {formatDate(p.updatedAt)}</p>}
+                      </div>
+                    </>
+                  ) : (
+                    <p className="mt-3 text-muted">Pa çmim</p>
+                  )}
+                </Card>
+              );
+            })}
+          </div>
+          <Card className="overflow-hidden">
+            <MiniMap lat={station.lat} lon={station.lon} color={company.color} />
+            <div className="flex flex-wrap items-center justify-between gap-3 px-5 py-4 text-sm">
+              <Link href={`/harta#${station.lat},${station.lon},14`} className="font-semibold text-brand hover:text-brand-dark">
+                Shiko stacionet përreth në hartë
+              </Link>
+              {station.osmId && (
+                <a href={`https://www.openstreetmap.org/${station.osmId}`} className="inline-flex items-center gap-1 text-muted hover:text-ink">
+                  <Pencil className="h-3.5 w-3.5" /> Rregullo në OpenStreetMap
+                </a>
+              )}
+            </div>
+          </Card>
+        </div>
 
-      {station.osmId && (
-        <p className="text-xs text-muted">
-          Gabim në emër apo vendndodhje?{" "}
-          <a className="underline" href={`https://www.openstreetmap.org/${station.osmId}`}>
-            Ndrysho në OpenStreetMap
-          </a>
-          .
-        </p>
-      )}
-    </div>
+        <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">
+          <Card className="p-6">
+            <h2 className="text-xl font-bold">Raporto çmimin</h2>
+            <p className="mb-5 mt-1 text-sm text-muted">Ishe këtu? Ndihmo shoferët e tjerë me çmimin që pe. Pa llogari, në 5 sekonda.</p>
+            <ReportForm stationId={station.id} fuels={fuels} />
+          </Card>
+          <div className="px-2">
+            <ClosedForm stationId={station.id} />
+          </div>
+        </aside>
+      </Container>
+    </>
   );
 }

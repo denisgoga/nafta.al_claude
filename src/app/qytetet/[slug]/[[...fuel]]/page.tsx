@@ -27,8 +27,9 @@ export default async function CityPage({ params }: PageProps<"/qytetet/[slug]/[[
   if (!city || !f) notFound();
   return (
     <FuelListPage
+      crumbs={[{ href: "/qytetet", label: "Qytetet" }, { label: city.name }]}
       title={`Karburanti në ${city.name}`}
-      intro={`Stacionet në ${city.name} dhe përreth, nga më i liri.`}
+      subtitle={`Stacionet në ${city.name} dhe përreth, nga më i liri te më i shtrenjti.`}
       fuel={f}
       filter={(s) => s.citySlug === city.slug}
       basePath={`/qytetet/${city.slug}`}

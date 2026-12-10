@@ -39,4 +39,10 @@ export class FileStore implements Store {
   async companiesForUser() {
     return [];
   }
+  async flagStationClosed(): Promise<void> {
+    throw new Error("Reports need Supabase.");
+  }
+  async stationsReportedClosed() {
+    return [];
+  }
 }

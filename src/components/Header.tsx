@@ -1,33 +1,23 @@
+import { Map } from "lucide-react";
 import Link from "next/link";
 import { Logo } from "./Logo";
-
-const NAV = [
-  { href: "/nafta", label: "Naftë" },
-  { href: "/benzina", label: "Benzinë" },
-  { href: "/gazi", label: "Gaz" },
-  { href: "/harta", label: "Harta" },
-  { href: "/qytetet", label: "Qytetet" },
-  { href: "/kompanite", label: "Kompanitë" },
-  { href: "/historiku", label: "Historiku" },
-];
+import { DesktopNav } from "./Nav";
 
 export function Header() {
   return (
-    <header className="border-b border-line bg-white">
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-6 gap-y-2 px-4 py-3">
-        <Link href="/" className="flex items-center gap-2 text-lg font-bold tracking-tight">
+    <header className="sticky top-0 z-40 border-b border-line/80 bg-white/80 backdrop-blur-xl">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+        <Link href="/" aria-label="nafta.al, kryefaqja">
           <Logo />
-          <span>
-            nafta<span className="text-brand">.al</span>
-          </span>
         </Link>
-        <nav aria-label="Kryesore" className="-mx-2 flex flex-1 gap-1 overflow-x-auto text-sm">
-          {NAV.map((item) => (
-            <Link key={item.href} href={item.href} className="whitespace-nowrap rounded-md px-2 py-1.5 text-muted hover:bg-brand-soft hover:text-brand-dark">
-              {item.label}
-            </Link>
-          ))}
-        </nav>
+        <DesktopNav />
+        <Link
+          href="/harta"
+          className="flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:bg-brand-dark"
+        >
+          <Map className="h-4 w-4" />
+          Harta
+        </Link>
       </div>
     </header>
   );

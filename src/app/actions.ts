@@ -42,6 +42,25 @@ function hashIp(ip: string): string {
     .slice(0, 32);
 }
 
+async function clientIpHash(): Promise<{ ip: string; ipHash: string }> {
+  const h = await headers();
+  const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "unknown";
+  return { ip, ipHash: hashIp(ip) };
+}
+
+/** Someone says the station no longer exists. */
+export async function reportClosed(_prev: ActionState, form: FormData): Promise<ActionState> {
+  const stationId = String(form.get("stationId") ?? "");
+  const store = getStore();
+  if (!store.writable) return { ok: false, message: "Raportimi nuk është aktiv ende në këtë server." };
+  const snapshot = await getSnapshot();
+  if (!snapshot.stations.some((s) => s.id === stationId)) return { ok: false, message: "Stacioni nuk u gjet." };
+  const { ipHash } = await clientIpHash();
+  await store.flagStationClosed(stationId, ipHash);
+  updateTag(PRICES_TAG);
+  return { ok: true, message: "Faleminderit! Kur e konfirmon edhe dikush tjetër, stacioni hiqet nga lista." };
+}
+
 /** A driver reports the price they saw at the pump. */
 export async function reportPrice(_prev: ActionState, form: FormData): Promise<ActionState> {
   const parsed = reportSchema.safeParse({
@@ -61,10 +80,8 @@ export async function reportPrice(_prev: ActionState, form: FormData): Promise<A
   const problem = validatePrice(price, snapshot.capsNow[fuel]?.price ?? null);
   if (problem) return { ok: false, message: problem };
 
-  const h = await headers();
-  const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || h.get("x-real-ip") || "unknown";
+  const { ip, ipHash } = await clientIpHash();
   if (!(await verifyTurnstile(token, ip))) return { ok: false, message: "Verifikimi dështoi. Provo sërish." };
-  const ipHash = hashIp(ip);
   const hourAgo = new Date(Date.now() - 3_600_000).toISOString();
   if ((await store.countReportsByIpSince(ipHash, hourAgo)) >= MAX_REPORTS_PER_HOUR) {
     return { ok: false, message: "Ke raportuar shumë çmime këtë orë. Provo më vonë." };

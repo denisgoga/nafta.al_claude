@@ -79,7 +79,11 @@ export function dedupe(stations: (Station & { detail: number })[]): Station[] {
     }
     kept.push({ ...s });
   }
-  return kept.map(({ detail: _detail, ...s }) => s);
+  return kept.map((s) => {
+    const { detail, ...station } = s;
+    void detail;
+    return station;
+  });
 }
 
 export function toStation(el: OsmElement): { station: Station; company: Company } | null {

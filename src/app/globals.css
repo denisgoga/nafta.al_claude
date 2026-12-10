@@ -1,17 +1,22 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0f172a;
-  --color-muted: #64748b;
-  --color-line: #e2e8f0;
-  --color-paper: #f8fafc;
-  --color-brand: #0e7c66;
-  --color-brand-dark: #0a5c4c;
-  --color-brand-soft: #e6f4f1;
+  --color-ink: #0b1324;
+  --color-muted: #5b6b82;
+  --color-line: #e5e9f0;
+  --color-paper: #f4f6fa;
+  --color-navy: #0a1a2f;
+  --color-navy-2: #10263f;
+  --color-brand: #059669;
+  --color-brand-dark: #047857;
+  --color-brand-soft: #e7f7f1;
   --color-amber: #f59e0b;
-  --color-cheap: #15803d;
-  --color-pricey: #b91c1c;
+  --color-cheap: #059669;
+  --color-pricey: #dc2626;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 0.04), 0 6px 24px -8px rgb(16 24 40 / 0.1);
+  --shadow-lift: 0 2px 4px rgb(16 24 40 / 0.06), 0 16px 40px -12px rgb(16 24 40 / 0.22);
 }
 
 body {
@@ -19,6 +24,37 @@ body {
   color: var(--color-ink);
 }
 
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
 .tabular {
   font-variant-numeric: tabular-nums;
+}
+
+/* Hero background: deep navy with a soft green glow and a faint dot grid. */
+.hero-bg {
+  background:
+    radial-gradient(60rem 30rem at 85% -10%, rgb(16 185 129 / 0.28), transparent 60%),
+    radial-gradient(40rem 24rem at -10% 110%, rgb(14 165 233 / 0.18), transparent 60%),
+    radial-gradient(rgb(255 255 255 / 0.06) 1px, transparent 1px) 0 0 / 22px 22px,
+    var(--color-navy);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.maplibregl-popup-content {
+  border-radius: 14px !important;
+  padding: 12px 14px !important;
+  box-shadow: var(--shadow-lift) !important;
+  font-family: var(--font-sans);
 }

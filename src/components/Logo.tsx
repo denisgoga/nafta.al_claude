@@ -1,9 +1,27 @@
-/** nafta.al mark: a fuel drop with a price tick inside. */
-export function Logo({ className = "h-7 w-7" }: { className?: string }) {
+/** nafta.al mark: a fuel drop on a green tile. */
+export function LogoMark({ className = "h-8 w-8" }: { className?: string }) {
   return (
-    <svg viewBox="0 0 32 32" className={className} aria-hidden="true">
-      <path d="M16 2C16 2 6 13.5 6 20a10 10 0 0 0 20 0C26 13.5 16 2 16 2Z" fill="#0e7c66" />
-      <path d="M11 21.5l3.5 3.5L21.5 17" fill="none" stroke="#f59e0b" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+    <svg viewBox="0 0 40 40" className={className} aria-hidden="true">
+      <defs>
+        <linearGradient id="nafta-tile" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stopColor="#10b981" />
+          <stop offset="1" stopColor="#047857" />
+        </linearGradient>
+      </defs>
+      <rect width="40" height="40" rx="11" fill="url(#nafta-tile)" />
+      <path d="M20 8.5s-8 9.2-8 14.6a8 8 0 0 0 16 0c0-5.4-8-14.6-8-14.6Z" fill="#fff" />
+      <path d="M16.6 23.6a3.6 3.6 0 0 0 3.4 3.4" fill="none" stroke="#059669" strokeWidth="2.2" strokeLinecap="round" />
     </svg>
+  );
+}
+
+export function Logo({ dark = false }: { dark?: boolean }) {
+  return (
+    <span className="flex items-center gap-2.5">
+      <LogoMark />
+      <span className={`font-display text-xl font-extrabold tracking-tight ${dark ? "text-white" : "text-ink"}`}>
+        nafta<span className="text-brand">.al</span>
+      </span>
+    </span>
   );
 }

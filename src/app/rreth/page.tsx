@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SOURCE_URL } from "@/components/Footer";
+import { Card, Container, PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Rreth nesh dhe pyetje", description: "Si i mbledh nafta.al çmimet e karburantit." };
 
@@ -56,20 +57,27 @@ const FAQ: { q: string; a: React.ReactNode }[] = [
 
 export default function AboutPage() {
   return (
-    <div className="max-w-3xl space-y-6">
-      <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Rreth nafta.al</h1>
-      <p>
-        nafta.al tregon çmimin e sotëm të karburantit në çdo stacion në Shqipëri, që të furnizoheni aty ku kushton më pak. Shërbimi është
-        falas dhe me kod të hapur.
-      </p>
-      <dl className="space-y-5">
-        {FAQ.map((item) => (
-          <div key={item.q}>
-            <dt className="font-semibold">{item.q}</dt>
-            <dd className="mt-1 text-muted">{item.a}</dd>
-          </div>
-        ))}
-      </dl>
-    </div>
+    <>
+      <PageHeader
+        crumbs={[{ label: "Rreth nesh" }]}
+        title="Rreth nafta.al"
+        subtitle="nafta.al tregon çmimin e sotëm të karburantit në çdo stacion në Shqipëri, që të furnizoheni aty ku kushton më pak. Falas dhe me kod të hapur."
+      />
+      <Container className="mt-8 max-w-3xl">
+        <div className="space-y-3">
+          {FAQ.map((item) => (
+            <Card key={item.q} className="p-0">
+              <details className="group p-5" open={item === FAQ[0]}>
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-bold">
+                  {item.q}
+                  <span className="text-xl text-muted transition group-open:rotate-45">+</span>
+                </summary>
+                <div className="mt-3 leading-relaxed text-muted [&_a]:font-medium [&_a]:text-brand">{item.a}</div>
+              </details>
+            </Card>
+          ))}
+        </div>
+      </Container>
+    </>
   );
 }

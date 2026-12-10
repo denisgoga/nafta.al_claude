@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { ChevronRight, MapPin } from "lucide-react";
 import Link from "next/link";
+import { Container, PageHeader } from "@/components/ui";
 import { getSnapshot } from "@/lib/data/snapshot";
 import { formatLek } from "@/lib/format";
 import { cheapestFirst } from "@/lib/pricing";
@@ -15,30 +17,31 @@ export default async function CitiesPage() {
     })
     .sort((a, b) => a.name.localeCompare(b.name, "sq"));
   return (
-    <div className="space-y-5">
-      <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Qytetet</h1>
-      <table className="w-full overflow-hidden rounded-xl border border-line bg-white text-sm">
-        <thead className="bg-paper text-left text-muted">
-          <tr>
-            <th className="px-4 py-2 font-medium">Qyteti</th>
-            <th className="px-4 py-2 text-right font-medium">Stacione</th>
-            <th className="px-4 py-2 text-right font-medium">Nafta më e lirë</th>
-          </tr>
-        </thead>
-        <tbody className="divide-y divide-line">
+    <>
+      <PageHeader crumbs={[{ label: "Qytetet" }]} title="Çmimet sipas qytetit" subtitle="Zgjidh qytetin për të parë stacionet dhe naftën më të lirë sot." />
+      <Container className="mt-8">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {rows.map((c) => (
-            <tr key={c.slug}>
-              <td className="px-4 py-2">
-                <Link className="text-brand hover:underline" href={`/qytetet/${c.slug}`}>
-                  {c.name}
-                </Link>
-              </td>
-              <td className="tabular px-4 py-2 text-right">{c.count}</td>
-              <td className="tabular px-4 py-2 text-right">{c.cheapest ? formatLek(c.cheapest) : "–"}</td>
-            </tr>
+            <li key={c.slug}>
+              <Link
+                href={`/qytetet/${c.slug}`}
+                className="group flex items-center gap-4 rounded-2xl border border-line bg-white p-4 shadow-[var(--shadow-card)] transition hover:-translate-y-0.5 hover:border-brand/40 hover:shadow-[var(--shadow-lift)]"
+              >
+                <span className="grid h-11 w-11 place-items-center rounded-xl bg-brand-soft text-brand">
+                  <MapPin className="h-5 w-5" />
+                </span>
+                <span className="flex-1">
+                  <span className="block font-display font-bold">{c.name}</span>
+                  <span className="tabular text-sm text-muted">
+                    {c.count} stacione{c.cheapest ? ` · naftë nga ${formatLek(c.cheapest)}` : ""}
+                  </span>
+                </span>
+                <ChevronRight className="h-5 w-5 text-muted transition group-hover:translate-x-0.5 group-hover:text-brand" />
+              </Link>
+            </li>
           ))}
-        </tbody>
-      </table>
-    </div>
+        </ul>
+      </Container>
+    </>
   );
 }

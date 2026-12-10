@@ -18,9 +18,6 @@ export default async function MapPage() {
     ) as Partial<Record<Fuel, [number, boolean]>>,
   }));
   return (
-    <div className="space-y-4">
-      <h1 className="text-2xl font-bold tracking-tight sm:text-3xl">Harta</h1>
-      <StationMap stations={stations} />
-    </div>
+    <StationMap stations={stations} />
   );
 }

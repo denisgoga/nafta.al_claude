@@ -28,8 +28,9 @@ export default async function CompanyPage({ params }: PageProps<"/kompanite/[slu
   if (!company || !f) notFound();
   return (
     <FuelListPage
+      crumbs={[{ href: "/kompanite", label: "Kompanitë" }, { label: company.name }]}
       title={company.name}
-      intro={`Të gjitha stacionet ${company.name} në Shqipëri, nga më i liri.`}
+      subtitle={`Të gjitha stacionet ${company.name} në Shqipëri, nga më i liri.`}
       fuel={f}
       filter={(s) => s.companySlug === company.slug}
       basePath={`/kompanite/${company.slug}`}

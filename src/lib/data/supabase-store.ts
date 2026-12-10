@@ -108,4 +108,20 @@ export class SupabaseStore implements Store {
     if (error) throw new Error(error.message);
     return (data ?? []).map((r) => r.company_slug as string);
   }
+
+  async flagStationClosed(stationId: string, ipHash: string): Promise<void> {
+    const { error } = await this.db
+      .from("station_flags")
+      .upsert({ station_id: stationId, ip_hash: ipHash }, { onConflict: "station_id,ip_hash", ignoreDuplicates: true });
+    if (error) throw new Error(error.message);
+  }
+
+  async stationsReportedClosed(sinceIso: string, minReports: number): Promise<string[]> {
+    const rows = await selectAll<{ station_id: string }>((from, to) =>
+      this.db.from("station_flags").select("station_id").gte("created_at", sinceIso).order("id").range(from, to),
+    );
+    const counts = new Map<string, number>();
+    for (const r of rows) counts.set(r.station_id, (counts.get(r.station_id) ?? 0) + 1);
+    return [...counts].filter(([, n]) => n >= minReports).map(([id]) => id);
+  }
 }

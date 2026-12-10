@@ -19,4 +19,8 @@ export interface Store {
   addReports(reports: NewReport[]): Promise<void>;
   countReportsByIpSince(ipHash: string, sinceIso: string): Promise<number>;
   companiesForUser(userId: string): Promise<string[]>;
+  /** Records that someone says the station no longer exists. */
+  flagStationClosed(stationId: string, ipHash: string): Promise<void>;
+  /** Stations reported closed by at least `minReports` people since the date. */
+  stationsReportedClosed(sinceIso: string, minReports: number): Promise<string[]>;
 }
