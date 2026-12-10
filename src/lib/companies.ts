@@ -22,6 +22,7 @@ export const KNOWN_COMPANIES: (Company & { match: RegExp })[] = [
   { slug: "braka-oil", name: "Braka Oil", color: "#4d7c0f", match: /\bbraka\b/i },
   { slug: "ip", name: "IP", color: "#facc15", match: /^ip\b|\bip\s+(petrol|italiana)/i },
   { slug: "q8", name: "Q8", color: "#0369a1", match: /\bq8\b/i },
+  { slug: "esp-oil", name: "ESP Oil", color: "#dc2626", match: /\besp\b/i },
   { slug: "euro-petrol", name: "Euro Petrol", color: "#0f766e", match: /euro\s*-?petrol/i },
 ];
 

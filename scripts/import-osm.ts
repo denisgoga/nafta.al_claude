@@ -5,9 +5,9 @@
  *
  *   npx tsx scripts/import-osm.ts
  */
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { distanceKm, nearestCity } from "../src/lib/cities";
-import { companyFromTags, DEFUNCT_BRANDS, groupSmallBrands, INDEPENDENT, withoutDefunct } from "../src/lib/companies";
+import { companyFromTags, DEFUNCT_BRANDS, KNOWN_COMPANIES, groupSmallBrands, INDEPENDENT, withoutDefunct } from "../src/lib/companies";
 import type { Company, Station } from "../src/lib/types";
 import { scriptDb, USER_AGENT } from "./env";
 
@@ -65,6 +65,38 @@ export function dropReason(el: OsmElement): string | null {
 }
 
 const DUPLICATE_METERS = 40;
+
+/** Manual fixes that OSM does not have yet: see data/overrides.json. */
+export interface Overrides {
+  remove: string[];
+  add: { id: string; name: string; company: string; lat: number; lon: number; address?: string; hasLpg?: boolean; open24h?: boolean }[];
+}
+
+/**
+ * Removes stations we know are gone and adds new ones. An added station is
+ * skipped once OSM has a station within 60 m, so OSM takes over when mapped.
+ */
+export function applyOverrides<T extends Station>(stations: T[], overrides: Overrides): Station[] {
+  const removed = new Set(overrides.remove);
+  const kept: Station[] = stations.filter((s) => !removed.has(s.id));
+  for (const a of overrides.add) {
+    if (kept.some((s) => distanceKm(s.lat, s.lon, a.lat, a.lon) * 1000 < 60)) continue;
+    const company = KNOWN_COMPANIES.find((c) => c.slug === a.company) ?? INDEPENDENT;
+    kept.push({
+      id: a.id,
+      name: a.name,
+      companySlug: company.slug,
+      citySlug: nearestCity(a.lat, a.lon).slug,
+      address: a.address ?? null,
+      lat: a.lat,
+      lon: a.lon,
+      hasLpg: a.hasLpg ?? false,
+      open24h: a.open24h ?? false,
+      osmId: null,
+    });
+  }
+  return kept;
+}
 
 /**
  * Removes duplicates: the same station is often mapped twice, as a point and
@@ -157,7 +189,9 @@ async function main() {
   }
   const unique = dedupe(raw);
   console.log(`OSM: ${elements.length} entries, dropped ${JSON.stringify(Object.fromEntries(dropped))}, ${raw.length - unique.length} duplicates`);
-  const stations = groupSmallBrands(unique).sort((a, b) => a.id.localeCompare(b.id));
+  const curated = applyOverrides(unique, JSON.parse(await readFile("data/overrides.json", "utf8")) as Overrides);
+  for (const c of KNOWN_COMPANIES) if (curated.some((s) => s.companySlug === c.slug)) companies.set(c.slug, { slug: c.slug, name: c.name, color: c.color });
+  const stations = groupSmallBrands(curated).sort((a, b) => a.id.localeCompare(b.id));
   const used = new Set(stations.map((s) => s.companySlug));
   const companyList = [...companies.values()].filter((c) => used.has(c.slug)).sort((a, b) => a.slug.localeCompare(b.slug));
   if (stations.length < 100) throw new Error(`Only ${stations.length} stations found, refusing to overwrite`);

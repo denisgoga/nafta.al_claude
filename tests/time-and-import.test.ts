@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { companyFromTags, groupSmallBrands } from "../src/lib/companies";
 import { nearestCity } from "../src/lib/cities";
 import { tiranaToUtc } from "../src/lib/time";
-import { dedupe, dropReason, toStation } from "../scripts/import-osm";
+import { applyOverrides, dedupe, dropReason, toStation } from "../scripts/import-osm";
 
 describe("tiranaToUtc", () => {
   it("handles winter and summer time", () => {
@@ -72,5 +72,22 @@ describe("OSM cleanup", () => {
     ]);
     expect(out).toHaveLength(1);
     expect(out[0]).toMatchObject({ id: a.id, hasLpg: true, open24h: true });
+  });
+});
+
+describe("manual overrides", () => {
+  const osm = toStation({ type: "node", id: 7, lat: 41.3275, lon: 19.8187, tags: { name: "Kastrati" } })!.station;
+  it("removes listed stations and adds new ones", () => {
+    const out = applyOverrides([osm], {
+      remove: [osm.id],
+      add: [{ id: "manual-esp-1", name: "ESP Oil", company: "esp-oil", lat: 41.31, lon: 19.45 }],
+    });
+    expect(out.map((s) => s.id)).toEqual(["manual-esp-1"]);
+    expect(out[0].companySlug).toBe("esp-oil");
+    expect(out[0].citySlug).toBe("durres");
+  });
+  it("skips an added station once OSM has it", () => {
+    const out = applyOverrides([osm], { remove: [], add: [{ id: "manual-x", name: "X", company: "kastrati", lat: 41.3276, lon: 19.8188 }] });
+    expect(out).toHaveLength(1);
   });
 });
