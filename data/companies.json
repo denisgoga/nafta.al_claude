@@ -1,0 +1,102 @@
+[
+ {
+  "slug": "adi-gaz",
+  "name": "Adi Gaz",
+  "color": "#475569"
+ },
+ {
+  "slug": "alpet",
+  "name": "Alpet",
+  "color": "#0891b2"
+ },
+ {
+  "slug": "auto-gaz",
+  "name": "Auto Gaz",
+  "color": "#475569"
+ },
+ {
+  "slug": "bolv-oil",
+  "name": "Bolv Oil",
+  "color": "#1d4ed8"
+ },
+ {
+  "slug": "braka-oil",
+  "name": "Braka Oil",
+  "color": "#4d7c0f"
+ },
+ {
+  "slug": "ecoil",
+  "name": "Ecoil",
+  "color": "#16a34a"
+ },
+ {
+  "slug": "eida",
+  "name": "Eida",
+  "color": "#0d9488"
+ },
+ {
+  "slug": "elda",
+  "name": "Elda",
+  "color": "#c2410c"
+ },
+ {
+  "slug": "euro-petrol",
+  "name": "Euro Petrol",
+  "color": "#0f766e"
+ },
+ {
+  "slug": "gega-oil",
+  "name": "Gega Oil",
+  "color": "#be123c"
+ },
+ {
+  "slug": "gulf",
+  "name": "Gulf",
+  "color": "#ea580c"
+ },
+ {
+  "slug": "ip",
+  "name": "IP",
+  "color": "#facc15"
+ },
+ {
+  "slug": "kastrati",
+  "name": "Kastrati",
+  "color": "#d97706"
+ },
+ {
+  "slug": "omw",
+  "name": "OMW",
+  "color": "#475569"
+ },
+ {
+  "slug": "q8",
+  "name": "Q8",
+  "color": "#0369a1"
+ },
+ {
+  "slug": "shell",
+  "name": "Shell",
+  "color": "#eab308"
+ },
+ {
+  "slug": "start",
+  "name": "Start",
+  "color": "#475569"
+ },
+ {
+  "slug": "taci-oil",
+  "name": "Taçi Oil",
+  "color": "#7c3aed"
+ },
+ {
+  "slug": "te-pavarura",
+  "name": "Stacione të pavarura",
+  "color": "#64748b"
+ },
+ {
+  "slug": "veliaj-petrol",
+  "name": "Veliaj Petrol",
+  "color": "#9333ea"
+ }
+]
