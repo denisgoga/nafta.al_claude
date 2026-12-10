@@ -40,6 +40,11 @@
   "color": "#c2410c"
  },
  {
+  "slug": "esp-oil",
+  "name": "ESP Oil",
+  "color": "#dc2626"
+ },
+ {
   "slug": "euro-petrol",
   "name": "Euro Petrol",
   "color": "#0f766e"

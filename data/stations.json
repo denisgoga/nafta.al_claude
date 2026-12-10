@@ -578,7 +578,7 @@
  {
   "id": "osm-node-13013508839",
   "name": "ESP & Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "elbasan",
   "address": "Elbasan",
   "lat": 41.1000634,
@@ -793,8 +793,8 @@
  },
  {
   "id": "osm-node-14014501201",
-  "name": "Stacion karburanti",
-  "companySlug": "te-pavarura",
+  "name": "ESP Oil",
+  "companySlug": "esp-oil",
   "citySlug": "shijak",
   "address": null,
   "lat": 41.3664038,
@@ -1380,18 +1380,6 @@
   "osmId": "node/2493500080"
  },
  {
-  "id": "osm-node-2493520131",
-  "name": "Eida",
-  "companySlug": "eida",
-  "citySlug": "sarande",
-  "address": null,
-  "lat": 39.8737466,
-  "lon": 20.011687,
-  "hasLpg": false,
-  "open24h": false,
-  "osmId": "node/2493520131"
- },
- {
   "id": "osm-node-2494320795",
   "name": "Kastrati",
   "companySlug": "kastrati",
@@ -1826,7 +1814,7 @@
  {
   "id": "osm-node-4548140893",
   "name": "ESP & Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "tirane",
   "address": "Rruga Vaso Pasha Tirana",
   "lat": 41.3201195,
@@ -4610,7 +4598,7 @@
  {
   "id": "osm-way-1385361128",
   "name": "ESP & Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "elbasan",
   "address": "Elbasan",
   "lat": 41.1103392,
@@ -5126,7 +5114,7 @@
  {
   "id": "osm-way-255515033",
   "name": "ESP & OIL",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "cerrik",
   "address": null,
   "lat": 41.0533781,
@@ -5822,7 +5810,7 @@
  {
   "id": "osm-way-385032174",
   "name": "Esp & Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "kamez",
   "address": "Rruga Kastriotët Tirana",
   "lat": 41.3515072,
@@ -6206,7 +6194,7 @@
  {
   "id": "osm-way-464163875",
   "name": "ESP & Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "tirane",
   "address": "Rruga e Kavajës 8 Tirana",
   "lat": 41.3284302,
@@ -6554,7 +6542,7 @@
  {
   "id": "osm-way-577519082",
   "name": "ESP & Oil",
-  "companySlug": "te-pavarura",
+  "companySlug": "esp-oil",
   "citySlug": "fushe-kruje",
   "address": null,
   "lat": 41.5028151,
