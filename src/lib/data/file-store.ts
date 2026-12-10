@@ -1,38 +1,34 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
-import type { Cap, Company, PriceReport, Station } from "../types";
+import capsJson from "../../../data/caps.json";
+import companiesJson from "../../../data/companies.json";
+import stationsJson from "../../../data/stations.json";
+import type { Cap, Company, Station } from "../types";
 import type { Store } from "./store";
 
-const DATA_DIR = path.join(process.cwd(), "data");
-
-async function readJson<T>(name: string, fallback: T): Promise<T> {
-  try {
-    return JSON.parse(await readFile(path.join(DATA_DIR, name), "utf8")) as T;
-  } catch {
-    return fallback;
-  }
-}
+// Imported, not read from disk, so the data ships inside the server bundle on
+// hosts like Vercel, where /data is not on the server's file system.
+const CAPS = capsJson as Cap[];
+const COMPANIES = companiesJson as Company[];
+const STATIONS = stationsJson as Station[];
 
 /**
  * Read-only store backed by the JSON files in /data, which the import scripts
- * write. Used when Supabase is not configured, e.g. for local development.
+ * write. Used when Supabase is not configured, e.g. for local development or
+ * a first deploy.
  */
 export class FileStore implements Store {
   readonly writable = false;
 
   async getCaps() {
-    const caps = await readJson<Cap[]>("caps.json", []);
-    return caps.sort((a, b) => b.effectiveAt.localeCompare(a.effectiveAt));
+    return [...CAPS].sort((a, b) => b.effectiveAt.localeCompare(a.effectiveAt));
   }
-  getCompanies() {
-    return readJson<Company[]>("companies.json", []);
+  async getCompanies() {
+    return COMPANIES;
   }
-  getStations() {
-    return readJson<Station[]>("stations.json", []);
+  async getStations() {
+    return STATIONS;
   }
-  async getReportsSince(sinceIso: string) {
-    const reports = await readJson<PriceReport[]>("reports.json", []);
-    return reports.filter((r) => r.reportedAt >= sinceIso);
+  async getReportsSince() {
+    return [];
   }
   async addReports(): Promise<void> {
     throw new Error("Price reports need Supabase. Set the SUPABASE_* environment variables.");
