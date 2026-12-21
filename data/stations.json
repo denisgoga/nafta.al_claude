@@ -5909,8 +5909,8 @@
   "companySlug": "te-pavarura",
   "citySlug": "fushe-kruje",
   "address": null,
-  "lat": 41.4328106,
-  "lon": 19.7358444,
+  "lat": 41.4325703,
+  "lon": 19.7356865,
   "hasLpg": false,
   "open24h": false,
   "osmId": "node/9128749479"
